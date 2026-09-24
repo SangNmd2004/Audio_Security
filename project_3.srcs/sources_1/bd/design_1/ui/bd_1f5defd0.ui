@@ -1,0 +1,50 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.947791",
+   "Default View_TopLeft":"751,204",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 9 -x 2830 -y 50 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 9 -x 2830 -y 80 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 2 -x 620 -y 140 -defaultsOSRD
+preplace inst axi_dma_0 -pg 1 -lvl 5 -x 1730 -y 490 -defaultsOSRD
+preplace inst xlconcat_0 -pg 1 -lvl 1 -x 270 -y 350 -defaultsOSRD
+preplace inst ps7_0_axi_periph -pg 1 -lvl 3 -x 1020 -y 480 -defaultsOSRD
+preplace inst rst_ps7_0_50M -pg 1 -lvl 2 -x 620 -y 400 -defaultsOSRD
+preplace inst aes_ip_stream_wrapper_0 -pg 1 -lvl 7 -x 2450 -y 800 -defaultsOSRD
+preplace inst axi_mem_intercon -pg 1 -lvl 6 -x 2140 -y 330 -defaultsOSRD
+preplace inst aes_decrypt_stream_w_0 -pg 1 -lvl 8 -x 2700 -y 720 -defaultsOSRD
+preplace inst ADPCMDeco_ip_0 -pg 1 -lvl 4 -x 1390 -y 490 -defaultsOSRD
+preplace inst ADPCMEnco_ip_0 -pg 1 -lvl 6 -x 2140 -y 600 -defaultsOSRD
+preplace netloc axi_dma_0_s2mm_introut 1 0 6 10 280 NJ 280 NJ 280 NJ 280 NJ 280 1890
+preplace netloc axi_dma_0_mm2s_introut 1 0 6 0 -10 NJ -10 NJ -10 NJ -10 NJ -10 1900
+preplace netloc xlconcat_0_dout 1 1 1 360 180n
+preplace netloc processing_system7_0_FCLK_CLK0 1 1 7 370 290 850 680 1190 600 1570 630 1930 720 2320 690 2570J
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 1 2 380 300 840
+preplace netloc rst_ps7_0_50M_peripheral_aresetn 1 2 6 840 690 1210 630 1560 640 1940 730 2330 700 2560J
+preplace netloc aes_decrypt_stream_w_0_m_axis 1 3 6 1220 610 NJ 610 1920J 490 NJ 490 NJ 490 2810
+preplace netloc ps7_0_axi_periph_M00_AXI 1 3 1 N 440
+preplace netloc ps7_0_axi_periph_M04_AXI 1 3 2 1160 380 1560J
+preplace netloc axi_dma_0_M_AXIS_MM2S 1 5 1 1910 470n
+preplace netloc processing_system7_0_FIXED_IO 1 2 7 NJ 80 NJ 80 NJ 80 NJ 80 NJ 80 NJ 80 NJ
+preplace netloc ps7_0_axi_periph_M02_AXI 1 3 5 1180 710 NJ 710 NJ 710 NJ 710 NJ
+preplace netloc ps7_0_axi_periph_M03_AXI 1 3 4 1170 700 NJ 700 1900J 790 NJ
+preplace netloc ps7_0_axi_periph_M01_AXI 1 3 3 1200J 620 NJ 620 1950
+preplace netloc processing_system7_0_DDR 1 2 7 860J 50 NJ 50 NJ 50 NJ 50 NJ 50 NJ 50 NJ
+preplace netloc ADPCMEnco_ip_0_AXI4_Stream_Master 1 6 1 2310 600n
+preplace netloc aes_ip_stream_wrapper_0_m_axis 1 7 1 2580 690n
+preplace netloc ADPCMDeco_ip_0_AXI4_Stream_Master 1 4 1 1560 460n
+preplace netloc processing_system7_0_M_AXI_GP0 1 2 1 860 120n
+preplace netloc axi_dma_0_M_AXI_S2MM 1 5 1 1920 260n
+preplace netloc axi_mem_intercon_M00_AXI 1 1 6 360 0 NJ 0 NJ 0 NJ 0 NJ 0 2310
+preplace netloc axi_dma_0_M_AXI_MM2S 1 5 1 1910 240n
+levelinfo -pg 1 -20 270 620 1020 1390 1730 2140 2450 2700 2830
+pagesize -pg 1 -db -bbox -sgen -20 -20 2940 910
+"
+}
+{
+   "da_axi4_cnt":"7",
+   "da_clkrst_cnt":"2",
+   "da_ps7_cnt":"1"
+}

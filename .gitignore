@@ -1,0 +1,18 @@
+# Vivado Ignore
+*.jou
+*.log
+*.str
+*.zip
+*.dcp
+*.bit
+*.bin
+*.hdf
+*.xsa
+.Xil/
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.ip_user_files/
+*.tmp/
+scratch/
