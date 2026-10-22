@@ -1,0 +1,39 @@
+{
+  "status": "BOARD_SD_PROBE_PASS",
+  "read": {
+    "ops": 5000,
+    "bytes": 40960000,
+    "min_us": 560,
+    "max_us": 1119,
+    "avg_us": 625,
+    "stalls": 0,
+    "max_streak": 0,
+    "err": 0
+  },
+  "write": {
+    "ops": 5000,
+    "bytes": 40960000,
+    "min_us": 1237,
+    "max_us": 26543,
+    "avg_us": 1692,
+    "stalls": 0,
+    "max_streak": 0,
+    "err": 0
+  },
+  "sync": {
+    "ops": 313,
+    "min_us": 3579,
+    "max_us": 19732,
+    "avg_us": 3893,
+    "stalls": 0,
+    "max_streak": 0,
+    "err": 0
+  },
+  "histogram_read": "<5ms:5000 5-15ms:0 15-30ms:0 30-60ms:0 60-85ms:0 85-150ms:0 150-250ms:0 >=250ms:0",
+  "histogram_write": "<5ms:4980 5-15ms:18 15-30ms:2 30-60ms:0 60-85ms:0 85-150ms:0 150-250ms:0 >=250ms:0",
+  "max_stall_us": 26543,
+  "recommended_pool_n": 7,
+  "result": "PASS",
+  "raw_uart_log": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\sd_probe_20261020_133814\\uart.txt",
+  "programmer_exit_code": 0
+}

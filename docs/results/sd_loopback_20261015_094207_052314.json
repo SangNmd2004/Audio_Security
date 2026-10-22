@@ -1,0 +1,16 @@
+{
+  "archive_directory": "D:\\XilinxProjects\\project_3\\archive\\validated_runs\\sd_loopback_20261015_094207_052314",
+  "zip": "D:\\XilinxProjects\\project_3\\archive\\validated_runs\\sd_loopback_20261015_094207_052314.zip",
+  "zip_sha256": "48faabde9e32bf96d95ec2a9c4025e36f4af428b4e9bb5f63ce79543b6df552c",
+  "verification": {
+    "status": "PASS",
+    "samples": 1248533,
+    "sample_rate": 48000,
+    "rekeys": 38,
+    "model": "all PCM samples exactly match independent fresh-state codec/FIR model",
+    "baseline_equal": true,
+    "output_crc32": "8c2eec53"
+  },
+  "launch_bit_matches_xsa": true,
+  "created": "2026-10-15T09:42:07.052314+07:00"
+}

@@ -1,0 +1,33 @@
+{
+  "samples": 1000000,
+  "words": 31250,
+  "transport_matches": true,
+  "raw_sha256": "b8551f0ba18407d638f5bbb18f50bf901f2419750f43a17eda4a3b60ffa525ab",
+  "uart_sha256": "cdc763d19e9a94fde088df098c98032163e365f2d00ba73dacf5cc101d89360d",
+  "zeros": 500541,
+  "ones": 499459,
+  "fraction_ones": 0.499459,
+  "max_run": 18,
+  "rct_cutoff": 41,
+  "apt_full_windows": 976,
+  "apt_max_reference_matches": 556,
+  "apt_cutoff": 793,
+  "block_10000_ones_min": 4877,
+  "block_10000_ones_max": 5129,
+  "pearson_bit_lag_correlations": {
+    "1": -0.0012501712732427013,
+    "2": -0.0007271730320080683,
+    "8": 0.0015288454479799934,
+    "32": -0.00012716849470832518,
+    "64": -0.00037918468592343743,
+    "256": 0.0004949389884122915
+  },
+  "distinct_32bit_words": 31250,
+  "duplicate_32bit_word_occurrences": 0,
+  "assessment_status": "DESCRIPTIVE_ONLY_NOT_SP800_90B_VALIDATED",
+  "limits": [
+    "Startup/discarded samples are absent from capture.",
+    "No official non-IID min-entropy estimator or restart assessment run.",
+    "RCT/APT recomputation is on captured samples only; no source entropy credit established."
+  ]
+}

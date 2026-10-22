@@ -1,0 +1,143 @@
+# Register Map Definition (Single Source of Truth)
+# Platform: Xilinx Zynq-7020 (XC7Z020-CLG484-1)
+
+modules:
+  - name: AES_EN (TX Crypto & TRANSEC Hopper)
+    base_addr: "0x40020000"
+    clock_domain: "50 MHz (AXI-Lite) / 200 MHz (Crypto Engine)"
+    registers:
+      - offset: "0x00"
+        name: SEC_CONTROL_STATUS
+        access: RW
+        description: "Bit 0: Current Epoch (0/1), Bit 1: Commit strobe (write 1 to stage Pending->Active)"
+      - offset: "0x10"
+        name: SEC_TX_HOP_PENDING_0
+        access: WO
+        description: "Pending Hop Key (TRANSEC) bits [127:96]"
+      - offset: "0x14"
+        name: SEC_TX_HOP_PENDING_1
+        access: WO
+        description: "Pending Hop Key (TRANSEC) bits [95:64]"
+      - offset: "0x18"
+        name: SEC_TX_HOP_PENDING_2
+        access: WO
+        description: "Pending Hop Key (TRANSEC) bits [63:32]"
+      - offset: "0x1C"
+        name: SEC_TX_HOP_PENDING_3
+        access: WO
+        description: "Pending Hop Key (TRANSEC) bits [31:0]"
+      - offset: "0x20"
+        name: SEC_CONTROL
+        access: RW
+        description: "Control register [Bit 1: SEC_COMMIT, Bit 0: Epoch]"
+      - offset: "0x24"
+        name: SEC_TX_ENC_PENDING_0
+        access: WO
+        description: "Pending Encryption Key (COMSEC) bits [127:96]"
+      - offset: "0x28"
+        name: SEC_TX_ENC_PENDING_1
+        access: WO
+        description: "Pending Encryption Key (COMSEC) bits [95:64]"
+      - offset: "0x2C"
+        name: SEC_TX_ENC_PENDING_2
+        access: WO
+        description: "Pending Encryption Key (COMSEC) bits [63:32]"
+      - offset: "0x30"
+        name: SEC_TX_ENC_PENDING_3
+        access: WO
+        description: "Pending Encryption Key (COMSEC) bits [31:0]"
+      - offset: "0x34"
+        name: SEC_TX_SESSION_LO
+        access: WO
+        description: "Session Nonce / ID Low Word [31:0]"
+      - offset: "0x38"
+        name: SEC_TX_SESSION_HI
+        access: WO
+        description: "Session Nonce / ID High Word [63:32]"
+      - offset: "0x3C"
+        name: SEC_TX_HOP_PERIOD
+        access: RW
+        description: "Hop Dwell time in crypto clock ticks (default 2600 for 76.9k hops/s)"
+
+  - name: AES_DE (RX Decrypt & Loopback)
+    base_addr: "0x40030000"
+    clock_domain: "50 MHz (AXI-Lite) / 200 MHz (Crypto Engine)"
+    registers:
+      - offset: "0x10"
+        name: SEC_RX_ENC_PENDING_0
+        access: WO
+        description: "Pending RX Decryption Key bits [127:96]"
+      - offset: "0x14"
+        name: SEC_RX_ENC_PENDING_1
+        access: WO
+        description: "Pending RX Decryption Key bits [95:64]"
+      - offset: "0x18"
+        name: SEC_RX_ENC_PENDING_2
+        access: WO
+        description: "Pending RX Decryption Key bits [63:32]"
+      - offset: "0x1C"
+        name: SEC_RX_ENC_PENDING_3
+        access: WO
+        description: "Pending RX Decryption Key bits [31:0]"
+      - offset: "0x20"
+        name: SEC_CONTROL
+        access: RW
+        description: "RX Commit & Epoch Control"
+      - offset: "0x24"
+        name: SEC_RX_SESSION_LO
+        access: WO
+        description: "RX Session ID Low Word"
+      - offset: "0x28"
+        name: SEC_RX_SESSION_HI
+        access: WO
+        description: "RX Session ID High Word"
+
+  - name: FREQ_SWEEPER (DDS Synthesizer Control)
+    base_addr: "0x43C00000"
+    clock_domain: "200 MHz"
+    registers:
+      - offset: "0x00"
+        name: SWEEPER_CTRL
+        access: RW
+        description: "Bit 0: Enable, Bit 1: Load strobe"
+      - offset: "0x04"
+        name: START_FTW
+        access: RW
+        description: "Initial Frequency Tuning Word (28-bit)"
+      - offset: "0x0C"
+        name: STOP_FTW
+        access: RW
+        description: "Final Frequency Tuning Word (28-bit)"
+      - offset: "0x10"
+        name: LENGTH_FTW
+        access: RW
+        description: "Total sweep frequency delta FTW"
+      - offset: "0x14"
+        name: STEP_FTW
+        access: RW
+        description: "Frequency step FTW between channels"
+      - offset: "0x18"
+        name: NUM_CHANNELS
+        access: RW
+        description: "Number of hopping channels (typically 63)"
+      - offset: "0x1C"
+        name: DWELL_TIME
+        access: RW
+        description: "Dwell time per channel in 200 MHz clock cycles"
+
+  - name: SECURITY_TRNG (Ring-Oscillator TRNG)
+    base_addr: "0x40050000"
+    clock_domain: "50 MHz AXI"
+    registers:
+      - offset: "0x00"
+        name: TRNG_CTRL
+        access: RW
+        description: "Bit 0: Enable, Bit 1: Sample Strobe, Bit 2: Reset Health Tests"
+      - offset: "0x04"
+        name: TRNG_STATUS
+        access: RO
+        description: "Bit 0: Valid byte ready, Bit 1: FIFO full, Bit 2: Health Test Alarm"
+      - offset: "0x08"
+        name: TRNG_DATA
+        access: RO
+        description: "Entropy output data word (raw / conditioned RO samples)"

@@ -1,0 +1,27 @@
+{
+  "status": "SAVED_AND_VERIFIED",
+  "created_local": "2026-10-20T11:08:22.051030+07:00",
+  "archive_directory": "D:\\XilinxProjects\\project_3\\archive\\validated_runs\\streaming_sg_handoff_20261020_110822",
+  "zip": "D:\\XilinxProjects\\project_3\\archive\\validated_runs\\streaming_sg_handoff_20261020_110822.zip",
+  "zip_sha256": "f62d5c3a637347bea6cd7fd0f2c52d44925ec2a9621675e64d6936df17bce0cf",
+  "zip_bytes": 17644623,
+  "packaged_files": 143,
+  "zip_crc_and_file_sha256_verified": true,
+  "prompt": "docs/AI_SG_CONTINUE_PROMPT.md",
+  "report": "docs/results/SG_SOAK_20261020.md",
+  "verification": {
+    "checked_local": "2026-10-20T11:08:22.051030+07:00",
+    "fast_runner": "6/6 PASS",
+    "targeted_host_groups": 8,
+    "host_stress_cases": 48,
+    "host_stress": "PASS",
+    "rtl_security": "PASS",
+    "loc_failures": 0,
+    "loc_existing_warnings": 6,
+    "board_new_passes": 8,
+    "board_expected_early_eof_rejections": 1,
+    "board_session_timeouts": 1,
+    "sd_streaming": "PLAN_ONLY_48KHZ",
+    "board_mac_fault_injection": false
+  }
+}

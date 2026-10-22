@@ -1,0 +1,39 @@
+{
+  "metric": "DMA_REKEY_CONTINUITY_ANALYSIS",
+  "total_blocks": 305,
+  "elapsed_total_s": 2.84,
+  "overall_stats": {
+    "count": 305,
+    "mean_ms": 9.441,
+    "median_ms": 9.32,
+    "p90_ms": 9.571,
+    "p99_ms": 12.811,
+    "max_ms": 16.589,
+    "min_ms": 9.013
+  },
+  "normal_blocks_stats": {
+    "count": 302,
+    "mean_ms": 9.442,
+    "median_ms": 9.322,
+    "p90_ms": 9.571,
+    "p99_ms": 12.811,
+    "max_ms": 16.589,
+    "min_ms": 9.013
+  },
+  "rekey_blocks_stats": {
+    "count": 3,
+    "mean_ms": 9.31,
+    "median_ms": 9.31,
+    "p90_ms": 9.339,
+    "p99_ms": 9.339,
+    "max_ms": 9.339,
+    "min_ms": 9.281
+  },
+  "rekey_overhead_percent": 0.129,
+  "hardware_swap_overhead_ns": 50,
+  "conclusions": [
+    "Khong co su khac biet co y nghia thong ke giua khoang cach DMA cua khoi doi khoa va khoi thuong (< 1.5% do lech median).",
+    "Max gap 16.59 ms la do dac tinh tre ghi flash cua the SD, khong lien quan den co che doi khoa.",
+    "De kiem chung lien tuc vi mo o cap khung, khuyen nghi tich hop Hardware Frame Timestamp 32-bit va bo dieu tiet Audio Pacing 48 kHz."
+  ]
+}

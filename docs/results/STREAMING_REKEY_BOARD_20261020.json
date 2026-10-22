@@ -1,0 +1,52 @@
+{
+  "status": "BOARD_STREAMING_PASS",
+  "samples": 1248533,
+  "sample_rate": 48000,
+  "blocks": 305,
+  "rekeys": 3,
+  "rekey_events": [
+    {
+      "epoch": 2,
+      "target": 56,
+      "observed_slot": 56,
+      "arm_busy": 3,
+      "switch_busy": 3,
+      "wait_us": 152313
+    },
+    {
+      "epoch": 3,
+      "target": 72,
+      "observed_slot": 72,
+      "arm_busy": 3,
+      "switch_busy": 3,
+      "wait_us": 164141
+    },
+    {
+      "epoch": 4,
+      "target": 88,
+      "observed_slot": 88,
+      "arm_busy": 3,
+      "switch_busy": 3,
+      "wait_us": 155530
+    }
+  ],
+  "input_crc32": "91b24bc7",
+  "output_crc32": "8c2eec53",
+  "auth_ok": 39040,
+  "auth_err": 0,
+  "last_seq": 39039,
+  "elapsed_us": 2839804,
+  "max_gap_us": 16589,
+  "published_file": "0:/AR0024.WAV",
+  "kem_calls": 1,
+  "keygen_us": 1638,
+  "encaps_us": 1828,
+  "decaps_us": 2069,
+  "kem_us": 5535,
+  "init_kdf_us": 201,
+  "raw_uart_log": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\streaming_20261020_164731\\uart.txt",
+  "programmer_exit_code": 0,
+  "expected_output_crc32": "8c2eec53",
+  "model_crc_match": true,
+  "realtime_ratio": 0.109
+}

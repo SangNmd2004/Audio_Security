@@ -1,0 +1,20 @@
+{
+  "status": "BOARD_STREAMING_PASS",
+  "kem_calls": 1,
+  "kem_us": 5578,
+  "init_kdf_us": 155,
+  "samples": 1248533,
+  "sample_rate": 48000,
+  "blocks": 305,
+  "input_crc32": "91b24bc7",
+  "output_crc32": "8c2eec53",
+  "auth_ok": 39040,
+  "auth_err": 0,
+  "last_seq": 39039,
+  "elapsed_us": 2839873,
+  "published_file": "0:/AR0020.WAV",
+  "raw_uart_log": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\streaming_20261020_135820\\uart.txt",
+  "programmer_exit_code": 0,
+  "expected_output_crc32": "8c2eec53",
+  "model_crc_match": true
+}

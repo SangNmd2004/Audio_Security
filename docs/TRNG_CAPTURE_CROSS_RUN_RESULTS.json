@@ -1,0 +1,11 @@
+{
+  "samples_each": 1000000,
+  "identical_full_capture": false,
+  "sha256_run1": "4cd106d626ed2c0ed69c2ffe613ae54286edf5bfc3aa15866e8c0b80fd2984ed",
+  "sha256_run2": "b8551f0ba18407d638f5bbb18f50bf901f2419750f43a17eda4a3b60ffa525ab",
+  "same_bit_positions": 500073,
+  "same_bit_fraction": 0.500073,
+  "same_word_positions": 0,
+  "shared_distinct_32bit_words": 0,
+  "note": "Descriptive cross-capture comparison, not entropy credit or a formal SP800-90B restart assessment."
+}

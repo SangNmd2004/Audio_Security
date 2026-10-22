@@ -1,0 +1,13 @@
+{
+  "status": "ANALOG_ELF_READY_NOT_BOARD_VERIFIED",
+  "bundle": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_sg_analog_deploy_20261020_152746\\manifest.json",
+  "loader": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_sg_analog_deploy_20261020_152746\\program.tcl",
+  "elf_sha256": "a6a2c8c34bd5b633759d53023f7a2624a42c635f0110922675c635456fdaee4e",
+  "bit_sha256": "ac82777b79deb3852ef90ebe724f2e45f770c6f1f06703fc54c860e006e7259a",
+  "baseline_manifest_unchanged": true,
+  "driver_cases": 25,
+  "app_cases": 29,
+  "build_plan": "PASS",
+  "arm_build": "PASS",
+  "board_programmed": false
+}

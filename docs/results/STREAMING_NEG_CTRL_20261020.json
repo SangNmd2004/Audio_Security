@@ -1,0 +1,14 @@
+{
+  "status": "NEGATIVE_CONTROL_PASS",
+  "auth_err": 33,
+  "fail_phase": 4,
+  "note": "Intentionally skewed rekey triggered hardware MAC auth error and failed closed as expected",
+  "kem_calls": 1,
+  "keygen_us": 1637,
+  "encaps_us": 1828,
+  "decaps_us": 2068,
+  "kem_us": 5534,
+  "init_kdf_us": 201,
+  "raw_uart_log": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\streaming_20261020_164810\\uart.txt",
+  "programmer_exit_code": 0
+}

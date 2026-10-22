@@ -1,0 +1,46 @@
+{
+  "metric": "T5_HOP_COMPLEXITY_AND_PREDICTABILITY",
+  "total_hops_analyzed": 10000,
+  "total_bits_analyzed": 60000,
+  "berlekamp_massey": [
+    {
+      "sample_bits": 500,
+      "expected_random_lc": 250.0,
+      "aes_prf_lc": 252,
+      "aes_prf_ratio": 1.008,
+      "lfsr16_lc": 16
+    },
+    {
+      "sample_bits": 1000,
+      "expected_random_lc": 500.0,
+      "aes_prf_lc": 500,
+      "aes_prf_ratio": 1.0,
+      "lfsr16_lc": 16
+    },
+    {
+      "sample_bits": 2000,
+      "expected_random_lc": 1000.0,
+      "aes_prf_lc": 1001,
+      "aes_prf_ratio": 1.001,
+      "lfsr16_lc": 16
+    },
+    {
+      "sample_bits": 5000,
+      "expected_random_lc": 2500.0,
+      "aes_prf_lc": 2501,
+      "aes_prf_ratio": 1.0004,
+      "lfsr16_lc": 16
+    }
+  ],
+  "predictor_accuracy": {
+    "random_guess": 0.01562,
+    "aes_prf": 0.0422,
+    "lfsr_16": 0.0399
+  },
+  "chi_square_uniformity": {
+    "chi2_stat": 57.805,
+    "df": 63,
+    "threshold_alpha_0_05": 82.53,
+    "is_uniform": true
+  }
+}
