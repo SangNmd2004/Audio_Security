@@ -1,0 +1,102 @@
+% !TeX program = xelatex
+% Build from DATN: xelatex Slide_HUST_Week3.tex (twice).
+\documentclass[11pt,t,aspectratio=169]{beamer}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T5]{fontenc}
+  \usepackage[vietnamese]{babel}
+  \usepackage{lmodern}
+\else
+  \usepackage{fontspec}
+  \IfFontExistsTF{Arial}{\setsansfont{Arial}\setmainfont{Arial}}{\setsansfont{TeX Gyre Heros}\setmainfont{TeX Gyre Heros}}
+  \IfFontExistsTF{Consolas}{\setmonofont{Consolas}}{\setmonofont{Latin Modern Mono}}
+\fi
+\usepackage{tabularx,booktabs,array}
+\makeatletter
+\def\input@path{{DATN/}}
+\makeatother
+\newcommand{\hustHeaderHeight}{1.05cm}
+\usepackage[blue,169]{beamerthemeHUST}
+\graphicspath{{images/}{DATN/images/}}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\renewcommand{\slideContentTopPadding}{0pt}
+\setbeamersize{text margin left=0.65cm,text margin right=0.6cm}
+\setbeamertemplate{footline}{\vspace*{0.85cm}}
+\setbeamerfont{frametitle}{size=\fontsize{14}{17}\selectfont,series=\bfseries}
+\setbeamerfont{block title}{size=\normalsize,series=\bfseries}
+\setbeamercolor{block title}{fg=hustprimary,bg=hustprimary!10}
+\setbeamercolor{block body}{bg=black!3,fg=black}
+\setbeamercolor{itemize item}{fg=hustprimary}
+\setbeamertemplate{itemize items}[circle]
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\definecolor{passgreen}{HTML}{17643C}
+\definecolor{pending}{HTML}{995500}
+\newcommand{\good}[1]{\textcolor{passgreen}{\textbf{#1}}}
+\newcommand{\wait}[1]{\textcolor{pending}{\textbf{#1}}}
+\newcommand{\bad}[1]{\textcolor{red!75!black}{\textbf{#1}}}
+\newcommand{\src}[1]{\par\vspace{0.35em}{\scriptsize\color{black!65}#1}}
+\tikzset{box/.style={draw=hustprimary,rounded corners=2pt,fill=hustprimary!6,align=center,font=\small,minimum height=0.85cm},
+  flow/.style={-{Stealth[length=2mm]},thick,draw=hustprimary}}
+\hypersetup{unicode=true,colorlinks=true,urlcolor=hustprimary}
+\title{Truyền thanh bảo mật nhảy tần trên SoC FPGA}
+\author{Nguyễn Minh Sang -- 20226718}
+\date{22/10/2026}
+\begin{document}
+{\setbeamertemplate{background}{\includegraphics[width=\paperwidth,height=\paperheight]{hust-blue-169-title.png}}
+\begin{frame}[plain,noframenumbering]
+\begin{tikzpicture}[remember picture,overlay]
+\node[anchor=north west,inner sep=0pt,text width=7.1cm,xshift=0.65cm,yshift=-2cm] at (current page.north west) {
+  {\fontsize{9.5}{11}\selectfont\bfseries\color{hustprimary} BÁO CÁO TIẾN ĐỘ ĐỒ ÁN -- TUẦN 3\par}\vspace{0.22cm}
+  {\fontsize{18}{22}\selectfont\bfseries\color{hustprimary} TRUYỀN THANH\\BẢO MẬT NHẢY TẦN\par}\vspace{0.16cm}
+  {\fontsize{11.5}{14}\selectfont Tích hợp ML-KEM trên Zynq-7000\par}
+  {\fontsize{9.5}{12}\selectfont Kiểm chứng Thực nghiệm Phần cứng trên ZC702\par}\vspace{0.28cm}
+  {\fontsize{9.5}{12}\selectfont Sinh viên: Nguyễn Minh Sang -- 20226718\\GVHD: PGS. Trần Quang Vinh\par}\vspace{0.15cm}
+  {\fontsize{9}{11}\selectfont Đại học Bách khoa Hà Nội\\Chốt bằng chứng phần cứng: 22/10/2026}
+};
+\end{tikzpicture}
+\end{frame}}
+\useStyleHustFull
+\showPageNumber
+\begin{frame}{Lộ trình báo cáo tiến độ Tuần 3}
+\tableofcontents
+\vspace{0.4cm}
+\begin{block}{Nguyên tắc trung thực kỹ thuật (AGENTS.md)}
+Báo cáo chỉ tập trung vào các kết quả \good{ĐÃ XÁC THỰC TRÊN PHẦN CỨNG THẬT (BOARD ZC702)}.
+Các mô hình hóa phần mềm trên PC không đưa vào làm thành tích tuần này; toàn bộ việc kiểm chứng liên kết 2 nút độc lập được chuyển sang đo đạc trực tiếp trên phần cứng ở Tuần 4.
+\end{block}
+\end{frame}
+
+\input{week3_hardware_progress.tex}
+\input{week3_streaming_rekey.tex}
+\input{week3_benchmark_plan.tex}
+
+\appendix
+\begin{frame}{Tài liệu tham chiếu: Chuẩn mật mã \& Đề cương}
+\small
+\begin{enumerate}
+\item[ {[1]} ] \path{De_cuong_do_an_tot_nghiep_v3.pdf}, mục 3--6: mục tiêu, RQ1--RQ8 và T1--T10.
+\item[ {[2]} ] \href{https://csrc.nist.gov/pubs/fips/203/final}{NIST FIPS 203 (2024): ML-KEM (Module-Lattice-Based Key-Encapsulation Mechanism)}.
+\item[ {[3]} ] \href{https://csrc.nist.gov/pubs/sp/800/38/c/upd1/final}{NIST SP 800-38C: Chế độ xác thực mã hóa AES-CCM}.
+\item[ {[4]} ] \href{https://datatracker.ietf.org/doc/html/rfc5869}{RFC 5869: HMAC-based Extract-and-Expand Key Derivation Function (HKDF)}.
+\item[ {[5]} ] \href{https://csrc.nist.gov/pubs/sp/800/90/b/final}{NIST SP 800-90B: Đánh giá chất lượng nguồn entropy vật lý}.
+\end{enumerate}
+\src{Toàn bộ các thuật toán đều bám sát chặt chẽ theo tiêu chuẩn mật mã quốc tế mới nhất.}
+\end{frame}
+
+\begin{frame}{Hồ sơ Bằng chứng Thực nghiệm Phần cứng có thể Truy vết}
+\small
+\begin{block}{Artifacts đo đạc phần cứng thực tế trên Kit Xilinx ZC702}
+\begin{itemize}
+\item \path{archive/validated_runs/hopping_20261016_121859_2963f82c.zip}: Capture ILA 1.024 hop/64 kênh trên 3 mode.
+\item \path{docs/results/STREAMING_REKEY_BOARD_20261020.json}: Receipt luồng Scatter-Gather 1.25M mẫu qua 38 lần đổi khóa.
+\item \path{docs/results/SD_LATENCY_20261020.json}: Dữ liệu đo đạc 10.313 thao tác SD probe trên board (trễ cực đại 26,54 ms).
+\item \path{build/security/timing_summary.rpt}: Báo cáo Vivado STA đạt WNS $+0{,}134$ ns (100\% Timing Closure).
+\item \path{docs/status/STATUS.md}: Nhật ký trạng thái kỹ thuật và đối chiếu mã nguồn hệ thống.
+\end{itemize}
+\end{block}
+\src{Tất cả bằng chứng đều đi kèm checksum SHA-256 và tệp log phần cứng thô trong kho lưu trữ archive/.}
+\end{frame}
+
+\end{document}

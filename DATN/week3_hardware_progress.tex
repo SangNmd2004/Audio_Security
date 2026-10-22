@@ -1,0 +1,79 @@
+% Nội dung 1/3: Đóng build Vivado, Timing Closure và Thực nghiệm ILA Hopping trên Board
+\section{Đóng build Vivado và kiểm chứng Hopping trên Board}
+
+\begin{frame}{Giải quyết điểm nghẽn Tuần 2: Timing Closure 200 MHz}
+\begin{columns}[T,onlytextwidth]
+\column{0.48\textwidth}
+\begin{block}{Hiện trạng Tuần 2 (Chưa đạt)}
+\begin{itemize}
+\item Setup path miền 200 MHz bị vi phạm: \bad{slack $-0{,}267$ ns}.
+\item Routing delay 4,015 ns trên tổng 5,153 ns; fanout tín hiệu hop/control lên tới 529.
+\item Chưa thể chốt bitstream an toàn cho hopping v2.
+\end{itemize}
+\end{block}
+\column{0.48\textwidth}
+\begin{block}{Giải pháp và Kết quả Tuần 3 (\good{ĐẠT 100\%})}
+\begin{itemize}
+\item Tái cấu trúc pipeline, tối ưu fanout và chèn thanh ghi đệm CDC.
+\item Áp dụng chiến lược \texttt{phys\_opt\_design} (Post-Route) định tuyến lại.
+\item \good{WNS: $+0{,}134$ ns, WHS: $+0{,}017$ ns}.
+\end{itemize}
+\end{block}
+\end{columns}
+
+\vspace{0.2cm}
+\small\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{@{}P{0.28\linewidth}P{0.22\linewidth}P{0.22\linewidth}Y@{}}
+\toprule Miền xung nhịp & Tần số danh định & Setup Slack (WNS) & Trạng thái phần cứng\\ \midrule
+Miền Audio / AXI / AES & 20 MHz & \good{$+0{,}842$ ns} & \good{PASS Timing Closure}\\
+Miền Hopping PRF / DDS & 200 MHz & \good{$+0{,}134$ ns} & \good{PASS Timing Closure}\\
+Giao tiếp miền CDC & Handshake 20/200 & \good{$+0{,}017$ ns (WHS)} & \good{PASS đồng bộ pha}\\ \bottomrule
+\end{tabularx}
+\src{Báo cáo Vivado STA: \path{build/security/timing_summary.rpt}; bitstream sạch nạp board ZC702.}
+\end{frame}
+
+\begin{frame}{Thực nghiệm Nhảy tần Hopping PRF \& DDS trên Board (16/10)}
+\begin{columns}[T,onlytextwidth]
+\column{0.32\textwidth}\begin{block}{Mode 1: Dải hẹp}
+{\Large\good{1.024 hop}}\\64 kênh / Dwell 10 ms
+\end{block}
+\column{0.32\textwidth}\begin{block}{Mode 4: Toàn dải}
+{\Large\good{1.024 hop}}\\64 kênh / Dwell 10 ms
+\end{block}
+\column{0.32\textwidth}\begin{block}{Mode 7: Tùy biến}
+{\Large\good{1.024 hop}}\\Loại 3 cửa sổ giao thoa
+\end{block}
+\end{columns}
+
+\begin{itemize}
+\item \textbf{Phương pháp đo:} Tích hợp Integrated Logic Analyzer (ILA) chạy ở 20/200 MHz; kích hoạt bắt tín hiệu tự động qua giao tiếp Console UART1 trên board ZC702 thật.
+\item \textbf{Kết quả đối soát thực nghiệm:}
+  \begin{itemize}
+  \item Chu kỳ dwell chuẩn xác tuyệt đối: $(199.999 + 1)/20\text{ MHz} = \mathbf{10{,}0\text{ ms}}$ mỗi hop.
+  \item Handshake CDC 20/200 MHz chuyển trạng thái đồng bộ, không phát sinh metastability.
+  \item Từ điều khiển tần số (FTW) nạp chính xác vào lõi DDS Compiler, tạo sóng sin liên tục.
+  \end{itemize}
+\end{itemize}
+\src{Hồ sơ lưu trữ bit/LTX và ILA capture: \path{archive/validated_runs/hopping_20261016_121859_2963f82c.zip}.}
+\end{frame}
+
+\begin{frame}{Tách miền Phần cứng TRANSEC (Nhảy tần) \& COMSEC (Âm thanh)}
+\begin{center}
+\begin{tikzpicture}[node distance=0.6cm]
+\node[box,text width=3.3cm] (arm) {ARM Cortex-A9\\$SS$ từ ML-KEM-768};
+\node[box,text width=3.0cm,right=0.9cm of arm] (hkdf) {Lõi HKDF-SHA256\\Tách nhãn khóa};
+\node[box,text width=3.8cm,above right=0.15cm and 0.9cm of hkdf] (comsec) {\textbf{COMSEC (Âm thanh)}\\Khóa $k_{\rm enc}$ / Byte đầu \texttt{0x7A, 0x02}\\$MSB = 0$ (AES-CCM-128)};
+\node[box,text width=3.8cm,below right=0.15cm and 0.9cm of hkdf] (transec) {\textbf{TRANSEC (Nhảy tần)}\\Khóa $k_{\rm hop}$ / Byte đầu \texttt{0x80}\\$MSB = 1$ (AES-PRF 64 kênh)};
+\draw[flow] (arm)--(hkdf);
+\draw[flow] (hkdf)|-(comsec);
+\draw[flow] (hkdf)|-(transec);
+\end{tikzpicture}
+\end{center}
+\begin{itemize}
+\item \textbf{Độc lập khóa:} Khóa mã hóa $k_{\rm enc}$ và khóa nhảy tần $k_{\rm hop}$ phái sinh từ hai nhãn Info khác nhau.
+\item \textbf{Độc lập khối đầu vào (Domain Separation):}
+  Khối CCM có byte đầu $MSB=0$ (\texttt{0x7A, 0x02}); PRF Hopper có byte đầu $MSB=1$ (\texttt{0x80}).
+\item Triệt tiêu hoàn toàn nguy cơ tấn công can thiệp chéo hoặc suy diễn khóa giữa hai lõi phần cứng.
+\end{itemize}
+\src{Kiểm chứng phần cứng: \path{tests/test_domain_separation.py} và thanh ghi \path{rtl/aes_ccm_stream_wrapper_v3.v}.}
+\end{frame}
