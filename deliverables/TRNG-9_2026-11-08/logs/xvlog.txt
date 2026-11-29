@@ -1,6 +1,0 @@
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/XilinxProjects/project_3/deliverables/TRNG-9_2026-11-08/trng9_capture.sv" into library work
-INFO: [VRFC 10-311] analyzing module trng9_capture
-INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/XilinxProjects/project_3/deliverables/TRNG-9_2026-11-08/test_trng9.sv" into library work
-INFO: [VRFC 10-311] analyzing module capture_case
-WARNING: [VRFC 10-8426] non-net output port 'done' cannot be initialized at declaration in SystemVerilog mode [D:/XilinxProjects/project_3/deliverables/TRNG-9_2026-11-08/test_trng9.sv:2]
-INFO: [VRFC 10-311] analyzing module test_trng9

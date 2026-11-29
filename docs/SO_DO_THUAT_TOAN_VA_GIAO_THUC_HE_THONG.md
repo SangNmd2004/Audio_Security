@@ -39,5 +39,4 @@ Các hình SVG có thể mở trực tiếp; mỗi trang giữ mã Mermaid để
 7. Đánh dấu thiếu cleanup TMP, kiểm lỗi sync/close và trường hợp đuôi audio sát biên block.
 
 Xem [bảng đối chiếu mã và các sai lệch](results/DIAGRAM_AUDIT_20261022.md),
-[báo cáo kiến trúc](BAO_CAO_KIEN_TRUC_HE_THONG.md) và
-[đánh giá theo mức bằng chứng](BAO_CAO_DANH_GIA_HE_THONG_20261020.md).
+[kiến trúc và đánh giá bằng chứng hiện hành](../README.md).

@@ -11,7 +11,7 @@
 ## Bản đồ tài liệu
 - Tổng quan kiến trúc & luồng dữ liệu: [docs/00_overview.md](docs/00_overview.md)
 - Đặc tả tính năng: `docs/features/<feature>.md` (liệt kê đúng file sở hữu & giao diện)
-- Thanh ghi: [docs/interfaces/regmap.md](docs/interfaces/regmap.md) (nguồn: `regmap.yaml`) | API C: [docs/interfaces/sw-api.md](docs/interfaces/sw-api.md)
+- Thanh ghi V3: [docs/features/rekey-v3.md](docs/features/rekey-v3.md). `docs/interfaces/regmap.md`/YAML và một số API cũ là V2, không dùng thay hợp đồng V3.
 - Trạng thái & lỗi đã biết: [docs/status/STATUS.md](docs/status/STATUS.md)
 - Phiếu việc theo quy trình: `docs/tasks/TASK-*.md` (mẫu: `docs/tasks/TEMPLATE.md`)
 - Quyết định kiến trúc: `docs/decisions/ADR-*.md`

@@ -1,1 +1,0 @@
-PASS: V3 isolated build plan, explicit nominal policy, existing workspace unchanged

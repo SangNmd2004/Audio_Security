@@ -1,1 +1,0 @@
-PASS: 48 SG stress cases; 1..512 BDs, early EOF, faults, timeout, cleanup

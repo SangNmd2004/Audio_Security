@@ -19,6 +19,8 @@ Build/cache/run/simulation generated; WAV/WDB/VCD; bit/DCP/XSA/HDF/ELF; executab
 
 `reports/` giữ báo cáo, JSON/CSV, model/checker và bằng chứng văn bản. Một số manifest tham chiếu binary ngoài repo hoặc `build/`; chỉ kiểm được hash khi có thêm artifact. `.gitattributes` giữ byte của dữ liệu đã seal; không tự chuyển line ending raw data.
 
+Repo chỉ publish phần kỹ thuật: DATN, deliverables, Word/slide/LaTeX, bản xuất báo cáo văn xuôi và audit bảo trì được ignore, giữ local. Giữ PDF bài báo nguồn và biểu đồ kỹ thuật. README gốc là bản tổng hợp chính; các bản MD trùng và prompt bàn giao cũ đã xóa. Firmware hiện còn 19 file C; `vitis_main.c` cũ không thuộc build/test hiện hành đã loại.
+
 ## Tái lập
 
 1. Chọn thí nghiệm và đúng manifest/source hash, đọc phạm vi và test.

@@ -1,1 +1,0 @@
-"test_trng9" -s "trng9_sim" -debug "typical" 

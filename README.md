@@ -1,4 +1,4 @@
-# HỒ SƠ TỔNG HỢP VÀ REVIEW HỆ THỐNG ZC702
+# HỒ SƠ KỸ THUẬT HỆ THỐNG ZC702
 
 > Layout update 2026-11-29: firmware C/H moved to `firmware/src/` and `firmware/include/`; standalone tools moved to `tools/`. See [layout and IDE notes](docs/features/repository-layout.md). Frozen reports/source snapshots retain historical paths.
 
@@ -6,9 +6,9 @@
 
 **Ngày biên soạn: 29/11/2026. Mốc số liệu gần nhất: 26/11/2026.**
 
-Tải riêng file README.md này lên dịch vụ AI hoặc trang web hỗ trợ Markdown. Sơ đồ nằm ngay trong nội dung và không cần tệp ảnh. Tài liệu gom mô tả, thông số, quá trình triển khai, số liệu, đánh đổi, đóng góp, đường dẫn bằng chứng và yêu cầu review. Không có phép đo board mới trong lúc biên soạn.
+Tài liệu kỹ thuật tổng hợp kiến trúc, giao thức, mã nguồn, thông số, quá trình triển khai và bằng chứng đo. Sơ đồ nằm ngay trong nội dung. Không có phép đo board mới trong lúc biên soạn.
 
-**Giới hạn khi chỉ gửi README:** AI có thể đánh giá tính nhất quán thiết kế, phương pháp và kết luận; chưa thể nhận đã audit từng dòng nguồn hoặc kiểm lại raw data. Mã nguồn, WAV, bitstream và capture không được nhúng vào README. Các đường dẫn nội bộ là chỉ mục để tra cứu khi có repo, không phải tệp đã gửi lên web. Những phần chưa đủ bằng chứng phải ghi “chưa thể xác minh”, không mặc định PASS.
+**Phạm vi bằng chứng:** README mô tả kết quả và nguồn đối chiếu; mã nguồn, WAV, bitstream và capture không được nhúng vào tài liệu. Một số artifact giữ local và không có trong bản clone Git. Cần đúng nguồn/raw data khi kiểm độc lập; phần thiếu bằng chứng không mặc định PASS.
 
 ## Thứ tự đọc
 
@@ -16,11 +16,9 @@ Tải riêng file README.md này lên dịch vụ AI hoặc trang web hỗ trợ
 2. Phần 5–7: chức năng, mô hình và quá trình triển khai.
 3. Phần 8–11: kết quả audio, rekey/hopping, DDS, resource và timing.
 4. Phần 12–16: đánh đổi, đóng góp, mức hoàn thành, hồ sơ gốc và trích dẫn.
-5. Phụ lục A–E: thanh ghi V3, mã nguồn/test, tái lập và yêu cầu review cho AI.
+5. Phụ lục A–D: thanh ghi V3, mã nguồn, kiểm thử và tái lập.
 
 Khi có khác biệt, xác định cấu hình bằng manifest/hash rồi đối chiếu nguồn và receipt tương ứng. Không lấy ngày tài liệu mới hơn làm bằng chứng tự động rằng mọi nội dung đều đúng. V2, DMA Simple và các dòng pending cũ chỉ áp dụng mốc lịch sử của chúng. Bản README là đầu mối tổng hợp, không thay thế dữ liệu gốc.
-
-**Ngày biên soạn:** 29/11/2026. **Mốc số liệu phần cứng gần nhất được sử dụng:** 26/11/2026.
 
 Báo cáo tổng hợp quá trình thiết kế, triển khai và kiểm chứng hệ thống trên một kit ZC702. Báo cáo được lập từ mã đặc tả và các hồ sơ thực nghiệm đã lưu; không có phép đo mới trên board trong ngày biên soạn. Kiến trúc chính được mô tả là V3 dùng DMA Scatter-Gather (SG), epoch 32 bit và rekey theo slot. Các tài liệu V2 hoặc DMA Simple được giữ làm lịch sử, không dùng thay cho cấu hình hiện tại.
 
@@ -513,19 +511,3 @@ Hồ sơ bổ sung theo nhu cầu review gồm: nguồn và dependency đúng ha
 Phân biệt ba tầng: README là mô tả/kết luận; JSON/CSV/receipt là kết quả máy đọc; nguồn/model/raw data mới cho phép kiểm độc lập. Hash khớp xác nhận tệp không đổi so manifest, không tự chứng minh thuật toán đúng. Dữ liệu chỉ được nêu đường dẫn nhưng chưa upload vẫn chưa có trong đầu vào của AI.
 
 Giữ riêng V2/V3, Simple/SG, baseline ac8277…/production 046b2e…, fixture paired 44a697…/matched c93ddd…, simulation 599.934 mẫu/board 32.768 cặp và public master/KEM thật. Report ngày 25/11 ghi chưa so PC phải đọc cùng comparison ngày 26/11; riêng AR0121 vẫn chưa có so mẫu PC trong bộ này.
-
-## Phụ lục E. Prompt review gửi cho AI
-
-> Hãy review độc lập hồ sơ ZC702 này về kiến trúc, mật mã/rekey, DMA/cache/buffer, CDC, BPSK/DDS, kiểm thử, phương pháp đo và đóng góp nghiên cứu. Phân biệt thiết kế dự kiến với tính đúng đã kiểm chứng. Không mặc định tin nhãn PASS khi chưa đủ bằng chứng. Phạm vi là loopback số một nút, chưa RF/audio live hoặc giao thức peer được xác thực.
->
-> Đầu tiên nêu đã nhận những gì và còn thiếu gì. Nếu chỉ nhận README, đánh giá tính nhất quán và lỗ hổng lập luận, không nhận đã audit nguồn. Nếu có repo, đọc AGENTS.md, rà từng phân hệ và phụ thuộc; dùng script/tổng hợp cho file bị hạn chế. Không tự build, nạp kit hoặc sửa nguồn.
->
-> Kiểm tối thiểu: key/nonce và reset; nhãn HKDF/PRF/CTR; frame/AAD/endianness; release sau xác thực; sequence/replay; TX frame latch qua switch; pending/timeout RX; RX arm trước TX; target margin/overflow; epoch carry; buffer ownership/cache/IRQ; SD lỗi/EOF/publish/quiesce; CDC/data stability; ILA alignment; DDS quantization/pipeline/noise shaping; timing coverage; công bằng đối chứng và đơn vị thống kê.
->
-> Mỗi phát hiện cần mã, mức độ, bằng chứng, tình huống kích hoạt, ảnh hưởng, cách sửa và cách kiểm lại. Chỉ ghi file/dòng khi có nguồn thật; giả thuyết phải ghi cần kiểm thêm. Không bịa lỗi, vị trí hoặc số liệu. Cho phép kết luận một chỉ tiêu không hơn baseline.
->
-> Trả kết quả gồm: nhận xét tổng quan; bảng Critical/High/Medium/Low; ma trận kết luận–bằng chứng–giới hạn; mâu thuẫn phiên bản/tài liệu; đánh giá đối chứng và đóng góp; các phép kiểm còn thiếu; thứ tự sửa tối thiểu để hoàn thành phạm vi miền số. Không ép mở thêm thuật toán/RF ngoài mục tiêu.
-
-Các câu hỏi cuối cần trả lời: hệ thống đáp ứng mục tiêu miền số ở mức nào; phần nào chưa đủ bằng chứng; số nào được dùng bảo vệ và số nào chỉ tính toán; đóng góp thuộc triển khai/thực nghiệm hay thuật toán; còn việc bắt buộc gì trước demo/bảo vệ. Khi cần bổ sung, chỉ rõ file hoặc loại dữ liệu và câu hỏi mà dữ liệu đó giải quyết.
-
-**Ghi chú:** giữ nguyên giới hạn, ca lỗi và phân biệt phiên bản khi chia sẻ; không chỉ gửi bảng số tốt nhất. File đã độc lập về văn bản/sơ đồ, không cần ảnh phụ. Không có thao tác publish web, nạp board hoặc sửa nguồn chức năng trong quá trình tạo tài liệu này.

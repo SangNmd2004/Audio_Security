@@ -63,3 +63,43 @@ __pycache__/
 !/reports/**/*.log
 !/reports/**/*.jou
 !/reports/**/*.str
+
+# Technical-only repository: local thesis/presentation exports are not published.
+/DATN/
+/deliverables/
+*.doc
+*.docx
+*.docm
+*.dotx
+*.ppt
+*.pptx
+*.pptm
+*.potx
+*.tex
+*.sty
+*.aux
+*.bbl
+*.blg
+*.toc
+*.nav
+*.snm
+*.vrb
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Superseded narrative exports and maintenance/planning records stay local.
+/reports/system_summary_20261119/
+/reports/system_report_20261129/
+/reports/paper_comparison_plan_20261125/
+/reports/cleanup_git_20261129/
+/reports/repository_layout_20261129/
+/reports/technical_cleanup_20261129/
+/docs/tasks/SPRINT-*
+/docs/tasks/*PROGRESS*
+
+# Keep source papers and technical plot PDFs; exclude prose report exports.
+/reports/**/BAO_CAO_*.pdf
+/reports/**/KE_HOACH_*.pdf
+/reports/**/TONG_HOP_*.pdf
+/reports/**/TONG_HOP_*.md.snapshot

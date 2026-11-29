@@ -89,7 +89,7 @@ Bit/nonce/epoch32/CCM/RX gating theo `rekey-v3.md`; clock20/200 MHz giữ nguyê
 - `tests/test_sg_soak.py`:48 ca host,1/4/5/65/305/512 BD,24 phiên lặp,MAC/lỗi/timeout/close PASS.
 - SD multi-buffer đã triển khai cooperative worker,đo xilffs và board PASS20/10;chưa pacing48kHz.
   P0 còn:cleanup failed,sync/close,tail/final count;đọc lại mã18/11 xác nhận,cụ thể tại sd-multibuffer.md.
-- Handoff20/10: `../results/SG_SOAK_20261020.md`; prompt `../AI_SG_CONTINUE_PROMPT.md`.
+- Kết quả kỹ thuật20/10: `../results/SG_SOAK_20261020.md`; dùng đặc tả streaming và test hiện hành khi tái lập.
 
 ## Checkpoint và bằng chứng
 Mốc gốc: `archive/validated_runs/rekey_v3_board_20261017_101155_c5695477.zip`.

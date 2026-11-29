@@ -1,1 +1,0 @@
-PASS: nonblocking slot scheduler, in-flight evidence, RX promotion, deadline/overflow/refusal

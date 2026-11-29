@@ -4,7 +4,7 @@
 
 | Đường dẫn | Nội dung |
 |---|---|
-| `firmware/src/` | 20 file C ứng dụng/driver/audio/rekey, giữ nguyên nội dung lúc chuyển |
+| `firmware/src/` | 19 file C ứng dụng/driver/audio/rekey; app cũ vitis_main.c không còn dùng đã loại |
 | `firmware/include/` | 14 header firmware tương ứng |
 | `tools/python/` | Công cụ RRC, tham chiếu hopping và chuẩn bị nguồn KEM |
 | `tools/matlab/` | Ba công cụ phân tích audio/ILA/hopping |
@@ -12,7 +12,6 @@
 | `scripts/` | Build, kiểm tra và vận hành dự án; entry point hiện hành giữ vị trí |
 | `tests/` | Kiểm thử host/RTL và stub |
 | `rtl/`, `project_3.srcs/`, `ip/`, `ip_repo/` | Giữ cấu trúc phần cứng để không đổi tham chiếu Vivado |
-| `docs/legacy/` | Bốn tài liệu gốc chuyển khỏi thư mục gốc, không coi là đặc tả mới |
 | `research/`, `reports/`, `archive/` | Giữ vị trí thí nghiệm và bằng chứng |
 
 Hai header `api.h`, `board_config.h` giữ ở gốc vì là giao diện ổn định với dependency/board. `project_3.xpr`, XDC và COE giữ chỗ cũ; không tự sửa đường dẫn IP/BD hoặc build lại Vivado.
@@ -29,7 +28,7 @@ Chạy công cụ ở cwd gốc dự án, ví dụ `python tools/python/generate
 
 `tests/test_repository_layout.py` kiểm năm build profile từ cwd ngoài repo: source closure, không trùng source, include flags và workspace_mutation=false. `scripts/run_tests.py` có thêm test layout và build plan.
 
-`reports/repository_layout_20261129/layout_plan.json` ghi đường dẫn cũ/mới, commit gốc và hash trước chuyển. Thay đổi script được ghi riêng. Báo cáo/source snapshot đã seal không bị sửa để “cập nhật” đường dẫn; nếu chạy lại helper lịch sử trong reports, dùng mapping và entry point hiện hành thay vì sửa snapshot.
+Audit local `reports/repository_layout_20261129/layout_plan.json` ghi đường dẫn cũ/mới, commit gốc và hash trước chuyển; folder audit không còn publish. Báo cáo/source snapshot đã seal không bị sửa để đổi đường dẫn; dùng entry point hiện hành khi tái lập. README gốc là bản tổng hợp duy nhất, các bản trùng/prompt bàn giao cũ đã loại.
 
 XPR hoặc Vitis app bên ngoài repo có thể chứa đường dẫn source tuyệt đối cũ. Build script offline đã cập nhật; không khẳng định workspace IDE bên ngoài tự cập nhật. Import/relink nguồn từ firmware khi làm việc trong IDE, không dùng một build không phù hợp làm bằng chứng cho board.
 

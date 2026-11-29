@@ -1,1 +1,0 @@
-PASS: SG SDK adapter: finite replay, streaming pool reap, wrap/cache/IRQ, fault checks

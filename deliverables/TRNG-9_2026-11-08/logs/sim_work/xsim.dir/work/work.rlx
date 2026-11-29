@@ -1,7 +1,0 @@
-0.7
-2020.2
-Nov 18 2020
-09:47:47
-D:/XilinxProjects/project_3/deliverables/TRNG-9_2026-11-08/test_trng9.sv,1794141012,systemVerilog,,,,capture_case;test_trng9,,,,,,,,
-D:/XilinxProjects/project_3/deliverables/TRNG-9_2026-11-08/trng9_capture.sv,1794140915,systemVerilog,,D:/XilinxProjects/project_3/deliverables/TRNG-9_2026-11-08/test_trng9.sv,,trng9_capture,,,,,,,,
-D:/XilinxProjects/project_3/third_party/neoTRNG/neoTRNG.vhd,1791969576,vhdl2008,,,,neotrng;neotrng_cell,,,,,,,,

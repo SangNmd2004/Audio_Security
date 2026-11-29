@@ -1,7 +1,0 @@
-{
-  "credential_findings": [],
-  "key_material_candidates_for_review": [],
-  "gitlinks": [],
-  "oversize_files": [],
-  "scope": "Heuristic scan, no token values printed; test fixtures must be distinguished from production secrets."
-}
