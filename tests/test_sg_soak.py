@@ -58,8 +58,8 @@ def main():
             (path/name).write_text(text)
         exe = path/'stress.exe'
         subprocess.run([shutil.which('gcc'), '-O2', '-Wall', '-Wextra', '-Werror',
-                        '-Wno-misleading-indentation', '-I'+str(ROOT), '-I'+str(path),
-                        *[str(ROOT/n) for n in ('rekey_sg_dma.c', 'sg_ownership.c',
+                        '-Wno-misleading-indentation', '-I'+str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'), '-I'+str(path),
+                        *[str(ROOT/'firmware/src'/n) for n in ('rekey_sg_dma.c', 'sg_ownership.c',
                                                'rekey_async.c', 'rekey_v3_hw.c')],
                         str(path/'test.c'), '-o', str(exe)], check=True)
         for case in cases:

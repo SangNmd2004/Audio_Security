@@ -62,7 +62,7 @@ RX ARM trước TX; staging bất biến khi armed. Không sửa pending key tro
   Caller phải báo file lỗi; rekey bình thường không dùng CLEAR. AES schedule cần clock để nạp khóa 0.
 
 ## File và kiểm thử
-- Session/KDF: `rekey_v3_session.h/.c`; begin từ SS/session mới, prepare không đổi active,
+- Session/KDF: `firmware/include/rekey_v3_session.h` / `firmware/src/rekey_v3_session.c`; begin từ SS/session mới, prepare không đổi active,
   activate theo epoch TX đã xác nhận; clear xóa khóa. Không tự tạo entropy hoặc gọi KEM khi prepare.
 - `python tests/test_rekey_v3_session.py`: HKDF so Python độc lập, 11 epoch,
   lỗi hai lời gọi HKDF, overflow, staging và xóa khóa; chỉ host, chưa board.
@@ -76,13 +76,13 @@ RX ARM trước TX; staging bất biến khi armed. Không sửa pending key tro
   3 rekey với stall cả hai chiều; 0 mất/lặp/đảo symbol. Test này không chứa ADPCM/FIR.
   Gồm abort khi TX PACK/RX RELEASE đang stall và armed; từ chối khởi tạo lại cùng session.
   Có ca carry epoch 255→256 (nạp nhanh trạng thái đầu 255 trong testbench), đọc lại đủ 32-bit.
-- Driver: `rekey_v3_hw.h/.c`, `python tests/test_rekey_v3_hw.py` kiểm tra MMIO mock:
+- Driver: `firmware/include/rekey_v3_hw.h` / `firmware/src/rekey_v3_hw.c`, `python tests/test_rekey_v3_hw.py` kiểm tra MMIO mock:
   RX arm trước TX, endian, TX acknowledgment, giữ RX pending, overflow và abort.
   SW yêu cầu target cách >=8 slot; prepare chỉ HKDF, không ghi đè bank RX đang chờ.
-- SD backend: `rekey_v3_audio.h/.c`, `python tests/test_rekey_v3_audio.py` (6 mock case).
-  Dùng lại `audio_sd_loopback.c`, giữ codec/FIR giữa block; DMA Simple chờ drain trước ARM.
+- SD backend: `firmware/include/rekey_v3_audio.h` / `firmware/src/rekey_v3_audio.c`, `python tests/test_rekey_v3_audio.py` (6 mock case).
+  Dùng lại `firmware/src/audio_sd_loopback.c`, giữ codec/FIR giữa block; DMA Simple chờ drain trước ARM.
   DMA/timeout/MAC lỗi thì abort và không công bố WAV hoàn tất; một lần chạy cho mỗi lần nạp PL.
-- App: `rekey_v3_main.c`, `python tests/test_rekey_v3_app.py` (7 mock case).
+- App: `firmware/src/rekey_v3_main.c`, `python tests/test_rekey_v3_app.py` (7 mock case).
   UART1/115200 qua console đã kiểm thử; menu 6 lập phiên KEM một lần, S rekey, B baseline, D trạng thái.
   Period=199999 tại 20 MHz (~100 hop/s); pending RX timeout=10 s, lead=8 slot (~80 ms).
   Rekey SD hiện theo block 32768 mẫu, không phải lịch âm thanh thời gian thực 1 giây.

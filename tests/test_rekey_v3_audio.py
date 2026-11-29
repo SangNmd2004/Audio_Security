@@ -55,7 +55,7 @@ int main(int argc,char **argv) {
 }
 '''
 def main():
-    assert (ROOT/'rekey_v3_audio.c').exists(),'RED: V3 audio backend missing'
+    assert (ROOT/'firmware/src/rekey_v3_audio.c').exists(),'RED: V3 audio backend missing'
     out=ROOT/'build/security/rekey_v3_audio_tests';out.mkdir(parents=True,exist_ok=True)
     with tempfile.TemporaryDirectory(dir=out) as name:
         p=Path(name)
@@ -64,7 +64,7 @@ def main():
         (p/'sleep.h').write_text('void usleep(unsigned);\n');(p/'test.c').write_text(HARNESS)
         (p/'xtime_l.h').write_text('#include <stdint.h>\ntypedef uint64_t XTime;\n#define COUNTS_PER_SECOND 333333333u\nvoid XTime_GetTime(XTime*);\n')
         exe=p/'test.exe';subprocess.run([shutil.which('gcc'),'-Wall','-Wextra','-Werror','-O2',
-            '-I'+str(p),'-I'+str(ROOT),str(ROOT/'rekey_v3_audio.c'),str(p/'test.c'),'-o',str(exe)],check=True)
+            '-I'+str(p),'-I'+str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'),str(ROOT/'firmware/src/rekey_v3_audio.c'),str(p/'test.c'),'-o',str(exe)],check=True)
         for case in range(6):
             r=subprocess.run([str(exe),str(case)],check=True,capture_output=True,text=True)
             if case==0:assert 'WAIT_US=' in r.stdout and 'KDF_US=' in r.stdout

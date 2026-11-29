@@ -11,7 +11,7 @@ sources = [str(p) for p in (ROOT / 'mlkem_src').glob('*.c')]
 dll = OUT / 'security_test.dll'
 if not dll.exists():
     subprocess.run(['gcc', '-shared', '-O2', '-Wall', '-Wextra', '-Werror',
-                    '-I' + str(ROOT), '-I' + str(ROOT / 'mlkem_src'),
+                    '-I' + str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'), '-I' + str(ROOT / 'mlkem_src'),
                     *sources, str(ROOT / 'tests/entropy_test_provider.c'),
                     '-lbcrypt', '-o', str(dll)], check=True)
 

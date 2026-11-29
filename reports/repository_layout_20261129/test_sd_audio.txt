@@ -1,0 +1,1 @@
+SD_AUDIO_PASS: 21 cases, exact counts/tail/readback/CRC, short I/O/DMA/rekey failures, malformed WAV, preserves existing files

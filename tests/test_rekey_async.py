@@ -40,12 +40,12 @@ int main(void){
 }
 '''
 def main():
-    assert (ROOT/'rekey_async.c').exists(),'RED: asynchronous scheduler missing'
+    assert (ROOT/'firmware/src/rekey_async.c').exists(),'RED: asynchronous scheduler missing'
     out=ROOT/'build/security/rekey_async_tests';out.mkdir(parents=True,exist_ok=True)
     with tempfile.TemporaryDirectory(dir=out) as folder:
         p=Path(folder);(p/'test.c').write_text(HARNESS);exe=p/'test.exe'
-        subprocess.run([shutil.which('gcc'),'-Wall','-Wextra','-Werror','-O2','-I'+str(ROOT),
-            str(ROOT/'rekey_async.c'),str(p/'test.c'),'-o',str(exe)],check=True)
+        subprocess.run([shutil.which('gcc'),'-Wall','-Wextra','-Werror','-O2','-I'+str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'),
+            str(ROOT/'firmware/src/rekey_async.c'),str(p/'test.c'),'-o',str(exe)],check=True)
         subprocess.run([str(exe)],check=True)
     (out/'results.json').write_text(json.dumps({'status':'SCHEDULER_HOST_PASS','board':False,'rekeys':3},indent=2))
     print('PASS: nonblocking slot scheduler, in-flight evidence, RX promotion, deadline/overflow/refusal')

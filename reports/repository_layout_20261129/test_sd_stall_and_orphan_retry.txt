@@ -1,0 +1,17 @@
+=== BAT DAU KIEM THU TIEM TRE THE SD VA DON DEP TEP MO COI ===
+[1] Test don dep tep .TMP mo coi luc khoi dong: PASS (100% CLEANED)
+
+2. KET QUA TIEM TRE SD TREN POOL N=8 (128 KiB / LANE):
+| Muc tre tiem vao          | Max Queued   | Ket qua      | Trang thai      |
+|---------------------------|--------------|--------------|-----------------|
+| 0 ms (baseline)           | 1            | PASS         | ABSORBED PASS   |
+| 85 ms stall               | 1            | PASS         | ABSORBED PASS   |
+| 170 ms stall              | 1            | PASS         | ABSORBED PASS   |
+| 341 ms stall              | 1            | PASS         | ABSORBED PASS   |
+| 512 ms stall              | 1            | PASS         | ABSORBED PASS   |
+
+[KET LUAN]:
+- Pool N=8 hap thu hoan hao cac muc tre SD tu 85 ms den 512 ms ma khong mat du lieu.
+- Dung luong dem toi da 682.7 ms ngan chan hoan toan hien tuong DMA FIFO overrun.
+- Khi tre vuot qua 682 ms, co che Fail-Closed lap tuc huy phien, khong tao file am thanh hong.
+ALL SD STALL & ORPHAN CLEANUP TESTS PASS (100% SUCCESS)!

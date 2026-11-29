@@ -31,8 +31,8 @@ def main():
         (p/'xtime_l.h').write_text('#include <stdint.h>\ntypedef uint64_t XTime;\n#define COUNTS_PER_SECOND 1000000u\nvoid XTime_GetTime(XTime*);\n')
         (p/'sleep.h').write_text('void usleep(unsigned);\n')
         exe=p/'test.exe'
-        subprocess.run([shutil.which('gcc'),'-O2','-Wall','-Wextra','-Werror','-Wno-misleading-indentation','-I'+str(ROOT),'-I'+str(p),
-          *[str(ROOT/n) for n in ['rekey_sg_dma.c','sg_ownership.c','rekey_async.c','rekey_v3_hw.c']],str(p/'test.c'),'-o',str(exe)],check=True)
+        subprocess.run([shutil.which('gcc'),'-O2','-Wall','-Wextra','-Werror','-Wno-misleading-indentation','-I'+str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'),'-I'+str(p),
+          *[str(ROOT/'firmware/src'/n) for n in ['rekey_sg_dma.c','sg_ownership.c','rekey_async.c','rekey_v3_hw.c']],str(p/'test.c'),'-o',str(exe)],check=True)
         for case in range(11):
             r=subprocess.run([str(exe),str(case)],capture_output=True,text=True)
             if r.returncode:raise AssertionError(f'case {case}: {r.stdout} {r.stderr}')

@@ -51,7 +51,7 @@ int main(int argc,char **argv){fault=argc>1?atoi(argv[1]):0;
  return 0;}
 '''
 def main():
-    assert (ROOT/'rekey_v3_main.c').exists(),'RED: V3 application missing'
+    assert (ROOT/'firmware/src/rekey_v3_main.c').exists(),'RED: V3 application missing'
     out=ROOT/'build/security/rekey_v3_app_tests';out.mkdir(parents=True,exist_ok=True)
     with tempfile.TemporaryDirectory(dir=out) as name:
         p=Path(name);(p/'xil_io.h').write_text('#include <stdint.h>\nuint32_t Xil_In32(uintptr_t);\nvoid Xil_Out32(uintptr_t,uint32_t);\n')
@@ -60,7 +60,7 @@ def main():
         (p/'test.c').write_text('#include <stdlib.h>\n'+HARNESS)
         for variant in range(4):
             exe=p/f'test{variant}.exe';subprocess.run([shutil.which('gcc'),'-Wall','-Wextra','-Werror','-O2',
-                f'-DSECURITY_ASYNC_REPLAY={int(variant>0)}',f'-DSECURITY_SG_REPLAY={int(variant>=2)}',f'-DSECURITY_CUSTOM_ANALOG_BOARD={int(variant==3)}','-I'+str(p),'-I'+str(ROOT),str(p/'test.c'),'-o',str(exe)],check=True)
+                f'-DSECURITY_ASYNC_REPLAY={int(variant>0)}',f'-DSECURITY_SG_REPLAY={int(variant>=2)}',f'-DSECURITY_CUSTOM_ANALOG_BOARD={int(variant==3)}','-I'+str(p),'-I'+str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'),str(p/'test.c'),'-o',str(exe)],check=True)
             for case in range(8 if variant==3 else 7):subprocess.run([str(exe),str(case)],check=True,capture_output=True)
     (out/'results.json').write_text(json.dumps({'status':'APP_MOCK_PASS','cases':29,'board':False},indent=2))
     print('PASS: V3 app KEM/entropy/path guards and analog failure before menu/KEM/audio (29 cases)')

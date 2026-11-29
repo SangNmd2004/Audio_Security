@@ -1,5 +1,6 @@
 """Freeze SD board PASS evidence without rebuilding or programming hardware."""
 from pathlib import Path
+from project_paths import project_file
 from datetime import datetime, timezone, timedelta
 import argparse, hashlib, json, shutil, subprocess, sys, zipfile
 import xml.etree.ElementTree as ET
@@ -60,7 +61,7 @@ def main():
                 copy(f,'source/'+f.relative_to(ROOT).as_posix())
     for name_ in ['vitis_main_custom_board.c','audio_sd_loopback.c','audio_sd_loopback.h',
                   'security_registers.h','security_board_profile.h','board_config.h','api.h','dac3171_constraints.xdc']:
-        copy(ROOT/name_,'source/'+name_)
+        copy(project_file(name_),'source/'+name_)
     for directory in ['scripts','tests']:
         for f in sorted((ROOT/directory).rglob('*')):
             if f.is_file() and '__pycache__' not in f.parts and f.suffix.lower() in ('.py','.tcl','.c','.h','.v','.sv','.vhd'):

@@ -198,7 +198,7 @@ def main():
         exe = p / 'test.exe'
         subprocess.run([
             gcc, '-std=c99', '-Wall', '-Wextra', '-Werror', '-Wno-unused-function',
-            '-I' + str(p), '-I' + str(ROOT), str(p / 'test.c'), str(ROOT / 'sg_ownership.c'), '-o', str(exe)
+            '-I' + str(p), '-I' + str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'), str(p / 'test.c'), str(ROOT / 'firmware/src/sg_ownership.c'), '-o', str(exe)
         ], check=True)
         res = subprocess.run([str(exe)], check=True, capture_output=True, text=True)
         assert 'SG_XILINX_ALL_PASS' in res.stdout

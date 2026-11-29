@@ -1,5 +1,6 @@
 """Compile V3 separately; never edits the IDE app, BSP, baseline bit or source copies."""
 from pathlib import Path
+from project_paths import project_file
 import argparse,hashlib,json,subprocess
 ROOT=Path(__file__).resolve().parents[1]
 VITIS=Path('D:/Xilinx/Vitis/2020.2')
@@ -14,17 +15,17 @@ def plan(args):
     variant='rekey_sg_firmware' if sg else 'rekey_async_firmware' if async_rekey else 'rekey_v3_firmware'
     if analog:variant='rekey_sg_analog_firmware'
     out=ROOT/'build/security'/(variant+('_nominal' if args.nominal_lab else '_default'))
-    sources=[ROOT/name for name in ['rekey_v3_main.c','rekey_v3_session.c','rekey_v3_hw.c',
+    sources=[project_file(name) for name in ['rekey_v3_main.c','rekey_v3_session.c','rekey_v3_hw.c',
              'rekey_v3_audio.c','audio_sd_loopback.c','hop_diagnostic_uart.c']]
-    if async_rekey:sources += [ROOT/n for n in ['audio_ram_file.c','rekey_async.c']]
-    if sg:sources += [ROOT/n for n in ['sg_ownership.c','sg_xilinx.c','rekey_sg_dma.c','rekey_sg_audio.c']]
-    elif async_rekey:sources += [ROOT/n for n in ['rekey_async_dma.c','rekey_async_audio.c']]
+    if async_rekey:sources += [project_file(n) for n in ['audio_ram_file.c','rekey_async.c']]
+    if sg:sources += [project_file(n) for n in ['sg_ownership.c','sg_xilinx.c','rekey_sg_dma.c','rekey_sg_audio.c']]
+    elif async_rekey:sources += [project_file(n) for n in ['rekey_async_dma.c','rekey_async_audio.c']]
     # Compiler consumes the established crypto library; do not dump its contents.
     sources+=sorted((ROOT/'mlkem_src').glob('*.c'))
     flags=['-Wall','-Wextra','-O2','-g3','-mcpu=cortex-a9','-mfpu=vfpv3','-mfloat-abi=hard',
-           '-I'+str(bsp/'bspinclude/include'),'-I'+str(ROOT),'-I'+str(ROOT/'mlkem_src')]
-    if stream:sources += [ROOT/n for n in ['sd_stream_worker.c','sd_latency_probe.c']]
-    if analog:sources += [ROOT/'analog_board.c'];flags+=['-DSECURITY_CUSTOM_ANALOG_BOARD=1']
+           '-I'+str(bsp/'bspinclude/include'),'-I'+str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'),'-I'+str(ROOT/'mlkem_src')]
+    if stream:sources += [project_file(n) for n in ['sd_stream_worker.c','sd_latency_probe.c']]
+    if analog:sources += [ROOT/'firmware/src/analog_board.c'];flags+=['-DSECURITY_CUSTOM_ANALOG_BOARD=1']
     if args.nominal_lab:flags+=['-DSECURITY_NOMINAL_LOOPBACK_TEST=1']
     if async_rekey:flags+=['-DSECURITY_ASYNC_REPLAY=1']
     if sg:flags+=['-DSECURITY_SG_REPLAY=1']

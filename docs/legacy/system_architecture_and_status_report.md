@@ -83,7 +83,7 @@ flowchart TD
 ### 3.2. Phân hệ Điều chế Số & Nâng Tần (DUC - 200 MHz)
 * **BPSK Mapper:** Ánh xạ bit `0` thành $+32767$, bit `1` thành $-32768$ (định dạng Signed 16-bit).
 * **Bộ lọc RRC (Root-Raised Cosine):**
-  * Hệ số lưu tại [rrc_filter.coe](file:///d:/XilinxProjects/project_3/rrc_filter.coe), hệ số dốc cuộn $\alpha = 0.35$.
+  * Hệ số lưu tại [rrc_filter.coe](../../file:/d:/XilinxProjects/project_3/rrc_filter.coe), hệ số dốc cuộn $\alpha = 0.35$.
   * Hệ số nội suy: $\times 4$ ($Fs_{out} = 5\text{ MSPS}$).
 * **Bộ lọc CIC (Cascaded Integrator-Comb):**
   * Cấu trúc: 5 tầng (Stages = 5), Differential Delay = 1.
@@ -113,7 +113,7 @@ flowchart TD
 
 ## 4. BẢNG TẬP LỆNH ĐIỀU KHIỂN & CHẾ ĐỘ THỬ NGHIỆM TRÊN VITIS
 
-Firmware chính [vitis_main_custom_board.c](file:///d:/XilinxProjects/project_3/vitis_main_custom_board.c) cung cấp menu tương tác trực tiếp qua cổng COM UART (Baudrate 115200):
+Firmware chính [vitis_main_custom_board.c](../../file:/d:/XilinxProjects/project_3/vitis_main_custom_board.c) cung cấp menu tương tác trực tiếp qua cổng COM UART (Baudrate 115200):
 
 | Phím Bấm | Chế Độ Hoạt Động | Băng Tần Quét / Nhảy | Tốc Độ Nhảy (Hops/sec) | Ứng Dụng Thực Chiến / Kiểm Thử |
 | :---: | :--- | :---: | :---: | :--- |
@@ -138,9 +138,9 @@ Firmware chính [vitis_main_custom_board.c](file:///d:/XilinxProjects/project_3/
   * Đo kiểm trên `hw_ila_1` tại thanh ghi Tuning Word `0x147AE144`: 
     Tần số giải mã $f_{out} = \frac{75,161,924 \times 200\text{ MHz}}{2^{28}} = \mathbf{56.000\text{ MHz}}$ chính xác $100\%$ đến từng chu kỳ.
 * **Độ hỗn loạn Entropy của Lõi Mật mã:**
-  * File kiểm chứng [danh_gia_entropy.py](file:///d:/XilinxProjects/project_3/Measure/danh_gia_entropy.py) thực thi trên luồng dữ liệu thực tế đạt **7.9999 / 8.0000** (xấp xỉ mức lý tưởng của nhiễu trắng toán học).
+  * File kiểm chứng [danh_gia_entropy.py](../../file:/d:/XilinxProjects/project_3/Measure/danh_gia_entropy.py) thực thi trên luồng dữ liệu thực tế đạt **7.9999 / 8.0000** (xấp xỉ mức lý tưởng của nhiễu trắng toán học).
 * **Tính nhất quán của Máy sinh mã PRF:**
-  * File kiểm chứng [compare_hops.py](file:///d:/XilinxProjects/project_3/compare_hops.py) đối chiếu **10,000 slot nhảy tần** trích xuất từ phần cứng FPGA với mô hình Python: **Trùng khớp 10,000/10,000 mẫu (0 sai khác)**.
+  * File kiểm chứng [compare_hops.py](../../file:/d:/XilinxProjects/project_3/compare_hops.py) đối chiếu **10,000 slot nhảy tần** trích xuất từ phần cứng FPGA với mô hình Python: **Trùng khớp 10,000/10,000 mẫu (0 sai khác)**.
 
 ### 5.2. Đo kiểm Thực Tế Trên Máy Phân Tích Phổ (Keysight FieldFox N9934C 6.5 GHz)
 1. **Kiểm tra Nhảy tần SINCGARS (Phím 1):**
@@ -159,16 +159,16 @@ Firmware chính [vitis_main_custom_board.c](file:///d:/XilinxProjects/project_3/
 
 | Nhóm Tài Nguyên | Tên File / Đường Dẫn | Vai Trò Kỹ Thuật |
 | :--- | :--- | :--- |
-| **Vivado Project** | [project_3.xpr](file:///d:/XilinxProjects/project_3/project_3.xpr) | Toàn bộ thiết kế Block Design, IP cores và ràng buộc |
-| **Chỉ mục đo kiểm** | [TEST_AND_RESULTS_INDEX.md](file:///d:/XilinxProjects/project_3/TEST_AND_RESULTS_INDEX.md) | Bản đồ chỉ mục toàn bộ file dữ liệu và kết quả đo đạc |
-| **Firmware C** | [vitis_main_custom_board.c](file:///d:/XilinxProjects/project_3/vitis_main_custom_board.c) | Mã nguồn C điều khiển Vitis, thuật toán Kyber768 và Menu |
-| **Cấu hình PLL** | [board_config.h](file:///d:/XilinxProjects/project_3/board_config.h) | Bảng mã Hex 5 thanh ghi cấu hình tần số RF LO 2.47 GHz |
-| **Thư viện PQC** | [mlkem_src/](file:///d:/XilinxProjects/project_3/mlkem_src/) | Mã nguồn C chuẩn NIST FIPS 203 (ML-KEM-768) |
-| **Phân tích DAC** | [verify_ila_dac.m](file:///d:/XilinxProjects/project_3/verify_ila_dac.m) | Script MATLAB tự động tính Vpp, Crest factor và vẽ FFT |
-| **Phân tích Nhảy tần**| [verify_hopping_and_sweep.m](file:///d:/XilinxProjects/project_3/verify_hopping_and_sweep.m) | Script MATLAB vẽ phổ thời gian STFT và bậc thang nhảy tần |
-| **Đối soát 10k Hops**| [compare_hops.py](file:///d:/XilinxProjects/project_3/compare_hops.py) | Script Python kiểm tra tính đúng đắn chuỗi giả ngẫu nhiên |
-| **Hồ sơ Lab** | [Measure/](file:///d:/XilinxProjects/project_3/Measure/) | Báo cáo công suất, thời gian, tài nguyên và file âm thanh |
-| **Bảo vệ Đồ án** | [DATN/](file:///d:/XilinxProjects/project_3/DATN/) | Slide thuyết trình LaTeX Beamer và hình vẽ sơ đồ khối |
+| **Vivado Project** | [project_3.xpr](../../file:/d:/XilinxProjects/project_3/project_3.xpr) | Toàn bộ thiết kế Block Design, IP cores và ràng buộc |
+| **Chỉ mục đo kiểm** | [TEST_AND_RESULTS_INDEX.md](../../file:/d:/XilinxProjects/project_3/TEST_AND_RESULTS_INDEX.md) | Bản đồ chỉ mục toàn bộ file dữ liệu và kết quả đo đạc |
+| **Firmware C** | [vitis_main_custom_board.c](../../file:/d:/XilinxProjects/project_3/vitis_main_custom_board.c) | Mã nguồn C điều khiển Vitis, thuật toán Kyber768 và Menu |
+| **Cấu hình PLL** | [board_config.h](../../file:/d:/XilinxProjects/project_3/board_config.h) | Bảng mã Hex 5 thanh ghi cấu hình tần số RF LO 2.47 GHz |
+| **Thư viện PQC** | [mlkem_src/](../../file:/d:/XilinxProjects/project_3/mlkem_src) | Mã nguồn C chuẩn NIST FIPS 203 (ML-KEM-768) |
+| **Phân tích DAC** | [verify_ila_dac.m](../../file:/d:/XilinxProjects/project_3/verify_ila_dac.m) | Script MATLAB tự động tính Vpp, Crest factor và vẽ FFT |
+| **Phân tích Nhảy tần**| [verify_hopping_and_sweep.m](../../file:/d:/XilinxProjects/project_3/verify_hopping_and_sweep.m) | Script MATLAB vẽ phổ thời gian STFT và bậc thang nhảy tần |
+| **Đối soát 10k Hops**| [compare_hops.py](../../file:/d:/XilinxProjects/project_3/compare_hops.py) | Script Python kiểm tra tính đúng đắn chuỗi giả ngẫu nhiên |
+| **Hồ sơ Lab** | [Measure/](../../file:/d:/XilinxProjects/project_3/Measure) | Báo cáo công suất, thời gian, tài nguyên và file âm thanh |
+| **Bảo vệ Đồ án** | [DATN/](../../file:/d:/XilinxProjects/project_3/DATN) | Slide thuyết trình LaTeX Beamer và hình vẽ sơ đồ khối |
 
 ---
 

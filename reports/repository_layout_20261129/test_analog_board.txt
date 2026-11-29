@@ -1,0 +1,1 @@
+PASS: analog legacy profile, 25 cases, routing/bytes/errors/cleanup

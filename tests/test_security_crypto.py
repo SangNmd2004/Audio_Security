@@ -6,7 +6,7 @@ ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'build/security'; OUT.mkdir(parents=True,exist_ok=True)
 sources=[str(p) for p in (ROOT/'mlkem_src').glob('*.c')]
 dll=OUT/'security_test.dll'
-subprocess.run(['gcc','-shared','-O2','-Wall','-Wextra','-Werror','-I'+str(ROOT),'-I'+str(ROOT/'mlkem_src'),
+subprocess.run(['gcc','-shared','-O2','-Wall','-Wextra','-Werror','-I'+str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'),'-I'+str(ROOT/'mlkem_src'),
                 *sources,str(ROOT/'tests/entropy_test_provider.c'),'-lbcrypt','-o',str(dll)],check=True)
 lib=c.CDLL(str(dll))
 B=c.c_ubyte
@@ -59,7 +59,7 @@ result={'HMAC_RFC4231':'PASS','HKDF_RFC5869_case1':'PASS','DRBG_python_crosschec
         'note':'Deterministic entropy is test-only; no TRNG assessment or ACVP certification.'}
 # Exercise the production Windows entropy provider without the test override.
 osdll=OUT/'security_os_rng.dll'
-subprocess.run(['gcc','-shared','-O2','-Wall','-Wextra','-Werror','-I'+str(ROOT),'-I'+str(ROOT/'mlkem_src'),
+subprocess.run(['gcc','-shared','-O2','-Wall','-Wextra','-Werror','-I'+str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'),'-I'+str(ROOT/'mlkem_src'),
                 *sources,'-lbcrypt','-o',str(osdll)],check=True)
 oslib=c.CDLL(str(osdll)); first=(B*64)(); second=(B*64)()
 assert oslib.PQCLEAN_randombytes(first,64)==0

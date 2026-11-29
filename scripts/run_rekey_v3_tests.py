@@ -26,7 +26,7 @@ def main():
         firmware[profile]=dict(status='ARM_BUILD_PASS' if good else 'MISSING_OR_CHANGED',sha256=record.get('sha256'))
         print('ARM_'+profile+': '+firmware[profile]['status'],flush=True)
     files=[]
-    for folder,pattern in [('', 'rekey_v3_*'),('rtl','*v3*.v'),('tests','*rekey_v3*'),('scripts','*rekey_v3*')]:
+    for folder,pattern in [('firmware/src', 'rekey_v3_*'),('firmware/include', 'rekey_v3_*'),('rtl','*v3*.v'),('tests','*rekey_v3*'),('scripts','*rekey_v3*')]:
         files.extend(p for p in (ROOT/folder).glob(pattern) if p.is_file())
     passed=all(x['status']=='PASS' for x in results) and all(x['status']=='ARM_BUILD_PASS' for x in firmware.values())
     report=dict(status='PRE_BITSTREAM_PASS' if passed else 'FAIL',utc=datetime.now(timezone.utc).isoformat(),

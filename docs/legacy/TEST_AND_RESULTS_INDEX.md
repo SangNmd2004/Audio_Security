@@ -117,7 +117,7 @@ Thư mục `Measure/` chứa trọn vẹn các kết quả đo đạc chính th�
 
 ## SD audio across rekeys (2026-10-15)
 
-**Board milestone PASS, including baseline equality:** [docs/SD_AUDIO_PASS_BASELINE.md](docs/SD_AUDIO_PASS_BASELINE.md).
+**Board milestone PASS, including baseline equality:** [docs/SD_AUDIO_PASS_BASELINE.md](../SD_AUDIO_PASS_BASELINE.md).
 
 - `tests/run_audio_rekey.py`: real encoder/CCM/decoder/FIR, 1120 exact output words, 4 rekeys, independent integer reference, PASS.
 - `tests/test_sd_audio.py`: 21 host file-workflow cases, PASS; FatFs/DMA mock is not board evidence.
@@ -127,7 +127,7 @@ Thư mục `Measure/` chứa trọn vẹn các kết quả đo đạc chính th�
 
 ## Internal hopping setup (ZC702, DAC/LO not required)
 
-- Guide: [docs/HOPPING_KIT_TEST_GUIDE.md](docs/HOPPING_KIT_TEST_GUIDE.md).
+- Guide: [docs/HOPPING_KIT_TEST_GUIDE.md](../HOPPING_KIT_TEST_GUIDE.md).
 - `scripts/prepare_hop_ila.tcl`: passive probes in the current validated audio project; no synth/impl.
 - Separate ELF: `scripts/build_hop_diagnostic.py`, public test keys, no audio/SD.
 - `scripts/verify_hop_ila.py`: PRF/FTW/CDC/dwell/64 channels; `scripts/verify_dds_ila.py`: internal DDS sine.

@@ -1,7 +1,7 @@
 from pathlib import Path
 import hashlib,json
 ROOT=Path(__file__).resolve().parents[1]; OUT=ROOT/'build/security'
-paths=[ROOT/'vitis_main_custom_board.c',ROOT/'security_registers.h',ROOT/'board_config.h',ROOT/'api.h',
+paths=[ROOT/'firmware/src/vitis_main_custom_board.c',ROOT/'firmware/include/security_registers.h',ROOT/'board_config.h',ROOT/'api.h',
        ROOT/'mlkem_src/randombytes.c',ROOT/'mlkem_src/randombytes.h',ROOT/'mlkem_src/security_crypto.h',ROOT/'mlkem_src/kem.c']
 paths += [ROOT/'project_3.srcs/sources_1/new'/n for n in ['aes_ccm_stream_wrapper.v','loopback_rx_wrapper.v','bpsk_mapper.v','key_expansion.v','prf_hopper_top.v']]
 paths += [ROOT/'dac3171_constraints.xdc']

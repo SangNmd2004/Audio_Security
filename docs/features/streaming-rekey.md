@@ -16,26 +16,26 @@ Bit/nonce/epoch32/CCM/RX gating theo `rekey-v3.md`; clock20/200 MHz giữ nguyê
 - Đây là tách ảnh hưởng SD để đo scheduler; không phải nguồn audio live hoặc SG.
 
 ## File và test
-- RAM file I/O: `audio_ram_file.h/.c`; ar_load preload/zero pad, ar_save trim delay28/div16,
+- RAM file I/O: `firmware/include/audio_ram_file.h` / `firmware/src/audio_ram_file.c`; ar_load preload/zero pad, ar_save trim delay28/div16,
   đọc kiểm CRC rồi rename ARnnnn.TMP thành WAV; không ghi đè file cũ, chưa publish khi DMA lỗi.
 - `python tests/test_audio_ram_file.py`: 9 ca host accounting/fault; không phải mô hình ADPCM.
 - Decoder v1.2 đã kiểm nguồn: packet-size và TLAST counter32-bit; không giới hạn 32768 mẫu.
 - Driver có `rv3_hw_arm_at(target_slot)`; kiểm lại margin >=8 slot sau staging,
   từ chối deadline sát/quá hạn thay vì tự dời target. Test mock tick trong lúc staging đã bổ sung.
-- Scheduler: `rekey_async.h/.c`; `tests/test_rekey_async.py`. Poll không sleep, target cố định,
+- Scheduler: `firmware/include/rekey_async.h` / `firmware/src/rekey_async.c`; `tests/test_rekey_async.py`. Poll không sleep, target cố định,
   RX promote mới arm tiếp, deadline2s, guard overflow/clock lùi/DMA kết thúc sớm; tối đa16 epoch/test.
   PASS yêu cầu mỗi ARM và TX switch đều khi busy_mask=3 (cả hai kênh DMA còn chạy).
-- DMA Simple: `rekey_async_dma.h/.c`; `tests/test_rekey_async_dma.py` ghép driver/scheduler thật
+- DMA Simple: `firmware/include/rekey_async_dma.h` / `firmware/src/rekey_async_dma.c`; `tests/test_rekey_async_dma.py` ghép driver/scheduler thật
   với mô hình MMIO/thời gian: 3 rekey in-flight, baseline, 7 ca lỗi. CPU poll50us, không ghi UART/SD trong DMA.
   Kết thúc phải đúng IOC+idle hai kênh, byte count, frame/sequence/MAC; lỗi dừng DMA và đóng crypto.
-- Orchestrator: `rekey_async_audio.c`, `ra_audio_run`, test `tests/test_rekey_async_audio.py`.
+- Orchestrator: `firmware/src/rekey_async_audio.c`, `ra_audio_run`, test `tests/test_rekey_async_audio.py`.
   Không publish WAV khi preload/DMA/in-flight/SD lỗi; log record sau DMA để UART không gây stall.
 - Build riêng: `scripts/build_rekey_v3.py --async-rekey --nominal-lab --bsp <BSP_finalv3>`.
   Output `build/security/rekey_async_firmware_nominal/rekey_v3.elf`; không ghi đè ELF baseline.
 - App bật macro SECURITY_ASYNC_REPLAY có menu R (RAM baseline), A (3 rekey), vẫn giữ B/S.
   Mọi chế độ dùng chung guard một audio path/lần nạp PL; không chạy chéo trên codec đã dùng.
   `tests/test_rekey_v3_app.py` kiểm cả hai biến thể build (14 ca), entropy/KEM/menu/sticky path.
-- IF số dùng chung `rv3_audio_configure_if(period)` trong rekey_v3_audio.h/.c; host test FTW/step/dwell.
+- IF số dùng chung `rv3_audio_configure_if(period)` trong firmware/include/rekey_v3_audio.h/.c; host test FTW/step/dwell.
   RAM replay phải enable hopper/DDS như baseline để nhánh broadcaster/BPSK không gây stall.
 - Board runner V3 có `--bundle <manifest_async> --mode ram_baseline|async`; parser kiểm in-flight3,
   epoch/sequence/count/CRC mô hình, target grid16 và observed slot target..target+1.
@@ -50,17 +50,17 @@ Bit/nonce/epoch32/CCM/RX gating theo `rekey-v3.md`; clock20/200 MHz giữ nguyê
 - Lỗi lịch sử FREQ_HZ20/100MHz: metadata xbar cũ thiếu clock association; pin appcore không sửa trực tiếp.
 - Đã tái tạo IP cha, copy CONFIG/giữ net ngoài/xóa cell cũ rời; Vivado validate PASS 17/10,
   không sửa FREQ_HZ hoặc clock vật lý. Chưa chạy synthesis/implementation/SG trên board.
-- `sg_ownership.h/.c`: ledger4 slot/kênh, packet4096 word, reserve/commit/complete theo thứ tự,
+- `firmware/include/sg_ownership.h` / `firmware/src/sg_ownership.c`: ledger4 slot/kênh, packet4096 word, reserve/commit/complete theo thứ tự,
   từ chối duplicate/sai length/tái dùng khi chưa trả buffer; tests/test_sg_ownership.py host PASS.
   Đây là ledger phần mềm; chưa thay thế kiểm thử cache/driver/IRQ/board.
-- `sg_xilinx.h/.c`: adapter XAxiDma SG/GIC riêng cho diagnostic standalone; bốn BD/kênh,
+- `firmware/include/sg_xilinx.h` / `firmware/src/sg_xilinx.c`: adapter XAxiDma SG/GIC riêng cho diagnostic standalone; bốn BD/kênh,
   RX trước TX, packet4096 word, cache flush trước ToHw/invalidate RX sau completion.
   ISR chỉ ACK/đếm/latch lỗi; main loop mới reap/free. HasSg=0 bị từ chối, close reset có timeout.
   `tests/test_sg_xilinx.py` host mock PASS; ARM compile -Werror với BSP2020.2 PASS, chưa board SG.
-- `rekey_sg_dma.c` thay adapter Simple khi link SG; tests/test_rekey_sg_dma.py ghép ledger,
+- `firmware/src/rekey_sg_dma.c` thay adapter Simple khi link SG; tests/test_rekey_sg_dma.py ghép ledger,
   scheduler/driver thật + mock completion: 305 block, baseline/3 rekey, 9 lỗi PASS.
   Chỉ công nhận nếu đủ BD/TLAST/length, có IRQ hai kênh, auth/sequence/epoch đúng; lỗi đóng DMA/keys.
-- `rekey_sg_audio.c` pad zero lên packet4096 rồi trim WAV về số mẫu gốc; fixture có305 BD/kênh,
+- `firmware/src/rekey_sg_audio.c` pad zero lên packet4096 rồi trim WAV về số mẫu gốc; fixture có305 BD/kênh,
   39,040 frame (khác Simple39,019 do padding), output vẫn1,248,533 mẫu. Host fault/padding PASS.
 - `build_rekey_v3.py --sg` link riêng adapter/audio SG, bật ASYNC+SG, output rekey_sg_firmware_nominal.
   Build với BSP cũ chỉ kiểm tra biên dịch; phải export SG XSA và tạo BSP HasSg=1 trước nạp.
@@ -76,7 +76,7 @@ Bit/nonce/epoch32/CCM/RX gating theo `rekey-v3.md`; clock20/200 MHz giữ nguyê
   UART1E0001000. Bundle build/security/streaming_sg_deploy/manifest.json ghép XSA/bit/PSinit/ELF bằng hash.
 - Report docs/results/SG_DEPLOY_READY_20261020.md; hiện không có COM, chưa nạp/test SG board.
 - Board20/10 lượt SG baseline đầu FAIL sau258 frame/MAC0; không publish WAV. Đang chẩn đoán DMA.
-  rekey_sg_dma.c đã thêm snapshot phase/BD/IRQ/status trước reset, in sau quiesce; host fault tests PASS.
+  firmware/src/rekey_sg_dma.c đã thêm snapshot phase/BD/IRQ/status trước reset, in sau quiesce; host fault tests PASS.
 - Đã thấy HWH Control/Status=1, M_AXIS_CNTRL/S_AXIS_STS=__NOC__, ELF HasStsCntrlStrm1.
   Fix yêu cầu c_sg_include_stscntrl_strm=0; prepare Tcl đã sửa, patch GUI fix_sg_status_stream.tcl có mock.
 - sg_xilinx từ chối BSP HasStsCntrlStrm1; runner kiểm XSA/hash bit/SG/BTT/ControlStatus0 trước COM/JTAG.

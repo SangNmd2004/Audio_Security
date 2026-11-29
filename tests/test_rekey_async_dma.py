@@ -48,7 +48,7 @@ int main(int argc,char **argv){fault=argc>1?atoi(argv[1]):0;keys.valid=1;keys.ep
  return 0;}
 '''
 def main():
-    assert (ROOT/'rekey_async_dma.c').exists(),'RED: asynchronous DMA module missing'
+    assert (ROOT/'firmware/src/rekey_async_dma.c').exists(),'RED: asynchronous DMA module missing'
     out=ROOT/'build/security/rekey_async_dma_tests';out.mkdir(parents=True,exist_ok=True)
     with tempfile.TemporaryDirectory(dir=out) as folder:
         p=Path(folder);(p/'test.c').write_text(HARNESS)
@@ -56,8 +56,8 @@ def main():
         (p/'xil_cache.h').write_text('#include <stdint.h>\ntypedef intptr_t INTPTR;void Xil_DCacheFlushRange(intptr_t,uint32_t);void Xil_DCacheInvalidateRange(intptr_t,uint32_t);\n')
         (p/'sleep.h').write_text('void usleep(unsigned);\n')
         (p/'xtime_l.h').write_text('#include <stdint.h>\ntypedef uint64_t XTime;\n#define COUNTS_PER_SECOND 1000000u\nvoid XTime_GetTime(XTime*);\n')
-        exe=p/'test.exe';subprocess.run([shutil.which('gcc'),'-O2','-Wall','-Wextra','-Werror','-Wno-misleading-indentation','-I'+str(ROOT),'-I'+str(p),
-            *[str(ROOT/n) for n in ['rekey_async_dma.c','rekey_async.c','rekey_v3_hw.c']],str(p/'test.c'),'-o',str(exe)],check=True)
+        exe=p/'test.exe';subprocess.run([shutil.which('gcc'),'-O2','-Wall','-Wextra','-Werror','-Wno-misleading-indentation','-I'+str(ROOT), '-I'+str(ROOT/'tests/sd_stubs'), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'),'-I'+str(p),
+            *[str(ROOT/'firmware/src'/n) for n in ['rekey_async_dma.c','rekey_async.c','rekey_v3_hw.c']],str(p/'test.c'),'-o',str(exe)],check=True)
         for case in range(9):subprocess.run([str(exe),str(case)],check=True,capture_output=True)
     (out/'results.json').write_text(json.dumps({'status':'ASYNC_DMA_MODEL_PASS','cases':9,'board':False},indent=2))
     print('PASS: real driver/scheduler + DMA model (3 in-flight rekeys, baseline, 7 errors)')

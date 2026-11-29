@@ -14,7 +14,7 @@ def main():
         p=Path(d);(p/'test.c').write_text(s)
         header=p/'memory.h';header.write_text('#include <stdint.h>\nextern uint32_t sg_test_tx[2097152];\n')
         exe=p/'test.exe'
-        subprocess.run([shutil.which('gcc'),'-Wall','-Wextra','-Werror','-O2','-I'+str(ROOT),'-include',str(header),'-DSG_TX_BUFFER=sg_test_tx',str(ROOT/'rekey_sg_audio.c'),str(p/'test.c'),'-o',str(exe)],check=True)
+        subprocess.run([shutil.which('gcc'),'-Wall','-Wextra','-Werror','-O2','-I'+str(ROOT), '-I'+str(ROOT/'tests/sd_stubs'), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'),'-include',str(header),'-DSG_TX_BUFFER=sg_test_tx',str(ROOT/'firmware/src/rekey_sg_audio.c'),str(p/'test.c'),'-o',str(exe)],check=True)
         for case in range(6):subprocess.run([str(exe),str(case)],check=True,capture_output=True)
     (out/'result.json').write_text(json.dumps(dict(status='HOST_PASS',board=False,cases=6,total=1249280),indent=2))
     print('PASS: SG full-packet padding, original-data preservation and no publication after failure')

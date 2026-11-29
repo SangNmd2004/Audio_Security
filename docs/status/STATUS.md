@@ -1,6 +1,6 @@
 # Trạng thái và checkpoint
+29/11: sắp xếp 46 file vào firmware/src, firmware/include, tools và docs/legacy; cập nhật build/test, giữ api.h/board_config.h/Vivado ở gốc. Chi tiết docs/features/repository-layout.md và reports/repository_layout_20261129/. Không đổi logic C/H hoặc raw evidence.
 26/11:matchedP10/W10 board PASS32768cặp/8capture,paper vàIPvendor0bit sai;SFDR76.6419/75.5330dBc ở3tone;resource11LUT10FF/11LUT43FF,BRAM0.5mỗi lõi.DatasetCSV đã chốt,chưa vẽ charts.Baseline AR0121 PASS/quiesced,COM3 nhả,SD ởkit;`reports/dds_matched_board_20261126/REPORT.md`.
-
 25/11 23:44:bit046b2e… đã PASS capture ILA fixture công khai và phiên KEM thật;mỗi lượt1024 hop/64 kênh,epoch1–4,3rekey đúng slot;MAC0,CRC8c2eec53.
 Bằng chứng:`reports/hop_capture_20261125_233119/REPORT.md`;baseline vận hành phục hồi AR0111 PASS,COM3 đã nhả.SD giữ trong kit;chưa so từng mẫu WAV mới trên PC,cửa sổ capture có phần sau DMA.
 

@@ -1,0 +1,1 @@
+PASS: preload/replay/save ordering, no publication after DMA/in-flight/SD failure

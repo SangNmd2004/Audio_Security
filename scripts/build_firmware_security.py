@@ -1,6 +1,7 @@
 """Compile/link ARM firmware offline with existing BSP, into a separate directory.
 Run again after platform/BSP regeneration to verify the exported hardware."""
 from pathlib import Path
+from project_paths import project_file
 import subprocess, json, shutil
 import re
 import argparse
@@ -25,16 +26,16 @@ for p in (ROOT/'mlkem_src').iterdir():
     if dest.exists() and not (backup/p.name).exists(): shutil.copy2(dest,backup/p.name)
     shutil.copy2(p,dest)
 for name in ['security_board_profile.h','security_registers.h','audio_sd_loopback.h','audio_sd_loopback.c']:
-    source=ROOT/name;dest=APP/'src'/name
+    source=project_file(name);dest=APP/'src'/name
     if dest.exists() and not (backup/name).exists():shutil.copy2(dest,backup/name)
     shutil.copy2(source,dest)
 gcc=VITIS/'gnu/aarch32/nt/gcc-arm-none-eabi/bin/arm-none-eabi-gcc.exe'
 size=gcc.with_name('arm-none-eabi-size.exe')
 flags=['-Wall','-Wextra','-O2','-g3','-mcpu=cortex-a9','-mfpu=vfpv3','-mfloat-abi=hard',
-       '-I'+str(BSP/'bspinclude/include'),'-I'+str(ROOT),'-I'+str(ROOT/'mlkem_src')]
+       '-I'+str(BSP/'bspinclude/include'),'-I'+str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'),'-I'+str(ROOT/'mlkem_src')]
 if args.nominal_lab: flags.append('-DSECURITY_NOMINAL_LOOPBACK_TEST=1')
 objects=[]
-for src in [ROOT/'vitis_main_custom_board.c',ROOT/'audio_sd_loopback.c',*(ROOT/'mlkem_src').glob('*.c')]:
+for src in [ROOT/'firmware/src/vitis_main_custom_board.c',ROOT/'firmware/src/audio_sd_loopback.c',*(ROOT/'mlkem_src').glob('*.c')]:
     obj=OUT/(src.stem+'.o'); objects.append(str(obj))
     subprocess.run([str(gcc),*flags,'-c',str(src),'-o',str(obj)],check=True)
 elf=OUT/('final1_nominal_loopback.elf' if args.nominal_lab else 'final1_security_v2.elf')

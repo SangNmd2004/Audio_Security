@@ -1,0 +1,1 @@
+PASS: V3 app KEM/entropy/path guards and analog failure before menu/KEM/audio (29 cases)

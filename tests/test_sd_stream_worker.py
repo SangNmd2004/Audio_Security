@@ -84,8 +84,8 @@ int main(int argc, char **argv) {
 '''
 
 def test_worker():
-    assert (ROOT / 'sd_stream_worker.h').exists(), 'sd_stream_worker.h missing'
-    assert (ROOT / 'sd_stream_worker.c').exists(), 'sd_stream_worker.c missing'
+    assert (ROOT / 'firmware/include/sd_stream_worker.h').exists(), 'sd_stream_worker.h missing'
+    assert (ROOT / 'firmware/src/sd_stream_worker.c').exists(), 'sd_stream_worker.c missing'
     out = ROOT / 'build/security/sd_stream_worker_tests'
     out.mkdir(parents=True, exist_ok=True)
     stream_samples = ([100, -200, 300, -400] * 2064)  # 8256 samples
@@ -97,11 +97,11 @@ def test_worker():
         exe = p / 'test_worker.exe'
         subprocess.run([
             shutil.which('gcc'), '-O2', '-Wall', '-Wextra', '-Werror',
-            '-I' + str(ROOT),
+            '-I' + str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'),
             '-I' + str(ROOT / 'tests/sd_stubs'),
-            str(ROOT / 'sd_stream_worker.c'),
-            str(ROOT / 'sg_ownership.c'),
-            str(ROOT / 'audio_ram_file.c'),
+            str(ROOT / 'firmware/src/sd_stream_worker.c'),
+            str(ROOT / 'firmware/src/sg_ownership.c'),
+            str(ROOT / 'firmware/src/audio_ram_file.c'),
             str(p / 'harness.c'),
             '-o', str(exe)
         ], check=True)

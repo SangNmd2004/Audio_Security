@@ -114,8 +114,8 @@ int main(void) {
 '''
 
 def test_probe():
-    assert (ROOT / 'sd_latency_probe.c').exists(), 'sd_latency_probe.c missing'
-    assert (ROOT / 'sd_latency_probe.h').exists(), 'sd_latency_probe.h missing'
+    assert (ROOT / 'firmware/src/sd_latency_probe.c').exists(), 'sd_latency_probe.c missing'
+    assert (ROOT / 'firmware/include/sd_latency_probe.h').exists(), 'sd_latency_probe.h missing'
     out = ROOT / 'build/security/sd_latency_probe_tests'
     out.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=out) as folder:
@@ -124,8 +124,8 @@ def test_probe():
         exe = p / 'test_probe.exe'
         subprocess.run([
             shutil.which('gcc'), '-O2', '-Wall', '-Wextra', '-Werror',
-            '-I' + str(ROOT),
-            str(ROOT / 'sd_latency_probe.c'),
+            '-I' + str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'),
+            str(ROOT / 'firmware/src/sd_latency_probe.c'),
             str(p / 'harness.c'),
             '-o', str(exe)
         ], check=True)

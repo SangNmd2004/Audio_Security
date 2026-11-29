@@ -175,9 +175,9 @@ def main():
         c.write_text(HARNESS)
         subprocess.run([
             gcc, '-std=c99', '-Wall', '-Wextra', '-Werror',
-            '-I' + str(ROOT),
+            '-I' + str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'),
             str(c),
-            str(ROOT / 'sg_ownership.c'),
+            str(ROOT / 'firmware/src/sg_ownership.c'),
             '-o', str(exe)
         ], check=True)
         res = subprocess.run([str(exe)], check=True, capture_output=True, text=True)

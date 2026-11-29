@@ -1,5 +1,7 @@
 # HỒ SƠ TỔNG HỢP VÀ REVIEW HỆ THỐNG ZC702
 
+> Layout update 2026-11-29: firmware C/H moved to `firmware/src/` and `firmware/include/`; standalone tools moved to `tools/`. See [layout and IDE notes](docs/features/repository-layout.md). Frozen reports/source snapshots retain historical paths.
+
 > Repository packaging (2026-11-29): source, configuration and textual evidence are published; large local artifacts/build outputs are excluded. See [dependency and artifact notes](docs/DEPENDENCIES.md) and [sharing policy](SECURITY.md). A fresh clone has not been independently rebuilt.
 
 **Ngày biên soạn: 29/11/2026. Mốc số liệu gần nhất: 26/11/2026.**
@@ -437,7 +439,7 @@ INIT chỉ khi chưa có phiên và staging đầy đủ, epoch đầu 1. ARM y�
 
 TX chốt key/header từng frame; timer slot chạy độc lập. RX đòi sequence lớn hơn sequence cuối đã xác thực kể cả qua epoch. Timeout pending trước promote phải đóng phiên; CLEAR là abort, không phải bước rekey bình thường. Hết miền sequence/epoch phải dừng. Xóa bank/buffer và key schedule cần được đối chiếu RTL, không coi một lệnh clear là xóa tức thời mọi trạng thái vật lý.
 
-Nguồn mô tả: `docs/features/rekey-v3.md`, `rtl/rekey_v3_axi.v`, `rtl/aes_ccm_stream_wrapper_v3.v`, `rtl/loopback_rx_wrapper_v3.v`, `rekey_v3_hw.c`. Đây là hợp đồng tóm tắt, chưa phải review độc lập từng dòng ngày 29/11.
+Nguồn mô tả: `docs/features/rekey-v3.md`, `rtl/rekey_v3_axi.v`, `rtl/aes_ccm_stream_wrapper_v3.v`, `rtl/loopback_rx_wrapper_v3.v`, `firmware/src/rekey_v3_hw.c`. Đây là hợp đồng tóm tắt, chưa phải review độc lập từng dòng ngày 29/11.
 
 ## Phụ lục B. Bản đồ mã nguồn và công cụ
 
@@ -452,16 +454,16 @@ Nguồn mô tả: `docs/features/rekey-v3.md`, `rtl/rekey_v3_axi.v`, `rtl/aes_cc
 | Observer | `rtl/hop_test_observer.v` | Event, metadata, timestamp và overflow |
 | Hopper/CDC | `project_3.srcs/sources_1/new/prf_hopper_top.v` | Đồng bộ bus và channel–FTW |
 | BPSK | `project_3.srcs/sources_1/new/bpsk_mapper.v` | MSB trước, AXI stall, word đang phát và idle-zero |
-| Session/KDF | `rekey_v3_session.c/.h` | Nhãn vai trò/direction/session/epoch, staging, clear |
-| Driver crypto | `rekey_v3_hw.c/.h` | RX arm trước TX, MMIO, deadline, ack, abort |
-| Scheduler | `rekey_async.c/.h` | Target cố định, poll, overflow, timeout và DMA kết thúc |
-| DMA/audio SG | `rekey_sg_dma.c`, `rekey_sg_audio.c` | Ghép scheduler, descriptor và accounting/padding |
-| SD worker | `sd_stream_worker.c/.h` | Streaming, EOF/tail, lỗi, sync/close/publish |
-| Ownership | `sg_ownership.c/.h` | Reserve/commit/complete, duplicate/stale/reuse |
-| Adapter DMA | `sg_xilinx.c/.h` | SG/GIC, IRQ, cache, status/length, quiesce |
-| File/audio | `audio_ram_file.c/.h`, `audio_sd_loopback.c/.h` | WAV, trim/CRC và các mode tương ứng |
-| App | `rekey_v3_main.c`, `rekey_v3_audio.c/.h` | Khởi tạo, mode và phối hợp crypto/audio |
-| Cấu hình | `board_config.h`, `api.h`, `security_board_profile.h` | Board/profile, API và policy phòng thí nghiệm |
+| Session/KDF | `firmware/src/rekey_v3_session.c` / `firmware/include/rekey_v3_session.h` | Nhãn vai trò/direction/session/epoch, staging, clear |
+| Driver crypto | `firmware/src/rekey_v3_hw.c` / `firmware/include/rekey_v3_hw.h` | RX arm trước TX, MMIO, deadline, ack, abort |
+| Scheduler | `firmware/src/rekey_async.c` / `firmware/include/rekey_async.h` | Target cố định, poll, overflow, timeout và DMA kết thúc |
+| DMA/audio SG | `firmware/src/rekey_sg_dma.c`, `firmware/src/rekey_sg_audio.c` | Ghép scheduler, descriptor và accounting/padding |
+| SD worker | `firmware/src/sd_stream_worker.c` / `firmware/include/sd_stream_worker.h` | Streaming, EOF/tail, lỗi, sync/close/publish |
+| Ownership | `firmware/src/sg_ownership.c` / `firmware/include/sg_ownership.h` | Reserve/commit/complete, duplicate/stale/reuse |
+| Adapter DMA | `firmware/src/sg_xilinx.c` / `firmware/include/sg_xilinx.h` | SG/GIC, IRQ, cache, status/length, quiesce |
+| File/audio | `firmware/src/audio_ram_file.c` / `firmware/include/audio_ram_file.h`, `firmware/src/audio_sd_loopback.c` / `firmware/include/audio_sd_loopback.h` | WAV, trim/CRC và các mode tương ứng |
+| App | `firmware/src/rekey_v3_main.c`, `firmware/src/rekey_v3_audio.c` / `firmware/include/rekey_v3_audio.h` | Khởi tạo, mode và phối hợp crypto/audio |
+| Cấu hình | `board_config.h`, `api.h`, `firmware/include/security_board_profile.h` | Board/profile, API và policy phòng thí nghiệm |
 | Tái dựng | `research/paper_bpsk/` | RTL/ROM, model, fixture, giả thiết và checker |
 | DDS matched | `research/dds_matched/` | Harness, vendor simulation, capture/checker, export/restore |
 | Board runner | `scripts/run_streaming_hardened.py` | Guard artifact, phiên mới, parser/log và lỗi |

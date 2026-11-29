@@ -2,7 +2,7 @@ from pathlib import Path
 import json,subprocess
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'build/security/hop_firmware_tests';OUT.mkdir(parents=True,exist_ok=True)
 exe=OUT/'hop_firmware_test.exe'
-subprocess.run(['gcc','-std=c11','-Wall','-Wextra','-Werror','-O2','-I'+str(ROOT/'tests/hop_stubs'),'-I'+str(ROOT),
+subprocess.run(['gcc','-std=c11','-Wall','-Wextra','-Werror','-O2','-I'+str(ROOT/'tests/hop_stubs'),'-I'+str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'),
                str(ROOT/'tests/hop_firmware_mock.c'),'-o',str(exe)],check=True)
 for mode in range(6):
     p=subprocess.run([str(exe),str(mode)],text=True,capture_output=True,check=True)

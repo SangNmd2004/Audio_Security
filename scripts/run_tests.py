@@ -8,6 +8,8 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 TEST_SCRIPTS = [
+    "tests/test_repository_layout.py",
+    "tests/test_rekey_v3_build.py",
     "tests/test_frequency_config.py",
     "tests/test_hop_firmware.py",
     "tests/test_pl_entropy_provider.py",

@@ -10,7 +10,7 @@ def build_variant(assessed,nominal,label):
     subprocess.run([gcc,'-c','-O2','-Wall','-Wextra','-Werror',
         '-D__arm__','-DSECURITY_PL_TRNG_PRESENT=1',f'-DSECURITY_PL_TRNG_ASSESSED={assessed}',
         f'-DSECURITY_NOMINAL_LOOPBACK_TEST={nominal}',
-        '-I'+str(ROOT/'tests/pl_stubs'),'-I'+str(ROOT),'-I'+str(ROOT/'mlkem_src'),
+        '-I'+str(ROOT/'tests/pl_stubs'),'-I'+str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'),'-I'+str(ROOT/'mlkem_src'),
         str(ROOT/'mlkem_src/pl_trng.c'),'-o',str(obj)],check=True)
     subprocess.run([gcc,'-shared','-O2','-Wall','-Wextra','-Werror',
         '-I'+str(ROOT/'mlkem_src'),str(obj),str(ROOT/'mlkem_src/randombytes.c'),

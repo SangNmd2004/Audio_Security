@@ -18,11 +18,11 @@ int main(int argc,char **argv){fault=argc>1?atoi(argv[1]):0;keys.valid=1;keys.ep
  int r=ra_audio_run(&h,3);if(fault){assert(r!=0&&aborted==1);if(fault!=3)assert(saved==0);}else assert(r==0&&saved==1&&!aborted);return 0;}
 '''
 def main():
-    assert (ROOT/'rekey_async_audio.c').exists(),'RED: RAM replay orchestrator missing'
+    assert (ROOT/'firmware/src/rekey_async_audio.c').exists(),'RED: RAM replay orchestrator missing'
     out=ROOT/'build/security/rekey_async_audio_tests';out.mkdir(parents=True,exist_ok=True)
     with tempfile.TemporaryDirectory(dir=out) as folder:
         p=Path(folder);(p/'test.c').write_text(HARNESS);exe=p/'test.exe'
-        subprocess.run([shutil.which('gcc'),'-Wall','-Wextra','-Werror','-O2','-I'+str(ROOT),str(ROOT/'rekey_async_audio.c'),str(p/'test.c'),'-o',str(exe)],check=True)
+        subprocess.run([shutil.which('gcc'),'-Wall','-Wextra','-Werror','-O2','-I'+str(ROOT), '-I'+str(ROOT/'tests/sd_stubs'), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'),str(ROOT/'firmware/src/rekey_async_audio.c'),str(p/'test.c'),'-o',str(exe)],check=True)
         for case in range(5):subprocess.run([str(exe),str(case)],check=True,capture_output=True)
     (out/'results.json').write_text(json.dumps({'status':'ASYNC_AUDIO_HOST_PASS','cases':5,'board':False},indent=2))
     print('PASS: preload/replay/save ordering, no publication after DMA/in-flight/SD failure')

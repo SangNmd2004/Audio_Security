@@ -53,8 +53,8 @@ def main():
         (p / 'test.c').write_text(HARNESS)
         exe = p / 'test.exe'
         subprocess.run([shutil.which('gcc'), '-O2', '-Wall', '-Wextra', '-Werror',
-                        '-I' + str(ROOT), '-I' + str(ROOT / 'tests/sd_stubs'),
-                        str(ROOT / 'audio_ram_file.c'), str(p / 'test.c'), '-o', str(exe)], check=True)
+                        '-I' + str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'), '-I' + str(ROOT / 'tests/sd_stubs'),
+                        str(ROOT / 'firmware/src/audio_ram_file.c'), str(p / 'test.c'), '-o', str(exe)], check=True)
         for mode in cases:
             case = p / str(mode)
             case.mkdir()

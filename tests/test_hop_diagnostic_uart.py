@@ -96,7 +96,7 @@ int main(int argc, char **argv) {
 
 
 def main():
-    source = ROOT / 'hop_diagnostic_uart.c'
+    source = ROOT / 'firmware/src/hop_diagnostic_uart.c'
     if not source.is_file():
         raise SystemExit('FAIL: missing physical UART console implementation')
     cc = shutil.which('gcc')

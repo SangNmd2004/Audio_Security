@@ -46,7 +46,7 @@ int main(int argc,char **argv){fault=argc>1?atoi(argv[1]):0;if(fault==99)dc.Base
 
 
 def main():
-    assert (ROOT/'analog_board.c').exists(), 'RED: analog driver missing'
+    assert (ROOT/'firmware/src/analog_board.c').exists(), 'RED: analog driver missing'
     with tempfile.TemporaryDirectory() as folder:
         p = Path(folder)
         (p/'test.c').write_text(HARNESS)
@@ -77,8 +77,8 @@ void XSpiPs_Abort(XSpiPs*);void test_disable(XSpiPs*);
 ''')
         exe = p/'test.exe'
         subprocess.run([shutil.which('gcc'), '-Wall', '-Wextra', '-Werror', '-O2',
-                        '-DSECURITY_CUSTOM_ANALOG_BOARD=1', '-I'+str(p), '-I'+str(ROOT),
-                        str(ROOT/'analog_board.c'), str(p/'test.c'), '-o', str(exe)], check=True)
+                        '-DSECURITY_CUSTOM_ANALOG_BOARD=1', '-I'+str(p), '-I'+str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'),
+                        str(ROOT/'firmware/src/analog_board.c'), str(p/'test.c'), '-o', str(exe)], check=True)
         # 23 fallible calls on the successful path, plus a wrong base address.
         cases = [0, *range(1, 24), 99]
         for case in cases:

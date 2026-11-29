@@ -83,13 +83,13 @@ int main(void) {
 
 
 def main():
-    if not (ROOT/'rekey_v3_hw.c').exists():raise SystemExit('FAIL: V3 MMIO driver missing')
+    if not (ROOT/'firmware/src/rekey_v3_hw.c').exists():raise SystemExit('FAIL: V3 MMIO driver missing')
     cc=shutil.which('gcc');assert cc
     OUT.mkdir(parents=True,exist_ok=True)
     with tempfile.TemporaryDirectory(dir=OUT) as name:
         p=Path(name);(p/'test.c').write_text(HARNESS,encoding='ascii');exe=p/'test.exe'
-        subprocess.run([cc,'-O2','-Wall','-Wextra','-Werror','-I'+str(ROOT),
-                        str(ROOT/'rekey_v3_hw.c'),str(p/'test.c'),'-o',str(exe)],check=True)
+        subprocess.run([cc,'-O2','-Wall','-Wextra','-Werror','-I'+str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'),
+                        str(ROOT/'firmware/src/rekey_v3_hw.c'),str(p/'test.c'),'-o',str(exe)],check=True)
         subprocess.run([str(exe)],check=True)
     (OUT/'results.json').write_text(json.dumps({'status':'MMIO_MOCK_PASS','board':False,
         'checks':['RX-first init/arm','word endian','prepare idempotent','TX acknowledgment',

@@ -4,8 +4,8 @@ import json, os, re, shutil, struct, subprocess, tempfile, wave, zlib
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'build/security/sd_audio_tests'; OUT.mkdir(parents=True,exist_ok=True)
 exe=OUT/'sd_mock.exe'
-subprocess.run(['gcc','-std=c11','-Wall','-Wextra','-Werror','-O2','-I'+str(ROOT/'tests/sd_stubs'),'-I'+str(ROOT),
-                str(ROOT/'audio_sd_loopback.c'),str(ROOT/'tests/sd_file_mock.c'),'-o',str(exe)],check=True)
+subprocess.run(['gcc','-std=c11','-Wall','-Wextra','-Werror','-O2','-I'+str(ROOT/'tests/sd_stubs'),'-I'+str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'),
+                str(ROOT/'firmware/src/audio_sd_loopback.c'),str(ROOT/'tests/sd_file_mock.c'),'-o',str(exe)],check=True)
 count=0
 def execute(content,mode=0,success=True,existing=False):
     global count

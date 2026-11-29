@@ -109,8 +109,8 @@ def main():
                                '"\n#define FR_EXIST 8\n')
         exe = p / 'test.exe'
         subprocess.run([shutil.which('gcc'), '-D__arm__', '-O2', '-Wall', '-Wextra', '-Werror',
-                        '-I'+str(p), '-I'+str(ROOT), str(ROOT/'sd_stream_worker.c'),
-                        str(ROOT/'sg_ownership.c'), str(ROOT/'audio_ram_file.c'),
+                        '-I'+str(p), '-I'+str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'), str(ROOT/'firmware/src/sd_stream_worker.c'),
+                        str(ROOT/'firmware/src/sg_ownership.c'), str(ROOT/'firmware/src/audio_ram_file.c'),
                         str(p/'harness.c'), '-o', str(exe)], check=True)
         for fault in range(17):
             case = p / str(fault)

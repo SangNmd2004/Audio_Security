@@ -1,6 +1,13 @@
 # Dự án: PQ-keyed FHSS Audio Link (Zynq-7020, ZC702)
 Đọc file này trước. Rồi chỉ đọc doc của tính năng đang làm trong docs/features/.
 
+## Cấu trúc nguồn hiện hành
+- Firmware C: `firmware/src/`; header: `firmware/include/`.
+- `api.h`, `board_config.h` giữ ở gốc để tương thích dependency/board.
+- Công cụ rời: `tools/python/`, `tools/matlab/`, `tools/tcl/`; build/test entry point ở `scripts/`, `tests/`.
+- Mapping, include flags và lưu ý Vitis: `docs/features/repository-layout.md`.
+- Đường dẫn trong snapshot/report lịch sử áp dụng mốc trước sắp xếp; không sửa raw evidence để đổi đường dẫn.
+
 ## Bản đồ tài liệu
 - Tổng quan kiến trúc & luồng dữ liệu: [docs/00_overview.md](docs/00_overview.md)
 - Đặc tả tính năng: `docs/features/<feature>.md` (liệt kê đúng file sở hữu & giao diện)

@@ -30,7 +30,7 @@ def main():
     cc = shutil.which('gcc')
     if not cc:
         raise SystemExit('Host GCC required')
-    if not (ROOT/'rekey_v3_session.c').exists():
+    if not (ROOT/'firmware/src/rekey_v3_session.c').exists():
         raise SystemExit('FAIL: V3 session manager missing')
     OUT.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=OUT, ignore_cleanup_errors=True) as folder:
@@ -69,8 +69,8 @@ int security_hkdf(uint8_t *o,size_t n,const uint8_t *s,size_t ns,
 }
 ''', encoding='ascii')
         dll = tmp/'session.dll'
-        subprocess.run([cc, '-shared', '-O2', '-Wall', '-Wextra', '-Werror', '-I'+str(ROOT),
-                        str(ROOT/'rekey_v3_session.c'), str(shim), '-o', str(dll)], check=True)
+        subprocess.run([cc, '-shared', '-O2', '-Wall', '-Wextra', '-Werror', '-I'+str(ROOT), '-I'+str(ROOT/'firmware/include'), '-I'+str(ROOT/'firmware/src'),
+                        str(ROOT/'firmware/src/rekey_v3_session.c'), str(shim), '-o', str(dll)], check=True)
         lib = C.CDLL(str(dll))
         lib.attach.argtypes=[C.c_char_p]
         assert lib.attach(str(crypto).encode())==0

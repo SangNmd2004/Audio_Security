@@ -146,10 +146,12 @@ def main():
         exe = tmp_p / 'stall_test.exe'
         cmd = ['gcc', '-O2', '-Wall', '-Wextra',
                f'-I{ROOT}',
+               '-I' + str(ROOT / 'firmware/include'),
+               '-I' + str(ROOT / 'firmware/src'),
                f'-I{ROOT / "tests/sd_stubs"}',
-               str(ROOT / 'sd_stream_worker.c'),
-               str(ROOT / 'sg_ownership.c'),
-               str(ROOT / 'audio_ram_file.c'),
+               str(ROOT / 'firmware/src/sd_stream_worker.c'),
+               str(ROOT / 'firmware/src/sg_ownership.c'),
+               str(ROOT / 'firmware/src/audio_ram_file.c'),
                str(tmp_p / 'harness.c'),
                '-o', str(exe)]
         subprocess.run(cmd, check=True)

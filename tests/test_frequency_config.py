@@ -2,7 +2,7 @@
 from pathlib import Path
 import subprocess, json
 ROOT=Path(__file__).resolve().parents[1]; OUT=ROOT/'build/security/frequency'; OUT.mkdir(parents=True,exist_ok=True)
-s=(ROOT/'vitis_main_custom_board.c').read_text(encoding='utf-8')
+s=(ROOT/'firmware/src/vitis_main_custom_board.c').read_text(encoding='utf-8')
 start=s.index('uint32_t calc_ftw('); end=s.index('// ML-KEM-768 va HKDF',start)
 # Extract production functions and capture their register writes.
 c='''#include <stdint.h>

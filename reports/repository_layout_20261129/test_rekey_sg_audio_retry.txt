@@ -1,0 +1,1 @@
+PASS: SG full-packet padding, original-data preservation and no publication after failure
