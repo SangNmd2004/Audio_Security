@@ -1,0 +1,33 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+----------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Sun Nov 29 14:32:30 2026
+| Host         : Admin-PC running 64-bit major release  (build 9200)
+| Command      : report_clock_interaction -file D:/XilinxProjects/project_3/reports/final_validation_20261129/timing_02/clock_interaction.rpt
+| Design       : design_1_wrapper
+| Device       : 7z020-clg484
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+Clock Interaction Report
+
+Clock Interaction Table
+-----------------------
+
+                                                                                                                                                                                        WNS                            TNS Failing  TNS Total    WNS Path         Clock-Pair           Inter-Clock              
+From Clock                                                                                  To Clock                                                                                    Clock Edges  WNS(ns)  TNS(ns)    Endpoints    Endpoints  Requirement(ns)  Classification       Constraints              
+------------------------------------------------------------------------------------------  ------------------------------------------------------------------------------------------  -----------  -------  -------  -----------  -----------  ---------------  -------------------  -----------------------  
+USE_DIVIDER.dclk_mmcm                                                                       USE_DIVIDER.dclk_mmcm                                                                       rise - rise     1.58     0.00            0        20463            10.00  Clean                Timed                    
+USE_DIVIDER.dclk_mmcm                                                                       clk_fpga_0                                                                                                                           0          181                   Ignored              False Path               
+USE_DIVIDER.dclk_mmcm                                                                       clk_fpga_1                                                                                                                           0          327                   Ignored              False Path               
+USE_DIVIDER.dclk_mmcm                                                                       dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_inst/SERIES7_BSCAN.bscan_inst/TCK  rise - rise     8.82     0.00            0          106            10.00  Ignored              Max Delay Datapath Only  
+clk_fpga_0                                                                                  USE_DIVIDER.dclk_mmcm                                                                                                                0           38                   Ignored              False Path               
+clk_fpga_0                                                                                  clk_fpga_0                                                                                  rise - rise     6.60     0.00            0        49719            50.00  Clean                Partial False Path       
+clk_fpga_0                                                                                  clk_fpga_1                                                                                  rise - rise    13.61     0.00            0           67            15.00  Ignored              Max Delay Datapath Only  
+clk_fpga_1                                                                                  USE_DIVIDER.dclk_mmcm                                                                                                                0           57                   Ignored              False Path               
+clk_fpga_1                                                                                  clk_fpga_0                                                                                  rise - rise     3.70     0.00            0           53             5.00  Ignored              Max Delay Datapath Only  
+clk_fpga_1                                                                                  clk_fpga_1                                                                                  rise - rise     0.15     0.00            0         6659             5.00  Clean                Timed                    
+dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_inst/SERIES7_BSCAN.bscan_inst/TCK  USE_DIVIDER.dclk_mmcm                                                                       rise - rise    31.72     0.00            0           90            33.00  Ignored              Max Delay Datapath Only  
+dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_inst/SERIES7_BSCAN.bscan_inst/TCK  dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_inst/SERIES7_BSCAN.bscan_inst/TCK  rise - rise    25.05     0.00            0         1048            33.00  Clean                Timed                    
+
+

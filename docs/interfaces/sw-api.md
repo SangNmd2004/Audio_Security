@@ -1,5 +1,7 @@
 # Đặc Tả Giao Diện Lập Trình Firmware C (Software API)
 
+> **API V2 LỊCH SỬ.** Điều kiện DMA-idle/commit ở đây không mô tả rekey bất đồng bộ V3. API đang dùng nằm trong `firmware/include/rekey_v3_hw.h`, `rekey_async.h`, `sd_stream_worker.h`; xem [đặc tả V3](../features/rekey-v3.md).
+
 Cập nhật lần cuối: 2026-10-15 | File hiện tại: `vitis_main_custom_board.c`
 
 ## 1. Phân hệ Quản lý Khóa & KEM (`kem_session.c`)

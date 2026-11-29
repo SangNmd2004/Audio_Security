@@ -1,4 +1,5 @@
-# Register Map Definition (Single Source of Truth)
+# Historical V2 register map; NOT the current V3 source of truth.
+# For V3 use docs/features/rekey-v3.md and the matching driver/XSA/BSP.
 # Platform: Xilinx Zynq-7020 (XC7Z020-CLG484-1)
 
 modules:

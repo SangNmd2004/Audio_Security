@@ -1,0 +1,76 @@
+{
+  "scope": "PUBLIC TEST VECTORS ONLY. Four project KATs use nonce12/AAD12/payload16/tag16. They are not NIST-issued vectors. Two independent software implementations agree. NIST sample below validates the software oracles at its own dimensions, not the fixed RTL directly.",
+  "oracle_versions": {
+    "cryptography": "46.0.5",
+    "pycryptodome": "3.23.0"
+  },
+  "nist_oracle_reference": {
+    "repository": "https://github.com/usnistgov/ACVP-Server",
+    "commit": "975de31eb83d87039ec88934fdc47d8c312b892d",
+    "prompt_url": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/975de31eb83d87039ec88934fdc47d8c312b892d/gen-val/json-files/ACVP-AES-CCM-1.0/prompt.json",
+    "expected_url": "https://raw.githubusercontent.com/usnistgov/ACVP-Server/975de31eb83d87039ec88934fdc47d8c312b892d/gen-val/json-files/ACVP-AES-CCM-1.0/expectedResults.json",
+    "prompt_sha256": "3dccb5874fe2ece4961891f3795b4f937ed7b8da5a9dafe270772a66ca221e84",
+    "expected_sha256": "23eb3a5d1821ea821d00831369b0e006c1697e113bb8921759cf25da9eddca27",
+    "tgId": 203,
+    "tcId": 2021,
+    "key": "B606EA27A38C9F56CA97E75DC857E309",
+    "nonce": "9ED7F9461AEABD572EFA5D3C",
+    "aad": "63813DF84C8718BDD50AC77DF2614EBE8D9DE2771243C96B0C132CEEB1C6357B",
+    "plaintext": "DE46B732477E84DD88F14B2CF4AD0FFAA091C3F01D0A3568F97CF923B4823865",
+    "ciphertext_and_tag": "10800DFBEDA9B9BC8E9ED63DA4E37281619DC676FA9FE88478C5AEDD9D7970EE58DCDBF55A6FC1809B110C5D469670C0"
+  },
+  "project_cases": [
+    {
+      "id": 0,
+      "key": "101112131415161718191a1b1c1d1e1f",
+      "session": "0123456789abcdef",
+      "epoch": 1,
+      "sequence": 0,
+      "slot": 0,
+      "nonce": "0123456789abcdef00000000",
+      "aad": "000000010000000000000000",
+      "plaintext": "0123456789abcdef0123456789abcdef",
+      "ciphertext": "97d2f04e03652512c127fc89631b17af",
+      "tag": "70e920c5e53b684764041d6ff8dbfcbc"
+    },
+    {
+      "id": 1,
+      "key": "101112131415161718191a1b1c1d1e1f",
+      "session": "0123456789abcdef",
+      "epoch": 1,
+      "sequence": 1,
+      "slot": 256,
+      "nonce": "0123456789abcdef00000001",
+      "aad": "000000010000000100000100",
+      "plaintext": "00000000000000000000000000000000",
+      "ciphertext": "7e1f0e5b91a7ad3c56e2e25bda5eded8",
+      "tag": "3b41a53282a02412eb991951ec0617b3"
+    },
+    {
+      "id": 2,
+      "key": "101112131415161718191a1b1c1d1e1f",
+      "session": "0123456789abcdef",
+      "epoch": 1,
+      "sequence": 16909060,
+      "slot": 16909060,
+      "nonce": "0123456789abcdef01020304",
+      "aad": "000000010102030401020304",
+      "plaintext": "00112233445566778899aabbccddeeff",
+      "ciphertext": "a9d05852713489be2f233491d457372a",
+      "tag": "21ba5b10efa31cfd9118b8be3479d1e6"
+    },
+    {
+      "id": 3,
+      "key": "101112131415161718191a1b1c1d1e1f",
+      "session": "0123456789abcdef",
+      "epoch": 1,
+      "sequence": 4294967294,
+      "slot": 2882400001,
+      "nonce": "0123456789abcdeffffffffe",
+      "aad": "00000001fffffffeabcdef01",
+      "plaintext": "ffeeddccbbaa99887766554433221100",
+      "ciphertext": "ee68be5d2265dbbde14eff4de42e4eaf",
+      "tag": "96045e968e7d05a52732e8bd78d3b467"
+    }
+  ]
+}

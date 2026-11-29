@@ -1,0 +1,33 @@
+{
+  "status": "FROZEN_BEFORE_DEMO",
+  "scope": "One final digital acceptance demonstration; not a new statistical performance cohort. No DAC/LO/RF.",
+  "order": [
+    {
+      "role": "baseline",
+      "rekeys": 0
+    },
+    {
+      "role": "rekey",
+      "rekeys": 3
+    },
+    {
+      "role": "restoration",
+      "rekeys": 0
+    }
+  ],
+  "bit_sha256": "046b2ea1632202718acf1f06eee7cac03d1f332323aeab10f9fb0cc2c06ff42d",
+  "elf_sha256": "c12b31a4a41e24fe435be5a3792a57fe805d091fb9a4e1ddb05cfbeb2758ef99",
+  "input_sha256": "88638e63464f47b57ab3af6f54f105302e122eac484892872ea6f32fb81f1c99",
+  "samples": 1248533,
+  "frames_per_run": 39040,
+  "output_crc32": "8c2eec53",
+  "MAC_errors_allowed": 0,
+  "software_observed_slot_error": [
+    0,
+    1
+  ],
+  "slot_semantics": "ARM polling observation, not a new ILA switch timestamp. Keep original runner tolerance.",
+  "stop_policy": "Keep every attempt, stop on failure. Do not reset if failure is not quiesced. A recovery run is separate, not a replacement sample.",
+  "PC_WAV_comparison": "Not part of this new CRC-only demo; 16 previously verified WAVs remain separate.",
+  "fresh_KEM_each_run": true
+}

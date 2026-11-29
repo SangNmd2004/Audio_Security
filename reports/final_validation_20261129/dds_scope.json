@@ -1,0 +1,36 @@
+{
+  "status": "COMPARISON_SCOPE_EXPLICIT",
+  "board_measurement": false,
+  "odd_TW_equivalence": [
+    {
+      "TW10": 53,
+      "gcd": 1,
+      "unique_phases": 1024,
+      "calculated_paper_SFDR_dBc": 76.64192331863437
+    },
+    {
+      "TW10": 73,
+      "gcd": 1,
+      "unique_phases": 1024,
+      "calculated_paper_SFDR_dBc": 76.64192331863435
+    },
+    {
+      "TW10": 151,
+      "gcd": 1,
+      "unique_phases": 1024,
+      "calculated_paper_SFDR_dBc": 76.64192331863434
+    }
+  ],
+  "phase_permutation_classes_tested": 1,
+  "paired_fixture_low18_bits": "Always zero: no native off-grid SFDR conclusion.",
+  "production_hop_FTW_off_common_grid": 64,
+  "nearest_P10_distinct_channels": 64,
+  "nearest_P10_max_frequency_error_Hz": 92384.2191696167,
+  "prior_offgrid_waveform_capture": {
+    "FTW28": 19813092,
+    "samples": 1024,
+    "SFDR_measured": false,
+    "source": "reports/hop_capture_20261125_233119/REPORT.md"
+  },
+  "conclusion": "Keep SFDR/resource findings conditional on tested configurations and frequencies. Phase resolution is calculated. No new RF or off-grid SFDR measurement."
+}

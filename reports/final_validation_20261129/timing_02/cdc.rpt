@@ -1,0 +1,456 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Sun Nov 29 14:32:16 2026
+| Host         : Admin-PC running 64-bit major release  (build 9200)
+| Command      : report_cdc -details -file D:/XilinxProjects/project_3/reports/final_validation_20261129/timing_02/cdc.rpt
+| Design       : design_1_wrapper
+| Device       : 7z020-clg484
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+---------------------------------------------------------------------------------------------------------------------------
+
+CDC Report
+
+ID      Severity  Count  Description
+------  --------  -----  -------------------------------------------------------
+CDC-3   Info        218  1-bit synchronized with ASYNC_REG property
+CDC-6   Warning      10  Multi-bit synchronized with ASYNC_REG property
+CDC-9   Info          2  Asynchronous reset synchronized with ASYNC_REG property
+CDC-15  Warning     150  Clock enable controlled CDC structure detected
+
+Source Clock: clk_fpga_0
+Destination Clock: USE_DIVIDER.dclk_mmcm
+CDC Type: No Common Primary Clock
+
+Row  ID      Severity  Description                                     Depth  Exception   Source (From)  Destination (To)
+---  ------  --------  ----------------------------------------------  -----  ----------  -------------  ----------------
+  1  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+  2  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+  3  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+  4  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+  5  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+  6  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+  7  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+  8  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+  9  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+ 10  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+ 11  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 12  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 13  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 14  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 15  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 16  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 17  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 18  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 19  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 20  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 21  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 22  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 23  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 24  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 25  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 26  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 27  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 28  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 29  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 30  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 31  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 32  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 33  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 34  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 35  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 36  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 37  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 38  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+
+Source Clock: clk_fpga_1
+Destination Clock: USE_DIVIDER.dclk_mmcm
+CDC Type: User Ignored
+
+Row  ID      Severity  Description                                     Depth  Exception   Source (From)  Destination (To)
+---  ------  --------  ----------------------------------------------  -----  ----------  -------------  ----------------
+  1  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+  2  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+  3  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+  4  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+  5  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+  6  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+  7  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+  8  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+  9  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+ 10  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+ 11  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+ 12  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+ 13  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+ 14  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+ 15  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>       <hidden>
+ 16  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 17  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 18  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 19  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 20  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 21  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 22  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 23  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 24  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 25  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 26  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 27  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 28  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 29  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 30  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 31  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 32  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 33  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 34  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 35  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 36  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 37  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 38  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 39  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 40  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 41  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 42  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 43  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 44  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 45  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 46  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 47  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 48  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 49  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 50  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 51  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 52  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 53  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 54  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 55  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 56  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+ 57  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>       <hidden>
+
+Source Clock: dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_inst/SERIES7_BSCAN.bscan_inst/TCK
+Destination Clock: USE_DIVIDER.dclk_mmcm
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                              Depth  Exception   Source (From)                                                                                            Destination (To)
+---  -----  --------  -------------------------------------------------------  -----  ----------  -------------------------------------------------------------------------------------------------------  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  1  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD1/icn_cmd_en_temp_reg/C       dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD1/ctl_reg_en_1_reg[0]/D
+  2  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD2/icn_cmd_en_temp_reg/C       dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD2/stat_reg_ld_reg[0]/D
+  3  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD3/icn_cmd_en_temp_reg/C       dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD3/stat_reg_ld_reg[0]/D
+  4  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD4/icn_cmd_en_temp_reg/C       dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD4/ctl_reg_en_1_reg[0]/D
+  5  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD5/icn_cmd_en_temp_reg/C       dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD5/ctl_reg_en_1_reg[0]/D
+  6  CDC-9  Info      Asynchronous reset synchronized with ASYNC_REG property      2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/wrdata_rst_reg/C                   dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD6_WR/U_WR_FIFO/SUBCORE_FIFO.xsdbm_v3_0_0_wrfifo_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/ngwrdrst.grst.g7serrst.rst_rd_reg1_reg/PRE
+  7  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD7_CTL/icn_cmd_en_temp_reg/C   dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD7_CTL/ctl_reg_en_1_reg[0]/D
+  8  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD7_STAT/icn_cmd_en_temp_reg/C  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD7_STAT/stat_reg_ld_reg[0]/D
+  9  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/icn_cmd_en_reg[5]/C                dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/icn_cmd_en_5_temp_reg/D
+
+Source Clock: USE_DIVIDER.dclk_mmcm
+Destination Clock: clk_fpga_0
+CDC Type: No Common Primary Clock
+
+Row  ID      Severity  Description                                     Depth  Exception   Source (From)                                                                                                              Destination (To)
+---  ------  --------  ----------------------------------------------  -----  ----------  -------------------------------------------------------------------------------------------------------------------------  -------------------------------------------------------------------------------------------------------------------
+  1  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+  2  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+  3  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+  4  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+  5  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+  6  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+  7  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+  8  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+  9  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 10  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 11  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 12  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 13  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 14  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 15  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 16  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 17  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 18  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 19  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 20  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 21  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 22  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 23  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 24  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 25  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 26  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 27  CDC-3   Info      1-bit synchronized with ASYNC_REG property          4  False Path  <hidden>                                                                                                                   <hidden>
+ 28  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 29  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 30  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 31  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 32  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 33  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 34  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 35  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 36  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 37  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 38  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 39  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 40  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 41  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 42  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 43  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 44  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 45  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 46  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 47  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 48  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 49  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 50  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 51  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 52  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 53  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 54  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 55  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 56  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 57  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 58  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 59  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 60  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 61  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 62  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 63  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 64  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 65  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 66  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 67  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 68  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 69  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 70  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 71  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 72  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 73  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 74  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 75  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 76  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 77  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+ 78  CDC-6   Warning   Multi-bit synchronized with ASYNC_REG property      2  False Path  design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/reg_stream_ffd/I_EN_CTL_EQ1.U_CTL/xsdb_reg_reg[15:0]/C                design_1_i/hop_ila_src/inst/ila_core_inst/debug_data_in_sync1_reg[15:0]/D
+ 79  CDC-6   Warning   Multi-bit synchronized with ASYNC_REG property      2  False Path  design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_cap_ctrl/u_cap_addrgen/i_o_to_64k.cfg_data_vec_reg[10:1]/C                 design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_cap_ctrl/u_cap_addrgen/cfg_data_vec_sync1_reg[10:1]/D
+ 80  CDC-6   Warning   Multi-bit synchronized with ASYNC_REG property      2  False Path  design_1_i/system_ila_0/inst/ila_lib/inst/ila_core_inst/u_ila_regs/reg_stream_ffd/I_EN_CTL_EQ1.U_CTL/xsdb_reg_reg[15:0]/C  design_1_i/system_ila_0/inst/ila_lib/inst/ila_core_inst/debug_data_in_sync1_reg[15:0]/D
+ 81  CDC-6   Warning   Multi-bit synchronized with ASYNC_REG property      2  False Path  design_1_i/system_ila_0/inst/ila_lib/inst/ila_core_inst/u_ila_cap_ctrl/u_cap_addrgen/i_o_to_64k.cfg_data_vec_reg[10:1]/C   design_1_i/system_ila_0/inst/ila_lib/inst/ila_core_inst/u_ila_cap_ctrl/u_cap_addrgen/cfg_data_vec_sync1_reg[10:1]/D
+
+Source Clock: clk_fpga_1
+Destination Clock: clk_fpga_0
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                 Depth  Exception   Source (From)                                                                                                                                 Destination (To)
+---  -----  --------  ------------------------------------------  -----  ----------  --------------------------------------------------------------------------------------------------------------------------------------------  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  1  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  design_1_i/axis_data_fifo_0/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.fifo_rd_rst_ic_reg/C             design_1_i/axis_data_fifo_0/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.rrst_wr_inst/syncstages_ff_reg[0]/D
+  2  CDC-3  Info      1-bit synchronized with ASYNC_REG property      4  False Path  design_1_i/prf_hopper_top_0/inst/u_hop_cdc/dest_req_ff_reg/C                                                                                  design_1_i/prf_hopper_top_0/inst/u_hop_cdc/xpm_cdc_single_dest2src_inst/syncstages_ff_reg[0]/D
+  3  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  design_1_i/ps7_0_axi_periph/m05_couplers/auto_cc/inst/gen_clock_conv.gen_async_lite_conv.clock_conv_lite_fwd_ar/dest_ack_reg/C                design_1_i/ps7_0_axi_periph/m05_couplers/auto_cc/inst/gen_clock_conv.gen_async_lite_conv.clock_conv_lite_fwd_ar/handshake/xpm_cdc_single_dest2src_inst/syncstages_ff_reg[0]/D
+  4  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  design_1_i/ps7_0_axi_periph/m05_couplers/auto_cc/inst/gen_clock_conv.gen_async_lite_conv.clock_conv_lite_fwd_aw/dest_ack_reg/C                design_1_i/ps7_0_axi_periph/m05_couplers/auto_cc/inst/gen_clock_conv.gen_async_lite_conv.clock_conv_lite_fwd_aw/handshake/xpm_cdc_single_dest2src_inst/syncstages_ff_reg[0]/D
+  5  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  design_1_i/ps7_0_axi_periph/m05_couplers/auto_cc/inst/gen_clock_conv.gen_async_lite_conv.clock_conv_lite_fwd_w/dest_ack_reg/C                 design_1_i/ps7_0_axi_periph/m05_couplers/auto_cc/inst/gen_clock_conv.gen_async_lite_conv.clock_conv_lite_fwd_w/handshake/xpm_cdc_single_dest2src_inst/syncstages_ff_reg[0]/D
+  6  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  design_1_i/ps7_0_axi_periph/m05_couplers/auto_cc/inst/gen_clock_conv.gen_async_lite_conv.clock_conv_lite_resp_b/handshake/src_sendd_ff_reg/C  design_1_i/ps7_0_axi_periph/m05_couplers/auto_cc/inst/gen_clock_conv.gen_async_lite_conv.clock_conv_lite_resp_b/handshake/xpm_cdc_single_src2dest_inst/syncstages_ff_reg[0]/D
+  7  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  design_1_i/ps7_0_axi_periph/m05_couplers/auto_cc/inst/gen_clock_conv.gen_async_lite_conv.clock_conv_lite_resp_r/handshake/src_sendd_ff_reg/C  design_1_i/ps7_0_axi_periph/m05_couplers/auto_cc/inst/gen_clock_conv.gen_async_lite_conv.clock_conv_lite_resp_r/handshake/xpm_cdc_single_src2dest_inst/syncstages_ff_reg[0]/D
+
+Source Clock: USE_DIVIDER.dclk_mmcm
+Destination Clock: clk_fpga_1
+CDC Type: User Ignored
+
+Row  ID      Severity  Description                                     Depth  Exception   Source (From)                                                                                                              Destination (To)
+---  ------  --------  ----------------------------------------------  -----  ----------  -------------------------------------------------------------------------------------------------------------------------  -------------------------------------------------------------------------------------------------------------------
+  1  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+  2  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+  3  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+  4  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+  5  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+  6  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+  7  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+  8  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+  9  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 10  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 11  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 12  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 13  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 14  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 15  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 16  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 17  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 18  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 19  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 20  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 21  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 22  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 23  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 24  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 25  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 26  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 27  CDC-3   Info      1-bit synchronized with ASYNC_REG property          4  False Path  <hidden>                                                                                                                   <hidden>
+ 28  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 29  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 30  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 31  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 32  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 33  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 34  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 35  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 36  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 37  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 38  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 39  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 40  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 41  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 42  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 43  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 44  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 45  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 46  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 47  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 48  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 49  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 50  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 51  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 52  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 53  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 54  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 55  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 56  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 57  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 58  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 59  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 60  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 61  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 62  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 63  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 64  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 65  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 66  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 67  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 68  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 69  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 70  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 71  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 72  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 73  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 74  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 75  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 76  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 77  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 78  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 79  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 80  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 81  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 82  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 83  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 84  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 85  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 86  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 87  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 88  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 89  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 90  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 91  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 92  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 93  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 94  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 95  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 96  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 97  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 98  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+ 99  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+100  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+101  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+102  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+103  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+104  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+105  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+106  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+107  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+108  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+109  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+110  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+111  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+112  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+113  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+114  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+115  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+116  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+117  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+118  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+119  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+120  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+121  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+122  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+123  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+124  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+125  CDC-3   Info      1-bit synchronized with ASYNC_REG property          2  False Path  <hidden>                                                                                                                   <hidden>
+126  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+127  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+128  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+129  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+130  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+131  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+132  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+133  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+134  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+135  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+136  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+137  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+138  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+139  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+140  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+141  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+142  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+143  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+144  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+145  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+146  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+147  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+148  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+149  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+150  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+151  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+152  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+153  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+154  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+155  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+156  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+157  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+158  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+159  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+160  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+161  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+162  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+163  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+164  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+165  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+166  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+167  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+168  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+169  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+170  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+171  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+172  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+173  CDC-15  Warning   Clock enable controlled CDC structure detected      0  False Path  <hidden>                                                                                                                   <hidden>
+174  CDC-6   Warning   Multi-bit synchronized with ASYNC_REG property      2  False Path  design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/reg_stream_ffd/I_EN_CTL_EQ1.U_CTL/xsdb_reg_reg[15:0]/C                design_1_i/hop_ila_dst/inst/ila_core_inst/debug_data_in_sync1_reg[15:0]/D
+175  CDC-6   Warning   Multi-bit synchronized with ASYNC_REG property      2  False Path  design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_cap_ctrl/u_cap_addrgen/i_o_to_64k.cfg_data_vec_reg[10:1]/C                 design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_cap_ctrl/u_cap_addrgen/cfg_data_vec_sync1_reg[10:1]/D
+176  CDC-6   Warning   Multi-bit synchronized with ASYNC_REG property      2  False Path  design_1_i/system_ila_1/inst/ila_lib/inst/ila_core_inst/u_ila_regs/reg_stream_ffd/I_EN_CTL_EQ1.U_CTL/xsdb_reg_reg[15:0]/C  design_1_i/system_ila_1/inst/ila_lib/inst/ila_core_inst/debug_data_in_sync1_reg[15:0]/D
+177  CDC-6   Warning   Multi-bit synchronized with ASYNC_REG property      2  False Path  design_1_i/system_ila_1/inst/ila_lib/inst/ila_core_inst/u_ila_cap_ctrl/u_cap_addrgen/i_o_to_64k.cfg_data_vec_reg[10:1]/C   design_1_i/system_ila_1/inst/ila_lib/inst/ila_core_inst/u_ila_cap_ctrl/u_cap_addrgen/cfg_data_vec_sync1_reg[10:1]/D
+178  CDC-6   Warning   Multi-bit synchronized with ASYNC_REG property      2  False Path  design_1_i/system_ila_2/inst/ila_lib/inst/ila_core_inst/u_ila_regs/reg_stream_ffd/I_EN_CTL_EQ1.U_CTL/xsdb_reg_reg[13:0]/C  design_1_i/system_ila_2/inst/ila_lib/inst/ila_core_inst/debug_data_in_sync1_reg[13:0]/D
+179  CDC-6   Warning   Multi-bit synchronized with ASYNC_REG property      2  False Path  design_1_i/system_ila_2/inst/ila_lib/inst/ila_core_inst/u_ila_cap_ctrl/u_cap_addrgen/i_o_to_64k.cfg_data_vec_reg[10:1]/C   design_1_i/system_ila_2/inst/ila_lib/inst/ila_core_inst/u_ila_cap_ctrl/u_cap_addrgen/cfg_data_vec_sync1_reg[10:1]/D
+
+Source Clock: clk_fpga_0
+Destination Clock: clk_fpga_1
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                 Depth  Exception   Source (From)                                                                                                                                 Destination (To)
+---  -----  --------  ------------------------------------------  -----  ----------  --------------------------------------------------------------------------------------------------------------------------------------------  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  1  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  design_1_i/axis_data_fifo_0/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.fifo_wr_rst_ic_reg/C             design_1_i/axis_data_fifo_0/inst/gen_fifo.xpm_fifo_axis_inst/xpm_fifo_base_inst/xpm_fifo_rst_inst/gen_rst_ic.wrst_rd_inst/syncstages_ff_reg[0]/D
+  2  CDC-3  Info      1-bit synchronized with ASYNC_REG property      4  False Path  design_1_i/prf_hopper_top_0/inst/u_hop_cdc/src_sendd_ff_reg/C                                                                                 design_1_i/prf_hopper_top_0/inst/u_hop_cdc/xpm_cdc_single_src2dest_inst/syncstages_ff_reg[0]/D
+  3  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  design_1_i/ps7_0_axi_periph/m05_couplers/auto_cc/inst/gen_clock_conv.gen_async_lite_conv.clock_conv_lite_fwd_ar/handshake/src_sendd_ff_reg/C  design_1_i/ps7_0_axi_periph/m05_couplers/auto_cc/inst/gen_clock_conv.gen_async_lite_conv.clock_conv_lite_fwd_ar/handshake/xpm_cdc_single_src2dest_inst/syncstages_ff_reg[0]/D
+  4  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  design_1_i/ps7_0_axi_periph/m05_couplers/auto_cc/inst/gen_clock_conv.gen_async_lite_conv.clock_conv_lite_fwd_aw/handshake/src_sendd_ff_reg/C  design_1_i/ps7_0_axi_periph/m05_couplers/auto_cc/inst/gen_clock_conv.gen_async_lite_conv.clock_conv_lite_fwd_aw/handshake/xpm_cdc_single_src2dest_inst/syncstages_ff_reg[0]/D
+  5  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  design_1_i/ps7_0_axi_periph/m05_couplers/auto_cc/inst/gen_clock_conv.gen_async_lite_conv.clock_conv_lite_fwd_w/handshake/src_sendd_ff_reg/C   design_1_i/ps7_0_axi_periph/m05_couplers/auto_cc/inst/gen_clock_conv.gen_async_lite_conv.clock_conv_lite_fwd_w/handshake/xpm_cdc_single_src2dest_inst/syncstages_ff_reg[0]/D
+  6  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  design_1_i/ps7_0_axi_periph/m05_couplers/auto_cc/inst/gen_clock_conv.gen_async_lite_conv.clock_conv_lite_resp_b/dest_ack_reg/C                design_1_i/ps7_0_axi_periph/m05_couplers/auto_cc/inst/gen_clock_conv.gen_async_lite_conv.clock_conv_lite_resp_b/handshake/xpm_cdc_single_dest2src_inst/syncstages_ff_reg[0]/D
+  7  CDC-3  Info      1-bit synchronized with ASYNC_REG property      3  False Path  design_1_i/ps7_0_axi_periph/m05_couplers/auto_cc/inst/gen_clock_conv.gen_async_lite_conv.clock_conv_lite_resp_r/dest_ack_reg/C                design_1_i/ps7_0_axi_periph/m05_couplers/auto_cc/inst/gen_clock_conv.gen_async_lite_conv.clock_conv_lite_resp_r/handshake/xpm_cdc_single_dest2src_inst/syncstages_ff_reg[0]/D
+
+Source Clock: USE_DIVIDER.dclk_mmcm
+Destination Clock: dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_inst/SERIES7_BSCAN.bscan_inst/TCK
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                              Depth  Exception   Source (From)                                                                                  Destination (To)
+---  -----  --------  -------------------------------------------------------  -----  ----------  ---------------------------------------------------------------------------------------------  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  1  CDC-9  Info      Asynchronous reset synchronized with ASYNC_REG property      2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/rddata_rst_reg/C         dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD6_RD/U_RD_FIFO/SUBCORE_FIFO.xsdbm_v3_0_0_rdfifo_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/rstblk/ngwrdrst.grst.g7serrst.rst_rd_reg1_reg/PRE
+  2  CDC-3  Info      1-bit synchronized with ASYNC_REG property                   2  False Path  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD1/ctl_reg_reg[0]/C  dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/ma_rst_1_reg/D
+

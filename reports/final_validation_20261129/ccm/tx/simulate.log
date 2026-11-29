@@ -1,0 +1,15 @@
+
+****** xsim v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/tb_rekey_v3_tx/xsim_script.tcl
+# xsim {tb_rekey_v3_tx} -autoloadwcfg -runall
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+run -all
+FINAL_CCM_TX_KAT_PASS
+$finish called at time : 7205 ns : File "D:/XilinxProjects/project_3/reports/final_validation_20261129/ccm/tx/kat.sv" Line 98
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Nov 29 14:34:02 2026...

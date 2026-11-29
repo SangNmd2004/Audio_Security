@@ -1,5 +1,7 @@
 # Bảng Địa Chỉ Thanh Ghi AXI-Lite (Register Map)
 
+> **LỊCH SỬ V2 — KHÔNG DÙNG CẤU HÌNH V3.** Epoch1/commit và clock ở bảng này thuộc thiết kế cũ. Hợp đồng đang dùng: [V3](../features/rekey-v3.md); kiểm base address theo XSA/BSP đúng bundle.
+
 Cập nhật lần cuối: 2026-10-15 | Sinh từ nguồn: [regmap.yaml](regmap.yaml)
 
 ## 1. AES_EN (Mã hóa TX & Sinh Hop TRANSEC) - `0x40020000`

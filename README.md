@@ -4,7 +4,7 @@
 
 > Repository packaging (2026-11-29): source, configuration and textual evidence are published; large local artifacts/build outputs are excluded. See [dependency and artifact notes](docs/DEPENDENCIES.md) and [sharing policy](SECURITY.md). A fresh clone has not been independently rebuilt.
 
-**Ngày biên soạn: 29/11/2026. Mốc số liệu gần nhất: 26/11/2026.**
+**Cập nhật: 29/11/2026. Bộ đo DDS/audio chính: 26/11; kiểm chứng timing, CCM và nghiệm thu bổ sung: hồ sơ E9.**
 
 Tài liệu kỹ thuật tổng hợp kiến trúc, giao thức, mã nguồn, thông số, quá trình triển khai và bằng chứng đo. Sơ đồ nằm ngay trong nội dung. Không có phép đo board mới trong lúc biên soạn.
 
@@ -142,6 +142,8 @@ ADPCM là nén mất dữ liệu. Điều kiện đúng của triển khai là o
 
 Header 12 byte là AAD. Nonce 12 byte có dạng `session64 || sequence32`; sequence tăng trong suốt phiên và không reset khi rekey. TX chốt khóa và header cho từng frame để một frame không bị trộn hai epoch khi thời điểm chuyển khóa đến.
 
+Epoch/sequence/slot được serialize big-endian; ghi key qua MMIO với word0 là LSB thuộc giao diện riêng. Bổ sung ngày 29/11: bốn vector cố định nonce12/AAD12/payload16/tag16 được hai thư viện tham chiếu kiểm độc lập. TX RTL khớp từng byte; RX nhận bốn frame đúng và không release 20 frame bị sửa ở từng nhóm trường. Có 1.408 lỗi một bit được kiểm trên oracle phần mềm, không gọi thành 1.408 test RTL/board. Vector dự án không phải vector NIST cấp; mẫu ACVP NIST chỉ kiểm software oracle ở kích thước riêng của mẫu đó [E9].
+
 CCM kết hợp mã hóa CTR với xác thực theo cơ chế trong NIST SP 800-38C [3]. RX giải mã vào buffer nội bộ để kiểm tra; chỉ cho phép chuyển plaintext sang decoder/DMA sau khi header, sequence và tag hợp lệ. Nếu tag sai, dữ liệu bị từ chối và không được cập nhật như một frame xác thực thành công. Kết quả kiểm thử không thay cho chứng nhận triển khai chuẩn hoặc đánh giá chống tấn công kênh kề.
 
 ```text
@@ -178,6 +180,8 @@ DDS hệ thống dùng IP DDS Compiler; độ rộng pha 28 bit, đầu ra 12 bi
 ARM tính trước khóa pending cho epoch kế tiếp, nạp RX trước rồi ARM TX với target còn đủ xa. TX đổi active bank tại target; frame đang xử lý tiếp tục dùng khóa/header đã chốt. RX chấp nhận pending theo điều kiện epoch/slot nhưng chỉ promote sau khi một frame epoch mới xác thực thành công. Phần mềm xác nhận cả TX và RX trước khi lập lần đổi tiếp theo.
 
 Trong pilot, ba target có dạng `s0 + 16j`, với j=1,2,3; s0 là slot khởi động scheduler. Vì vậy các target cách nhau 16 slot, không bắt buộc là bội số 16 tính từ slot 0. DMA busy tại các điểm ARM/switch được kiểm; điều này không chứng minh DMA busy liên tục ở mọi cycle của toàn cửa sổ.
+
+Guard RTL ≥2 slot và driver ≥8 slot sau staging là hai lớp khác nhau; 16 slot là khoảng cách target trong protocol. `observed_slot` do ARM đọc sau khi phát hiện epoch đổi có thêm độ trễ poll, khác timestamp switch từ ILA. Giữ tiêu chí 0..1 của cohort cũ; không sửa hồi tố thành 0 hoặc gọi quan sát +1 là bằng chứng switch phần cứng trễ. Số lỗi MAC trước software abort không phải số plaintext đã lọt; chưa có giới hạn worst-case abort [E9].
 
 ```text
 Select future target slot
@@ -257,6 +261,8 @@ Ngày 26/11 đã backup và kiểm 16 WAV AR0105–AR0120: mỗi tệp PCM16 mon
 
 Baseline sau chiến dịch DDS cuối tạo AR0121, có CRC đọc lại trên board đúng `8c2eec53` nhưng chưa được chuyển về PC để so từng mẫu. Không cộng AR0121 vào 16 WAV đã đối soát PC. Trạng thái board dừng sạch và COM3 đã nhả là trạng thái được ghi tại cuối phép đo 26/11, không phải xác nhận kết nối trực tiếp ngày 29/11 [E7].
 
+Demo nghiệm thu ngày 29/11 chạy baseline → ba rekey → baseline phục hồi: AR0122/123/124 đều PASS, tổng 117.120 frame, không lỗi MAC, CRC/model đúng; ba target/quan sát phần mềm là 74/74, 90/90 và 106/106. Baseline cuối AR0124 dừng sạch, COM3 nhả. Giữ cả attempt lỗi JTAG trước nạp và baseline worker 3,708 s; không nhận speedup hoặc cohort hiệu năng mới. WAV mới chỉ kiểm CRC/model, chưa so mẫu PC [E9].
+
 ## 9. Kết quả hopping và đổi khóa
 
 ### 9.1. Quan sát trực tiếp hai miền clock
@@ -324,6 +330,8 @@ Số tài nguyên lấy theo hierarchy trong run đã route, không bao clock ch
 
 Thử B có paper, phase IP và mẫu IP đều không sai theo mô hình tương ứng. Tại TW53/73/151, tần số danh định lần lượt 10,3515625/14,2578125/29,4921875 MHz; cả ba cho SFDR paper 76,642 và IP chuẩn hóa 75,533 dBc với FFT coherent 4.096 mẫu. RMS IP chuẩn hóa khoảng 0,002246–0,002268 [E7].
 
+Ba TW lẻ đều nguyên tố cùng nhau với 1.024, nên đi qua cùng 1.024 pha theo thứ tự hoán vị. Với lookup tĩnh, phổ chỉ hoán vị bin: đây là ba tần số nhưng một lớp độ phủ pha, không phải ba phép thử phổ độc lập. `TW28=TW10<<18` giữ 18 bit pha thấp bằng 0 trong fixture; SFDR này không đánh giá FTW28 ngoài lưới chung. Bước FTW 0,745058 Hz là số tính từ cấu hình, không phải nguyên nhân đã chứng minh của SFDR tốt hơn. E3 có capture waveform ngoài lưới tại FTW19813092, nhưng chưa có phép đo SFDR coherent của tone đó [E9].
+
 ### 10.4. Ý nghĩa và giới hạn đối chứng
 
 Production 28/12 dùng thêm 55 LUT và 192 FF so với lõi tái dựng, đổi lại có bước tần số mịn hơn và SFDR cao hơn khoảng 13,575 dB tại tone chung đã đo. Khi chuẩn hóa về 10/10, hai lõi bằng LUT/BRAM; IP dùng thêm 33 FF và SFDR thấp hơn khoảng 1,109 dB ở các tone thử. Như vậy dữ liệu không hỗ trợ nhận xét đơn giản rằng IP luôn tốt hơn hoặc lõi tự dựng luôn kém hơn.
@@ -340,7 +348,9 @@ Chênh lệch production không được quy hoàn toàn cho kiến trúc vì kh
 
 Bảng toàn thiết kế là snapshot baseline cũ, không phải tổng tài nguyên mới được đo cho bit 046b2e… có observer. Engine PRF là scope riêng, không gồm scheduler/CDC/HKDF; không cộng tùy ý với bảng DDS để tạo tổng của một build khác. Chưa có ablation PRF-off tương đương nên số này chưa phải chi phí nhân quả khi bật/tắt hopping.
 
-Baseline SG cũ có WNS +0,133571 ns, WHS +0,017349 ns và TNS/THS/TPWS=0, nhưng còn đường RO-TRNG và I/O chưa được constraint đầy đủ. Run matched lưu WNS +0,230007 ns, WHS +0,019581 ns; đây là metadata của đúng run fixture. Bit production mới được người dùng báo timing đạt; agent không lặp STA theo yêu cầu. Không gán slack fixture hoặc baseline cũ cho bit mới, không suy Fmax hoặc coverage STA đầy đủ từ runtime PASS.
+Baseline SG cũ có WNS +0,133571 ns/WHS +0,017349 ns; run matched lưu +0,230007/+0,019581 ns. Không gán các số đó cho bit production. Ngày 29/11 đã mở đúng routed checkpoint và re-export bit: payload cấu hình khớp hoàn toàn bit `046b2e…` đã đo. STA của checkpoint đạt setup +0,150 ns/hold +0,011 ns; DRC không có Error/Critical Warning, CDC không có mục Critical [E9].
+
+Coverage vẫn có 96 no_clock/192 internal-unconstrained thuộc RO-TRNG, một input DAC_SDO và 17 output DAC thiếu delay. Có 79 DRC Warning/22 Advisory và 160 CDC Warning được giữ, phân loại và không suppress; CDC-6/15 thuộc các cặp clock debug-hub. Đây là xác nhận timing đường digital có constraint, chưa phải closure đầy đủ của RO/analog IO, đánh giá Fmax hoặc chứng nhận entropy [E9].
 
 ILA được kiểm độ rộng thực 64/64/1 trong fixture DDS và metadata epoch/slot 64 bit của hopping. Checker kiểm counter, valid, reserved bits, phase, tag alignment và lịch capture. Có test chèn lỗi để kiểm checker phát hiện sai mẫu/metadata, thay vì chỉ viết một bộ đọc luôn chấp nhận dữ liệu.
 
@@ -396,6 +406,7 @@ Thứ tự tiếp theo là: (1) chọn biểu đồ phổ và resource từ CSV 
 | E6 | DDS production đối chứng (`reports/dds_paired_board_20261126/REPORT.md`) | 16.384 cặp, P10/W10 so P28/W12 |
 | E7 | DDS matched board (`reports/dds_matched_board_20261126/REPORT.md`) | 32.768 cặp, cùng P10/W10, baseline AR0121 |
 | E8 | 30 cặp 19/11 (`reports/integration_measurement_20261119_resume/REPORT.md`) | Hai cohort, 60 lượt chính, mount failure và thống kê |
+| E9 | [Kiểm chứng cuối 29/11](reports/final_validation_20261129/README.md) | Timing đúng bit/payload, CCM KAT, phạm vi DDS/rekey, host receipt và demo cuối |
 
 Để kiểm lại một kết luận, mở báo cáo tương ứng rồi tra receipt/analysis và raw data được chỉ trong đó. Ví dụ số DDS matched có summary (`reports/dds_matched_board_20261126/summary.json`), CSV resource (`reports/dds_matched_board_20261126/comparison_resources.csv`), CSV tone (`reports/dds_matched_board_20261126/comparison_tones.csv`), raw replay (`reports/dds_matched_board_20261126/raw_replay.json`) và manifest hash 49 tệp (`reports/dds_matched_board_20261126/artifact_hashes.json`). Hồ sơ pilot có manifest dữ liệu đã chốt (`reports/integration_pilot_20261126/sealed_file_hashes.json`); không sửa raw evidence để khớp bản thảo.
 
@@ -487,6 +498,8 @@ Các đặc tả hiện hành cần đối chiếu là `docs/features/rekey-v3.m
 | Board | E1–E8 trong phần 15 | Receipt, UART/ILA, WAV và model | Chứng minh hình thức mọi trạng thái/input |
 
 Các entry point phản ánh hồ sơ đã có; không khẳng định tất cả test được chạy lại ngày biên soạn. Khi review nguồn mới, lưu kết quả vào thư mục mới, ghi hash/tool/input và PASS/FAIL thực tế; không ghi đè checkpoint cũ. Các lệnh host gợi ý:
+
+E9 có receipt host gắn source manifest của working tree mới, tách kết quả chức năng và LOC; base commit cũ không đại diện cho các test mới. Có riêng receipt RTL KAT và board demo, không gọi host PASS là board PASS. Danh sách nguồn/hash và dữ liệu còn local nằm trong gói bàn giao.
 
 ```powershell
 Set-Location D:/XilinxProjects/project_3

@@ -1,0 +1,21 @@
+[
+  {
+    "role": "baseline",
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261129_144019_816bc7c6\\result.json",
+    "exit": 1,
+    "result": {
+      "status": "FAIL",
+      "bundle": "D:\\XilinxProjects\\project_3\\reports\\new_image_board_20261125_231625\\manifest.json",
+      "expected": {
+        "samples": 1248533,
+        "sample_rate": 48000,
+        "input_crc32": "91b24bc7",
+        "output_crc32": "8c2eec53"
+      },
+      "input_sha256": "88638e63464f47b57ab3af6f54f105302e122eac484892872ea6f32fb81f1c99",
+      "board_quiesced": false,
+      "error": "TimeoutError('UART waiting for Select \\\\(6=session, S=SD rekey, B=SD baseline, D=status\\\\): ')"
+    },
+    "source_receipt_sha256": "1ddc803c7ce3f19f1b77c9b4d6fa963dcae564c43455aa615d79cb8172c5470a"
+  }
+]

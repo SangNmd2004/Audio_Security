@@ -103,3 +103,13 @@ __pycache__/
 /reports/**/KE_HOACH_*.pdf
 /reports/**/TONG_HOP_*.pdf
 /reports/**/TONG_HOP_*.md.snapshot
+
+# Retain final validation sources/data/logs, exclude simulator build products.
+/reports/final_validation_20261129/ccm/**/xsim.dir/
+/reports/final_validation_20261129/ccm/**/*.pb
+/reports/final_validation_20261129/v3_regression/**/xsim.dir/
+/reports/final_validation_20261129/v3_regression/**/*.pb
+/reports/final_validation_20261129/hw_server*.log
+/reports/final_validation_20261129/**/usage_statistics_webtalk.*
+/reports/final_validation_20261129/**/webtalk*
+/reports/final_validation_20261129/timing/timing_summary.rpt

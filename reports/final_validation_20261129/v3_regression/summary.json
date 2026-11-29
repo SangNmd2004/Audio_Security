@@ -1,0 +1,36 @@
+{
+  "status": "V3_ALL_FOUR_UNITS_PASS",
+  "board": false,
+  "units": [
+    {
+      "status": "RTL_PASS",
+      "unit": "axi",
+      "board": false
+    },
+    {
+      "status": "RTL_PASS",
+      "unit": "tx",
+      "board": false,
+      "frames": 5,
+      "hops": 138,
+      "reference": "Python AESCCM/AES ECB",
+      "rekey_during": "SEND stall and PACK stall"
+    },
+    {
+      "status": "RTL_PASS",
+      "unit": "rx",
+      "board": false
+    },
+    {
+      "status": "RTL_PASS",
+      "unit": "loopback",
+      "board": false,
+      "symbols": 4096,
+      "frames": 128,
+      "rekeys": 3,
+      "auth_errors": 0,
+      "epoch_carry": "255->256 (accelerated initial state)",
+      "abort": "busy/armed, used session retained"
+    }
+  ]
+}

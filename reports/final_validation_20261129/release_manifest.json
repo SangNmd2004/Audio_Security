@@ -1,0 +1,110 @@
+{
+  "status": "CORE_BINARY_HANDOFF_ASSETS_VERIFIED",
+  "local_directory": "D:\\XilinxProjects\\project_3\\archive\\releases\\zc702_digital_validation_20261129",
+  "source_git_tag": "zc702-digital-validation-20261129",
+  "files": {
+    "artifacts/run/design_1_wrapper.bit": {
+      "sha256": "046b2ea1632202718acf1f06eee7cac03d1f332323aeab10f9fb0cc2c06ff42d",
+      "bytes": 4045676
+    },
+    "artifacts/rekey_v3.elf": {
+      "sha256": "c12b31a4a41e24fe435be5a3792a57fe805d091fb9a4e1ddb05cfbeb2758ef99",
+      "bytes": 1353428
+    },
+    "artifacts/ps7_init.tcl": {
+      "sha256": "1887ec423b2be956ce4bfec8968d8fc5d368645e27731d58b8ef2d6824693f60",
+      "bytes": 38153
+    },
+    "artifacts/hardware.xsa": {
+      "sha256": "f211b498e2a667f2483632f510b2ebf94ae5c8993cc3a71ffb7ee54c550edb26",
+      "bytes": 1645397
+    },
+    "artifacts/run/design_1_wrapper_routed.dcp": {
+      "sha256": "b6966a9991435f54b5d3ed0de72b1d6fc8049b058bef4f29072b1cab864a885f",
+      "bytes": 28118759
+    },
+    "audio/input.wav": {
+      "sha256": "88638e63464f47b57ab3af6f54f105302e122eac484892872ea6f32fb81f1c99",
+      "bytes": 2497110
+    },
+    "audio/PC_verified/AR0114.WAV": {
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc",
+      "bytes": 2497110
+    },
+    "audio/PC_verified/AR0115.WAV": {
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc",
+      "bytes": 2497110
+    },
+    "audio/PC_verified/AR0116.WAV": {
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc",
+      "bytes": 2497110
+    },
+    "audio/PC_verified/AR0117.WAV": {
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc",
+      "bytes": 2497110
+    },
+    "audio/PC_verified/AR0118.WAV": {
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc",
+      "bytes": 2497110
+    },
+    "audio/PC_verified/AR0119.WAV": {
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc",
+      "bytes": 2497110
+    },
+    "audio/PC_verified/AR0120.WAV": {
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc",
+      "bytes": 2497110
+    },
+    "audio/PC_verified/AR0105.WAV": {
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc",
+      "bytes": 2497110
+    },
+    "audio/PC_verified/AR0106.WAV": {
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc",
+      "bytes": 2497110
+    },
+    "audio/PC_verified/AR0107.WAV": {
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc",
+      "bytes": 2497110
+    },
+    "audio/PC_verified/AR0108.WAV": {
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc",
+      "bytes": 2497110
+    },
+    "audio/PC_verified/AR0109.WAV": {
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc",
+      "bytes": 2497110
+    },
+    "audio/PC_verified/AR0110.WAV": {
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc",
+      "bytes": 2497110
+    },
+    "audio/PC_verified/AR0111.WAV": {
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc",
+      "bytes": 2497110
+    },
+    "audio/PC_verified/AR0112.WAV": {
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc",
+      "bytes": 2497110
+    },
+    "audio/PC_verified/AR0113.WAV": {
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc",
+      "bytes": 2497110
+    },
+    "linker/Xilinx.spec": {
+      "sha256": "f100af82b444989adf5aad4ad612b9ae3b4ddac007f5d9653f1abf254235b085",
+      "bytes": 36
+    },
+    "linker/lscript.ld": {
+      "sha256": "abc575e974b96d55bdaceffd23798cdd38db499b9ac1c71ebda866e19c1d6d8f",
+      "bytes": 6013
+    },
+    "deployment_manifest.template.json": {
+      "sha256": "8202f531fcf378ed9a2b2dfed31c8cc7c0e66b68246e87062e258adef68cb64f",
+      "bytes": 2735
+    }
+  },
+  "input_and_PC_verified_WAVs": 17,
+  "new_demo_WAVs_included": false,
+  "scope": "Core release plus input and 16 historical PC-verified WAVs; not all historical campaign binaries/BSP/tool installation."
+}

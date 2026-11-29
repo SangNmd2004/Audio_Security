@@ -1,0 +1,37 @@
+{
+  "status": "FINAL_DIGITAL_DEMO_PASS",
+  "board": true,
+  "runs": 3,
+  "total_authenticated_frames": 117120,
+  "rekey_events": [
+    {
+      "epoch": 2,
+      "target": 74,
+      "observed_slot": 74,
+      "arm_busy": 3,
+      "switch_busy": 3,
+      "wait_us": 158062
+    },
+    {
+      "epoch": 3,
+      "target": 90,
+      "observed_slot": 90,
+      "arm_busy": 3,
+      "switch_busy": 3,
+      "wait_us": 157178
+    },
+    {
+      "epoch": 4,
+      "target": 106,
+      "observed_slot": 106,
+      "arm_busy": 3,
+      "switch_busy": 3,
+      "wait_us": 160256
+    }
+  ],
+  "restored_baseline_file": "0:/AR0124.WAV",
+  "board_quiesced": true,
+  "COM3_reopened_and_released": true,
+  "PC_WAV_sample_comparison_new_files": false,
+  "scope": "Single-kit file loopback and CRC/model verification; no RF/live audio. Not a new paired performance cohort."
+}

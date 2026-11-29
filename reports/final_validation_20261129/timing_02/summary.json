@@ -1,0 +1,125 @@
+{
+  "archived_bit_sha256": "046b2ea1632202718acf1f06eee7cac03d1f332323aeab10f9fb0cc2c06ff42d",
+  "run_bit_sha256": "046b2ea1632202718acf1f06eee7cac03d1f332323aeab10f9fb0cc2c06ff42d",
+  "checkpoint_sha256": "b6966a9991435f54b5d3ed0de72b1d6fc8049b058bef4f29072b1cab864a885f",
+  "checkpoint": "D:\\PVHop\\pvhop.runs\\impl_1\\design_1_wrapper_routed.dcp",
+  "run_bit": "D:\\PVHop\\pvhop.runs\\impl_1\\design_1_wrapper.bit",
+  "no_synthesis_or_implementation": true,
+  "slack_max": 0.15,
+  "slack_min": 0.011,
+  "status": "EXISTING_CHECKPOINT_REPORTS_CAPTURED",
+  "payload_exact_match": true,
+  "archived_payload_sha256": "fa9b0887e0472aef452cd1016c41092dc7cfb531f7bee3627b9e0152407fd264",
+  "reexport_payload_sha256": "fa9b0887e0472aef452cd1016c41092dc7cfb531f7bee3627b9e0152407fd264",
+  "drc_severities": {
+    "Warning": 79,
+    "Advisory": 22
+  },
+  "cdc_rule_rows": [
+    "CDC-3   Info        218  1-bit synchronized with ASYNC_REG property",
+    "CDC-6   Warning      10  Multi-bit synchronized with ASYNC_REG property",
+    "CDC-9   Info          2  Asynchronous reset synchronized with ASYNC_REG property",
+    "CDC-15  Warning     150  Clock enable controlled CDC structure detected"
+  ],
+  "timing_check_counts": [
+    [
+      "no_clock",
+      "96"
+    ],
+    [
+      "constant_clock",
+      "0"
+    ],
+    [
+      "pulse_width_clock",
+      "0"
+    ],
+    [
+      "unconstrained_internal_endpoints",
+      "192"
+    ],
+    [
+      "no_input_delay",
+      "1"
+    ],
+    [
+      "no_output_delay",
+      "17"
+    ],
+    [
+      "multiple_clock",
+      "0"
+    ],
+    [
+      "generated_clocks",
+      "0"
+    ],
+    [
+      "loops",
+      "0"
+    ],
+    [
+      "partial_input_delay",
+      "0"
+    ],
+    [
+      "partial_output_delay",
+      "0"
+    ],
+    [
+      "latch_loops",
+      "0"
+    ],
+    [
+      "no_clock",
+      "96"
+    ],
+    [
+      "constant_clock",
+      "0"
+    ],
+    [
+      "pulse_width_clock",
+      "0"
+    ],
+    [
+      "unconstrained_internal_endpoints",
+      "192"
+    ],
+    [
+      "no_input_delay",
+      "1"
+    ],
+    [
+      "no_output_delay",
+      "17"
+    ],
+    [
+      "multiple_clock",
+      "0"
+    ],
+    [
+      "generated_clocks",
+      "0"
+    ],
+    [
+      "loops",
+      "0"
+    ],
+    [
+      "partial_input_delay",
+      "0"
+    ],
+    [
+      "partial_output_delay",
+      "0"
+    ],
+    [
+      "latch_loops",
+      "0"
+    ]
+  ],
+  "timing_summary_met": true,
+  "scope": "Constrained paths only; CDC/unconstrained crossings require review.",
+  "source_artifacts_unchanged": true
+}

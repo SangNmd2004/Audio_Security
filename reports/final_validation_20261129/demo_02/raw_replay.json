@@ -1,0 +1,35 @@
+{
+  "status": "FINAL_DEMO_RAW_REPLAY_PASS",
+  "records": [
+    {
+      "role": "baseline",
+      "status": "RAW_UART_ACCOUNTING_PASS",
+      "file": "0:/AR0122.WAV",
+      "frames": 39040,
+      "rekeys": 0,
+      "worker_us": 3707951,
+      "uart_sha256": "b7fbd51507d4f690b39d5a689dada24eebacf61cab3203abe1d52d3a76ffd8e6"
+    },
+    {
+      "role": "rekey",
+      "status": "RAW_UART_ACCOUNTING_PASS",
+      "file": "0:/AR0123.WAV",
+      "frames": 39040,
+      "rekeys": 3,
+      "worker_us": 2839822,
+      "uart_sha256": "05db2c2bb9155f78428083170ecef20b1e68e23384b4d5ea6b18437267677574"
+    },
+    {
+      "role": "restoration",
+      "status": "RAW_UART_ACCOUNTING_PASS",
+      "file": "0:/AR0124.WAV",
+      "frames": 39040,
+      "rekeys": 0,
+      "worker_us": 2872810,
+      "uart_sha256": "7a476e067bf0d2c51faf790a3bca97b26f6f13b942d3a75c0cd8462b660f762b"
+    }
+  ],
+  "independent_of_runner_summary": true,
+  "board_quiesced": true,
+  "COM3_reopened_and_released": true
+}

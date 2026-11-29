@@ -1,0 +1,17 @@
+{
+  "started_utc": "2026-11-29T07:41:16.121863+00:00",
+  "finished_utc": "2026-11-29T07:41:47.595361+00:00",
+  "git_base_commit": "6f653a17ca24c5f11d6e70ae95227778972a2b7c",
+  "tested_worktree_modified": true,
+  "binding": "Use source_hashes.json for exact tested sources; base commit alone does not identify new tests.",
+  "source_manifest_sha256": "6456cd198ca25172592275349ea3e504cfd232621320c762756987481207e04f",
+  "functional_groups": 18,
+  "functional_pass": 18,
+  "LOC_pass": false,
+  "runner_exit": 1,
+  "board_tests_run": false,
+  "log_sha256": "b4f442fc279eb90882a0058ecd128f9a02e9b69a266a9d7b3068c5693c3af881",
+  "canonical_source_map_sha256": "c63470d271f7ebdbab9691c1ffbdc2adbc9f20f64ff7ac7547a110339c845ae8",
+  "receipt_schema": 2,
+  "hash_definition": "source_manifest_sha256 hashes source_hashes.json exact bytes; canonical_source_map_sha256 hashes the sorted compact JSON mapping"
+}

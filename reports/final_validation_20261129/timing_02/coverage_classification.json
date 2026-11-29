@@ -1,0 +1,68 @@
+{
+  "cdc_groups": [
+    {
+      "source": "clk_fpga_0",
+      "destination": "USE_DIVIDER.dclk_mmcm",
+      "rules": {
+        "CDC-3": 10,
+        "CDC-15": 28
+      }
+    },
+    {
+      "source": "clk_fpga_1",
+      "destination": "USE_DIVIDER.dclk_mmcm",
+      "rules": {
+        "CDC-3": 15,
+        "CDC-15": 42
+      }
+    },
+    {
+      "source": "dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_inst/SERIES7_BSCAN.bscan_inst/TCK",
+      "destination": "USE_DIVIDER.dclk_mmcm",
+      "rules": {
+        "CDC-3": 8,
+        "CDC-9": 1
+      }
+    },
+    {
+      "source": "USE_DIVIDER.dclk_mmcm",
+      "destination": "clk_fpga_0",
+      "rules": {
+        "CDC-3": 45,
+        "CDC-15": 32,
+        "CDC-6": 4
+      }
+    },
+    {
+      "source": "clk_fpga_1",
+      "destination": "clk_fpga_0",
+      "rules": {
+        "CDC-3": 7
+      }
+    },
+    {
+      "source": "USE_DIVIDER.dclk_mmcm",
+      "destination": "clk_fpga_1",
+      "rules": {
+        "CDC-3": 125,
+        "CDC-15": 48,
+        "CDC-6": 6
+      }
+    },
+    {
+      "source": "clk_fpga_0",
+      "destination": "clk_fpga_1",
+      "rules": {
+        "CDC-3": 7
+      }
+    },
+    {
+      "source": "USE_DIVIDER.dclk_mmcm",
+      "destination": "dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_inst/SERIES7_BSCAN.bscan_inst/TCK",
+      "rules": {
+        "CDC-9": 1,
+        "CDC-3": 1
+      }
+    }
+  ]
+}

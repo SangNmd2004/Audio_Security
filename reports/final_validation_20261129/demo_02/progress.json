@@ -1,0 +1,144 @@
+[
+  {
+    "role": "baseline",
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261129_144422_14dfb421\\result.json",
+    "exit": 0,
+    "result": {
+      "status": "BOARD_STREAMING_PASS",
+      "bundle": "D:\\XilinxProjects\\project_3\\reports\\new_image_board_20261125_231625\\manifest.json",
+      "expected": {
+        "samples": 1248533,
+        "sample_rate": 48000,
+        "input_crc32": "91b24bc7",
+        "output_crc32": "8c2eec53"
+      },
+      "input_sha256": "88638e63464f47b57ab3af6f54f105302e122eac484892872ea6f32fb81f1c99",
+      "board_quiesced": true,
+      "samples": 1248533,
+      "sample_rate": 48000,
+      "blocks": 305,
+      "rekeys": 0,
+      "rekey_events": [],
+      "input_crc32": "91b24bc7",
+      "output_crc32": "8c2eec53",
+      "auth_ok": 39040,
+      "auth_err": 0,
+      "last_seq": 39039,
+      "elapsed_us": 3707951,
+      "max_gap_us": 144381,
+      "published_file": "0:/AR0122.WAV",
+      "kem_calls": 1,
+      "keygen_us": 1636,
+      "encaps_us": 1827,
+      "decaps_us": 2064,
+      "kem_us": 5528,
+      "init_kdf_us": 201,
+      "model_crc_match": true,
+      "pcm_verification": "board readback CRC vs independent model; PC WAV comparison pending"
+    },
+    "source_receipt_sha256": "f4b574321875f33dd8c2f62cf1898d6adcfcd94eaf4fd0bc42ba68c177a153cd"
+  },
+  {
+    "role": "rekey",
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261129_144513_16038a41\\result.json",
+    "exit": 0,
+    "result": {
+      "status": "BOARD_STREAMING_PASS",
+      "bundle": "D:\\XilinxProjects\\project_3\\reports\\new_image_board_20261125_231625\\manifest.json",
+      "expected": {
+        "samples": 1248533,
+        "sample_rate": 48000,
+        "input_crc32": "91b24bc7",
+        "output_crc32": "8c2eec53"
+      },
+      "input_sha256": "88638e63464f47b57ab3af6f54f105302e122eac484892872ea6f32fb81f1c99",
+      "board_quiesced": true,
+      "samples": 1248533,
+      "sample_rate": 48000,
+      "blocks": 305,
+      "rekeys": 3,
+      "rekey_events": [
+        {
+          "epoch": 2,
+          "target": 74,
+          "observed_slot": 74,
+          "arm_busy": 3,
+          "switch_busy": 3,
+          "wait_us": 158062
+        },
+        {
+          "epoch": 3,
+          "target": 90,
+          "observed_slot": 90,
+          "arm_busy": 3,
+          "switch_busy": 3,
+          "wait_us": 157178
+        },
+        {
+          "epoch": 4,
+          "target": 106,
+          "observed_slot": 106,
+          "arm_busy": 3,
+          "switch_busy": 3,
+          "wait_us": 160256
+        }
+      ],
+      "input_crc32": "91b24bc7",
+      "output_crc32": "8c2eec53",
+      "auth_ok": 39040,
+      "auth_err": 0,
+      "last_seq": 39039,
+      "elapsed_us": 2839822,
+      "max_gap_us": 12311,
+      "published_file": "0:/AR0123.WAV",
+      "kem_calls": 1,
+      "keygen_us": 1636,
+      "encaps_us": 1826,
+      "decaps_us": 2065,
+      "kem_us": 5528,
+      "init_kdf_us": 201,
+      "model_crc_match": true,
+      "pcm_verification": "board readback CRC vs independent model; PC WAV comparison pending"
+    },
+    "source_receipt_sha256": "84929b96db771d64277a5cd0e41ff3b6eced36f569ee7064118ffbc4c0eb398e"
+  },
+  {
+    "role": "restoration",
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261129_144604_2d7ad4eb\\result.json",
+    "exit": 0,
+    "result": {
+      "status": "BOARD_STREAMING_PASS",
+      "bundle": "D:\\XilinxProjects\\project_3\\reports\\new_image_board_20261125_231625\\manifest.json",
+      "expected": {
+        "samples": 1248533,
+        "sample_rate": 48000,
+        "input_crc32": "91b24bc7",
+        "output_crc32": "8c2eec53"
+      },
+      "input_sha256": "88638e63464f47b57ab3af6f54f105302e122eac484892872ea6f32fb81f1c99",
+      "board_quiesced": true,
+      "samples": 1248533,
+      "sample_rate": 48000,
+      "blocks": 305,
+      "rekeys": 0,
+      "rekey_events": [],
+      "input_crc32": "91b24bc7",
+      "output_crc32": "8c2eec53",
+      "auth_ok": 39040,
+      "auth_err": 0,
+      "last_seq": 39039,
+      "elapsed_us": 2872810,
+      "max_gap_us": 41487,
+      "published_file": "0:/AR0124.WAV",
+      "kem_calls": 1,
+      "keygen_us": 1636,
+      "encaps_us": 1826,
+      "decaps_us": 2065,
+      "kem_us": 5528,
+      "init_kdf_us": 201,
+      "model_crc_match": true,
+      "pcm_verification": "board readback CRC vs independent model; PC WAV comparison pending"
+    },
+    "source_receipt_sha256": "9486fce92a469b0414798f5d54400a18487e1e271957b5fcf8ee9242f8d72f06"
+  }
+]

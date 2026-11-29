@@ -1,0 +1,17 @@
+{
+  "status": "OBSERVATION_SEMANTICS_DOCUMENTED",
+  "RTL_guard_slots": 2,
+  "driver_guard_after_staging_slots": 8,
+  "pilot_target_spacing_slots": 16,
+  "software_observation": "Scheduler reads current slot after detecting epoch change; polling latency is included.",
+  "hardware_switch": "tick && armed && slot_now+1 == pending_target",
+  "legacy_cohort_acceptance": "Preserve original 0..1 software-observed-slot tolerance; never retroactively change to 0.",
+  "ILA_capture_acceptance": "Compare captured epoch/slot against target; exact observed transition in captured windows.",
+  "negative_control": "Auth-error count is rejected-frame count before software abort, not leaked plaintext.",
+  "abort_worst_case_bound": "Not established; no hard real-time claim.",
+  "source_sha256": {
+    "firmware/src/rekey_v3_hw.c": "9e6e4b8e8bd22e87143314a2c4ae8e3059320eb07ba1633cb30e3867956a7c4f",
+    "firmware/src/rekey_async.c": "73e2c61cc41614a6b087db91a63c8b59a31e07a7ada0ab26e3fe473b5a70521b",
+    "rtl/aes_ccm_stream_wrapper_v3.v": "0325010808f802d2785379fe056bd4aa4e80ba2e188b91f253251d0c2ed9eb8c"
+  }
+}

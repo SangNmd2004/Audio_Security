@@ -1,0 +1,31 @@
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe tb_rekey_v3_tx -s tb_rekey_v3_tx -debug typical 
+Multi-threading is on. Using 10 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3645] port 'hop_epoch_observed' remains unconnected for this instance [D:/XilinxProjects/project_3/tests/tb_rekey_v3_tx.sv:16]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.rekey_v3_axi
+Compiling module work.sbox
+Compiling module work.key_expansion
+Compiling module work.subbytes_default
+Compiling module work.shiftrows
+Compiling module work.mix_col
+Compiling module work.mixcolumns
+Compiling module work.addroundkey
+Compiling module work.aes_top
+Compiling module work.aes_ccm_stream_wrapper_v3
+Compiling module work.tb_rekey_v3_tx
+Built simulation snapshot tb_rekey_v3_tx
+
+****** Webtalk v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source D:/XilinxProjects/project_3/reports/final_validation_20261129/v3_regression/tx/xsim.dir/tb_rekey_v3_tx/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Sun Nov 29 14:50:16 2026...

@@ -6,8 +6,10 @@ BIN=Path('D:/Xilinx/Vivado/2020.2/bin')
 
 
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--unit',choices=['axi','tx','rx','loopback'],default='axi');a=p.parse_args()
-    out=ROOT/'build/security/rekey_v3_sim'/a.unit;out.mkdir(parents=True,exist_ok=True)
+    p=argparse.ArgumentParser();p.add_argument('--unit',choices=['axi','tx','rx','loopback'],default='axi')
+    p.add_argument('--out',type=Path,help='Optional fresh root for evidence; default keeps legacy build output')
+    a=p.parse_args()
+    out=(a.out.resolve() if a.out else ROOT/'build/security/rekey_v3_sim')/a.unit;out.mkdir(parents=True,exist_ok=True)
     top='tb_rekey_v3_'+a.unit
     sources=[ROOT/'rtl/rekey_v3_axi.v',ROOT/'tests'/f'{top}.sv']
     if a.unit in ('tx','rx','loopback'):

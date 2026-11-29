@@ -1,0 +1,37 @@
+{
+  "status": "CONSTRAINED_DIGITAL_TIMING_VERIFIED_WITH_EXCLUSIONS",
+  "payload_exact_match": true,
+  "setup_slack_ns": 0.15,
+  "hold_slack_ns": 0.011,
+  "check_counts": {
+    "no_clock": 96,
+    "constant_clock": 0,
+    "pulse_width_clock": 0,
+    "unconstrained_internal_endpoints": 192,
+    "no_input_delay": 1,
+    "no_output_delay": 17,
+    "multiple_clock": 0,
+    "generated_clocks": 0,
+    "loops": 0,
+    "partial_input_delay": 0,
+    "partial_output_delay": 0,
+    "latch_loops": 0
+  },
+  "unconstrained_internal_paths_all_RO_TRNG": true,
+  "CDC_critical_rules": 0,
+  "CDC_warning_clock_pairs_are_debug_hub": true,
+  "CDC_warning_disposition": "CDC-6/15 occur on vendor debug-hub clock pairs; kept, not waived or deleted. Functional 20/200 MHz pairs report synchronized structures.",
+  "DRC_disposition": "78 DSP pipelining/asynchronous-load warnings, 1 no-routable-load warning, 22 primitive advisories; no Error/Critical Warning.",
+  "excluded_IO": {
+    "input": [
+      "DAC_SDO"
+    ],
+    "outputs": [
+      "DAC_CS",
+      "DAC_DATA_P[*]",
+      "DAC_SCK",
+      "DAC_SDI"
+    ]
+  },
+  "limits": "No full analog IO/RO timing closure, no entropy certification, no Fmax measurement. No clock relaxation or new false paths."
+}

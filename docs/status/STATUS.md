@@ -1,12 +1,14 @@
 # Trạng thái và checkpoint
+29/11 kiểm chứng cuối: routedDCP khớp payload bit046b2e…;setup+0,150ns/hold+0,011ns,DRC0Error/0Critical,CDC0Critical. RO/DACIO exclusions và debug warnings giữ rõ trong reports/final_validation_20261129/.
+CCM4vector cố định TX/RX PASS;20frame sửa từng nhóm trường không RELEASE;4unitV3 mới PASS. Host receipt/source hash ởhost_final;LOC ghi riêng.
+Demo mới B/R/B PASS:AR0122/123/124,117120frame,MAC0,3rekey target/quan sát74/74,90/90,106/106. Baseline cuốiAR0124 quiesced,COM3 nhả;SD ởkit. WAV mới chỉCRC/model,chưa soPC.
+Các dòng ngày25/11 và22/10 bên dưới là lịch sử,không đại diện gate hiện hành;PC comparison16WAV ngày26/11 thay trạng thái "chưa soPC" củaAR0105–0120. Không gộp cohort/bit hoặc biến guard2/8 thành mâu thuẫn.
 29/11: repo kỹ thuật: firmware/src còn 19 file C, loại app vitis_main.c cũ không dùng; xóa MD trùng/prompt và Phụ lục E. Word/slide/DATN, bản xuất và audit bảo trì ignore/giữ local. README gốc là bản tổng hợp chính; đặc tả, code, test, dữ liệu đo vẫn giữ. Build-plan và hash120file PASS.
 26/11:matchedP10/W10 board PASS32768cặp/8capture,paper vàIPvendor0bit sai;SFDR76.6419/75.5330dBc ở3tone;resource11LUT10FF/11LUT43FF,BRAM0.5mỗi lõi.DatasetCSV đã chốt,chưa vẽ charts.Baseline AR0121 PASS/quiesced,COM3 nhả,SD ởkit;`reports/dds_matched_board_20261126/REPORT.md`.
 25/11 23:44:bit046b2e… đã PASS capture ILA fixture công khai và phiên KEM thật;mỗi lượt1024 hop/64 kênh,epoch1–4,3rekey đúng slot;MAC0,CRC8c2eec53.
 Bằng chứng:`reports/hop_capture_20261125_233119/REPORT.md`;baseline vận hành phục hồi AR0111 PASS,COM3 đã nhả.SD giữ trong kit;chưa so từng mẫu WAV mới trên PC,cửa sổ capture có phần sau DMA.
-
 25/11 export mới:impl setup+0,059977/hold+0,014443ns,TNS/THS/TPWS0;nhưng netlist/LTX metadata probe2 chỉ2bit thay64,CHƯA NẠP KIT.
 Chờ sửa thủ công/tái tạo IP và kiểm probe trong synth netlist trước impl: `reports/hop_v3_integration_20261125/MANUAL_METADATA_WIDTH_FIX.md`.Nguyên nhân BD/netlist lệch chưa chốt.
-
 25/11/2026: bổ sung trực tiếp metadata PRF epoch/slot vào TX V3 và probe2 của ILA nguồn;
 script áp dụng `scripts/integrate_hop_v3_observation.tcl`, test `tests/test_hop_v3_observed.py`.
 PRF/CCM/ghép ILA/reset-abort và so frame/hop trước-sau PASS;observer cũ128 event/loopback V3 PASS.
@@ -18,13 +20,11 @@ Vivado test project nhỏ xác nhận handle cũ hết hiệu lực;copy tên đ
 Chưa build/nạp bản bổ sung; slack checkpoint cũ không áp dụng cho thay đổi này.
 Baseline bit/ELF đã đo được giữ nguyên;hồi quy board25/11 baseline/rekey/negative/phục hồi PASS,
 bằng chứng mới: `reports/digital_readiness_20261125_211503/readiness.json`.
-
 Cập nhật 19/11/2026: đã đo 30 cặp baseline/rekey; baseline cuối PASS, COM3 đã nhả.
 **Observer SG 19/11 đã sửa:** Debug Hub input200MHz/divider100MHz;WNS+0,048ns,WHS+0,012ns,WPWS+1,100ns;TNS/THS/TPWS0,DRC0 Error/0 Critical Warning.
 Đã xuất bit/LTX/checkpoint riêng;clock xử lý/lấy mẫu20/200MHz giữ nguyên,không thêm false-path;RO/IO coverage còn ghi riêng,chưa nạp board.
 Bằng chứng: reports/timing_diagnosis_20261119/observer_result.json; báo cáo: reports/system_summary_20261119/REPORT.md;impl_1 cũ còn timing trước sửa.
 **Backlog hiện hành:[NEXT_ACTIONS.md](NEXT_ACTIONS.md).** Các mục dưới giữ lịch sử/bằng chứng.
-
 ## Mốc đã xác nhận
 - **Board SD loopback PASS:** 1,248,533 mẫu / 48 kHz / 38 rekey; CRC32 `8c2eec53`.
 - Từng mẫu khớp mô hình codec/FIR độc lập; `baseline_equal=true` với bản không rekey.

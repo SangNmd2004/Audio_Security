@@ -1,0 +1,4 @@
+TARGET_NAME=DAP (Cannot open JTAG port: AP transaction error, DAP status 0x30000021);ID=1
+TARGET_NAME=xc7z020;ID=2
+APU_COUNT=0
+ARM0_COUNT=0

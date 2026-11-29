@@ -1,0 +1,54 @@
+{
+  "status": "CCM_RTL_FIXED_VECTOR_PASS",
+  "board": false,
+  "fixture_sha256": "45c88c4d9e3cea94b902219f2ff9c8722bdee176155a57b8a35cd2fd33053275",
+  "project_fixed_vectors": 4,
+  "RX_valid_frames": 4,
+  "RX_corrupted_frames": 20,
+  "mutated_fields": [
+    "epoch",
+    "sequence",
+    "slot",
+    "ciphertext",
+    "tag"
+  ],
+  "note": "Public project vectors, not NIST-issued RTL KATs. TX metadata uses explicit testbench state injection; not a timing/rekey test.",
+  "units": [
+    {
+      "unit": "tx",
+      "status": "RTL_FIXED_KAT_PASS",
+      "board": false,
+      "template_sha256": "2d979a6238a27f5f18c21cac8307e44a3c23a5a23cb7b78f5c34096cc77d4e68",
+      "generated_tb_sha256": "730ebce7cda948f38e1e666fbe57c952e028fce15e817d546d9ae6e48b994f83",
+      "source_sha256": {
+        "project_3.srcs\\sources_1\\new\\sbox.v": "c13d75e4781f664e3c2a26bbf9f75312eb3ee7f26eca07b56e3adff450560eba",
+        "project_3.srcs\\sources_1\\new\\subbytes.v": "988f1e4f5f829392da59e45900de3c2b9f52aa58d0131f4df42c0295d3257afe",
+        "project_3.srcs\\sources_1\\new\\shiftrows_1.v": "d3559bf59f56968bc90f9ed28987449410688fae8f95772c65aa9494d1ecda47",
+        "project_3.srcs\\sources_1\\new\\mixcolumns_1.v": "8047191c5c5d5b896d0e715609acd69ef72f52037b8ddd3bbe81d21e0581cea5",
+        "project_3.srcs\\sources_1\\new\\addroundkey.v": "328b589b0f95b1ff9a00142363c05c6d0a0ca44e4e35af92fe43ed296881ab3b",
+        "project_3.srcs\\sources_1\\new\\key_expansion.v": "c60afee66dfcbbeac5f797a6560e492d3aa1b074ad08270f4e9fce1770652b4f",
+        "project_3.srcs\\sources_1\\new\\aes_top_en.v": "e26d39b5d9593449329ceeac417a3e13c95405e6d0f09b8a87e3afb1f8fdf8c7",
+        "rtl\\rekey_v3_axi.v": "62ab8dc67f78118d66658ec1e9c23ddf3d6e1e23432f7dc570575cb65df00b22",
+        "rtl\\aes_ccm_stream_wrapper_v3.v": "0325010808f802d2785379fe056bd4aa4e80ba2e188b91f253251d0c2ed9eb8c"
+      }
+    },
+    {
+      "unit": "rx",
+      "status": "RTL_FIXED_KAT_PASS",
+      "board": false,
+      "template_sha256": "99a157c12188e75d61e30710a10da3ea71f7b4c1d3e78f24e0ab8b3a17c6d22a",
+      "generated_tb_sha256": "63a3957f91bfb093162dc71b12fcdf80541e69f5c9afdfc6b967a7c676afb194",
+      "source_sha256": {
+        "project_3.srcs\\sources_1\\new\\sbox.v": "c13d75e4781f664e3c2a26bbf9f75312eb3ee7f26eca07b56e3adff450560eba",
+        "project_3.srcs\\sources_1\\new\\subbytes.v": "988f1e4f5f829392da59e45900de3c2b9f52aa58d0131f4df42c0295d3257afe",
+        "project_3.srcs\\sources_1\\new\\shiftrows_1.v": "d3559bf59f56968bc90f9ed28987449410688fae8f95772c65aa9494d1ecda47",
+        "project_3.srcs\\sources_1\\new\\mixcolumns_1.v": "8047191c5c5d5b896d0e715609acd69ef72f52037b8ddd3bbe81d21e0581cea5",
+        "project_3.srcs\\sources_1\\new\\addroundkey.v": "328b589b0f95b1ff9a00142363c05c6d0a0ca44e4e35af92fe43ed296881ab3b",
+        "project_3.srcs\\sources_1\\new\\key_expansion.v": "c60afee66dfcbbeac5f797a6560e492d3aa1b074ad08270f4e9fce1770652b4f",
+        "project_3.srcs\\sources_1\\new\\aes_top_en.v": "e26d39b5d9593449329ceeac417a3e13c95405e6d0f09b8a87e3afb1f8fdf8c7",
+        "rtl\\rekey_v3_axi.v": "62ab8dc67f78118d66658ec1e9c23ddf3d6e1e23432f7dc570575cb65df00b22",
+        "rtl\\loopback_rx_wrapper_v3.v": "f4817f0f6cce9dd7c1e3c09c4e5b019a9a7721aebe7a3612488b9815cd805f50"
+      }
+    }
+  ]
+}

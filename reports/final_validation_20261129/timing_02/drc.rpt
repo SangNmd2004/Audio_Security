@@ -1,0 +1,565 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.2 (win64) Build 3064766 Wed Nov 18 09:12:45 MST 2020
+| Date         : Sun Nov 29 14:32:14 2026
+| Host         : Admin-PC running 64-bit major release  (build 9200)
+| Command      : report_drc -file D:/XilinxProjects/project_3/reports/final_validation_20261129/timing_02/drc.rpt
+| Design       : design_1_wrapper
+| Device       : xc7z020clg484-1
+| Speed File   : -1
+| Design State : Fully Routed
+------------------------------------------------------------------------------------------------------------------
+
+Report DRC
+
+Table of Contents
+-----------------
+1. REPORT SUMMARY
+2. REPORT DETAILS
+
+1. REPORT SUMMARY
+-----------------
+            Netlist: netlist
+          Floorplan: checkpoint_design_1_wrapper_routed
+      Design limits: <entire design considered>
+           Ruledeck: default
+             Max violations: <unlimited>
+             Violations found: 101
++-----------+----------+-------------------------------------------------------------------+------------+
+| Rule      | Severity | Description                                                       | Violations |
++-----------+----------+-------------------------------------------------------------------+------------+
+| DPIP-1    | Warning  | Input pipelining                                                  | 21         |
+| DPOP-1    | Warning  | PREG Output pipelining                                            | 10         |
+| DPOP-2    | Warning  | MREG Output pipelining                                            | 13         |
+| DPOR-1    | Warning  | Asynchronous load check                                           | 34         |
+| RTSTAT-10 | Warning  | No routable loads                                                 | 1          |
+| AVAL-4    | Advisory | enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND | 4          |
+| AVAL-5    | Advisory | enum_USE_MULT_NONE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND   | 4          |
+| REQP-28   | Advisory | enum_USE_MULT_NONE_connects_CEM_GND                               | 6          |
+| REQP-30   | Advisory | enum_MREG_0_connects_CEM_GND                                      | 6          |
+| REQP-181  | Advisory | writefirst                                                        | 2          |
++-----------+----------+-------------------------------------------------------------------+------------+
+
+2. REPORT DETAILS
+-----------------
+DPIP-1#1 Warning
+Input pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/Gain1_out1_1 input design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/Gain1_out1_1/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#2 Warning
+Input pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/Gain1_out1_1__0 input design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/Gain1_out1_1__0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#3 Warning
+Input pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1 input design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#4 Warning
+Input pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1 input design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#5 Warning
+Input pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1__0 input design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1__0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#6 Warning
+Input pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 input design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#7 Warning
+Input pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 input design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#8 Warning
+Input pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__0 input design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__0/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#9 Warning
+Input pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__0 input design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#10 Warning
+Input pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1 input design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#11 Warning
+Input pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__2 input design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__2/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#12 Warning
+Input pipelining  
+DSP design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/Gain1_out1_1 input design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/Gain1_out1_1/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#13 Warning
+Input pipelining  
+DSP design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/Gain1_out1_1__0 input design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/Gain1_out1_1__0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#14 Warning
+Input pipelining  
+DSP design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1 input design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#15 Warning
+Input pipelining  
+DSP design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1 input design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#16 Warning
+Input pipelining  
+DSP design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1__0 input design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1__0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#17 Warning
+Input pipelining  
+DSP design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 input design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#18 Warning
+Input pipelining  
+DSP design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 input design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#19 Warning
+Input pipelining  
+DSP design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__0 input design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__0/A[29:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#20 Warning
+Input pipelining  
+DSP design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__0 input design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__0/B[17:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPIP-1#21 Warning
+Input pipelining  
+DSP design_1_i/prf_hopper_top_0/inst/mult_full_pipe2_reg input design_1_i/prf_hopper_top_0/inst/mult_full_pipe2_reg/C[47:0] is not pipelined. Pipelining DSP48 input will improve performance.
+Related violations: <none>
+
+DPOP-1#1 Warning
+PREG Output pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/Gain1_out1_1__0 output design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/Gain1_out1_1__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#2 Warning
+PREG Output pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1 output design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#3 Warning
+PREG Output pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1__0 output design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#4 Warning
+PREG Output pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 output design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#5 Warning
+PREG Output pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1 output design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#6 Warning
+PREG Output pipelining  
+DSP design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/Gain1_out1_1__0 output design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/Gain1_out1_1__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#7 Warning
+PREG Output pipelining  
+DSP design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1 output design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#8 Warning
+PREG Output pipelining  
+DSP design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1__0 output design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#9 Warning
+PREG Output pipelining  
+DSP design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 output design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-1#10 Warning
+PREG Output pipelining  
+DSP design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__0 output design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__0/P[47:0] is not pipelined (PREG=0). Pipelining the DSP48 output will improve performance and often saves power so it is suggested whenever possible to fully pipeline this function.  If this DSP48 function was inferred, it is suggested to describe an additional register stage after this function.  If the DSP48 was instantiated in the design, it is suggested to set the PREG attribute to 1.
+Related violations: <none>
+
+DPOP-2#1 Warning
+MREG Output pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/Gain1_out1_1__0 multiplier stage design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/Gain1_out1_1__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#2 Warning
+MREG Output pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1 multiplier stage design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#3 Warning
+MREG Output pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1__0 multiplier stage design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#4 Warning
+MREG Output pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 multiplier stage design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#5 Warning
+MREG Output pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__0 multiplier stage design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#6 Warning
+MREG Output pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1 multiplier stage design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#7 Warning
+MREG Output pipelining  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__2 multiplier stage design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__2/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#8 Warning
+MREG Output pipelining  
+DSP design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/Gain1_out1_1__0 multiplier stage design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/Gain1_out1_1__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#9 Warning
+MREG Output pipelining  
+DSP design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1 multiplier stage design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#10 Warning
+MREG Output pipelining  
+DSP design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1__0 multiplier stage design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product1_out1__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#11 Warning
+MREG Output pipelining  
+DSP design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 multiplier stage design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#12 Warning
+MREG Output pipelining  
+DSP design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__0 multiplier stage design_1_i/ADPCMEnco_ip_0/U0/u_ADPCMEnco_ip_dut_inst/u_ADPCMEnco_ip_src_ADPCM_Encoder1/u_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__0/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOP-2#13 Warning
+MREG Output pipelining  
+DSP design_1_i/prf_hopper_top_0/inst/mult_hi_pipe1_reg multiplier stage design_1_i/prf_hopper_top_0/inst/mult_hi_pipe1_reg/P[47:0] is not pipelined (MREG=0). Pipelining the multiplier function will improve performance and will save significant power so it is suggested whenever possible to fully pipeline this function.  If this multiplier was inferred, it is suggested to describe an additional register stage after this function.  If there is no registered adder/accumulator following the multiply function, two pipeline stages are suggested to allow both the MREG and PREG registers to be used.  If the DSP48 was instantiated in the design, it is suggested to set both the MREG and PREG attributes to 1 when performing multiply functions.
+Related violations: <none>
+
+DPOR-1#1 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[0]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#2 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[10]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#3 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[11]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#4 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[12]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#5 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[13]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#6 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[14]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#7 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[15]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#8 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[16]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#9 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[1]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#10 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[2]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#11 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[3]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#12 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[4]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#13 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[5]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#14 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[6]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#15 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[7]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#16 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[8]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#17 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[9]). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#18 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[0]__1). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#19 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[10]__1). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#20 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[11]__1). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#21 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[12]__1). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#22 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[13]__1). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#23 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[14]__1). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#24 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[15]__1). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#25 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[16]__1). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#26 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[1]__1). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#27 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[2]__1). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#28 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[3]__1). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#29 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[4]__1). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#30 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[5]__1). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#31 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[6]__1). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#32 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[7]__1). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#33 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[8]__1). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+DPOR-1#34 Warning
+Asynchronous load check  
+DSP design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1__1 output is connected to registers with an asynchronous reset (design_1_i/ADPCMDeco_ip_0/U0/u_ADPCMDeco_ip_dut_inst/u_ADPCMDeco_ip_src_ADPCM_Decoder/u_Step_Size_Adaptor1/Product_out1_1_reg[9]__1). This is preventing the possibility of merging these registers in to the DSP Block since the DSP block registers only possess synchronous reset capability.  It is suggested to recode or change these registers to remove the reset or use a synchronous reset to get the best optimization for performance, power and area.
+Related violations: <none>
+
+RTSTAT-10#1 Warning
+No routable loads  
+82 net(s) have no routable loads. The problem bus(es) and/or net(s) are dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD1/ctl_reg_en_2[1],
+dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD6_RD/U_RD_FIFO/SUBCORE_FIFO.xsdbm_v3_0_0_rdfifo_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/aempty_fwft_i,
+dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD6_RD/U_RD_FIFO/SUBCORE_FIFO.xsdbm_v3_0_0_rdfifo_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwhf.whf/overflow,
+dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD6_WR/U_WR_FIFO/SUBCORE_FIFO.xsdbm_v3_0_0_wrfifo_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwhf.whf/overflow,
+dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD7_CTL/ctl_reg[2:0],
+dbg_hub/inst/BSCANID.u_xsdbm_id/CORE_XSDB.UUT_MASTER/U_ICON_INTERFACE/U_CMD7_CTL/ctl_reg_en_2[1],
+dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_switch/m_bscan_capture[0],
+dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_switch/m_bscan_drck[0],
+dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_switch/m_bscan_runtest[0],
+design_1_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/aempty_fwft_i,
+design_1_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_READ.USE_SPLIT_R.read_addr_inst/USE_R_CHANNEL.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwss.wsts/ram_afull_fb,
+design_1_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/aempty_fwft_i,
+design_1_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_BURSTS.cmd_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwss.wsts/ram_afull_fb,
+design_1_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.rd/gr1.gr1_int.rfwft/aempty_fwft_i,
+design_1_i/axi_mem_intercon/m00_couplers/auto_pc/inst/gen_axi4_axi3.axi3_conv_inst/USE_WRITE.write_addr_inst/USE_B_CHANNEL.cmd_b_queue/inst/fifo_gen_inst/inst_fifo_gen/gconvfifo.rf/grf.rf/gntv_or_sync_fifo.gl0.wr/gwss.wsts/ram_afull_fb
+ (the first 15 of 68 listed).
+Related violations: <none>
+
+AVAL-4#1 Advisory
+enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+design_1_i/cic_compiler_0/U0/i_synth/interpolator.interpolation_filter/comb/gen_stages[0].gen_folded.int_comb_stage/gen_split_accum[0].gen_sum_struct.gen_sum/gen_structural.gen_virtex.gen_dsp48e.gen_dsp48e1_v6.dsp48e1_v6: DSP48E1 is not using the D port (USE_DPORT = FALSE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-4#2 Advisory
+enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+design_1_i/cic_compiler_0/U0/i_synth/interpolator.interpolation_filter/int/gen_stages[0].gen_unfolded.int_comb_stage/gen_split_accum[0].gen_sum_struct.gen_sum/gen_structural.gen_virtex.gen_dsp48e.gen_dsp48e1_v6.dsp48e1_v6: DSP48E1 is not using the D port (USE_DPORT = FALSE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-4#3 Advisory
+enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+design_1_i/cic_compiler_0/U0/i_synth/interpolator.interpolation_filter/int/gen_stages[1].gen_unfolded.int_comb_stage/gen_split_accum[0].gen_sum_struct.gen_sum/gen_structural.gen_virtex.gen_dsp48e.gen_dsp48e1_v6.dsp48e1_v6: DSP48E1 is not using the D port (USE_DPORT = FALSE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-4#4 Advisory
+enum_USE_DPORT_FALSE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+design_1_i/cic_compiler_0/U0/i_synth/interpolator.interpolation_filter/int/gen_stages[2].gen_unfolded.int_comb_stage/gen_split_accum[0].gen_sum_struct.gen_sum/gen_structural.gen_virtex.gen_dsp48e.gen_dsp48e1_v6.dsp48e1_v6: DSP48E1 is not using the D port (USE_DPORT = FALSE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-5#1 Advisory
+enum_USE_MULT_NONE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+design_1_i/cic_compiler_0/U0/i_synth/interpolator.interpolation_filter/comb/gen_stages[0].gen_folded.int_comb_stage/gen_split_accum[0].gen_sum_struct.gen_sum/gen_structural.gen_virtex.gen_dsp48e.gen_dsp48e1_v6.dsp48e1_v6: DSP48E1 is not using the Multiplier (USE_MULT = NONE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-5#2 Advisory
+enum_USE_MULT_NONE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+design_1_i/cic_compiler_0/U0/i_synth/interpolator.interpolation_filter/int/gen_stages[0].gen_unfolded.int_comb_stage/gen_split_accum[0].gen_sum_struct.gen_sum/gen_structural.gen_virtex.gen_dsp48e.gen_dsp48e1_v6.dsp48e1_v6: DSP48E1 is not using the Multiplier (USE_MULT = NONE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-5#3 Advisory
+enum_USE_MULT_NONE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+design_1_i/cic_compiler_0/U0/i_synth/interpolator.interpolation_filter/int/gen_stages[1].gen_unfolded.int_comb_stage/gen_split_accum[0].gen_sum_struct.gen_sum/gen_structural.gen_virtex.gen_dsp48e.gen_dsp48e1_v6.dsp48e1_v6: DSP48E1 is not using the Multiplier (USE_MULT = NONE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+AVAL-5#4 Advisory
+enum_USE_MULT_NONE_enum_DREG_ADREG_0_connects_CED_CEAD_RSTD_GND  
+design_1_i/cic_compiler_0/U0/i_synth/interpolator.interpolation_filter/int/gen_stages[2].gen_unfolded.int_comb_stage/gen_split_accum[0].gen_sum_struct.gen_sum/gen_structural.gen_virtex.gen_dsp48e.gen_dsp48e1_v6.dsp48e1_v6: DSP48E1 is not using the Multiplier (USE_MULT = NONE). For improved power characteristics, set DREG and ADREG to '1', tie CED, CEAD, and RSTD to logic '0'.
+Related violations: <none>
+
+REQP-28#1 Advisory
+enum_USE_MULT_NONE_connects_CEM_GND  
+design_1_i/cic_compiler_0/U0/i_synth/interpolator.interpolation_filter/comb/gen_stages[0].gen_folded.int_comb_stage/gen_split_accum[0].gen_sum_struct.gen_sum/gen_structural.gen_virtex.gen_dsp48e.gen_dsp48e1_v6.dsp48e1_v6: When the DSP48E1 USE_MULT attribute is set to NONE, the CEM input pin should be tied to GND to save power.
+Related violations: <none>
+
+REQP-28#2 Advisory
+enum_USE_MULT_NONE_connects_CEM_GND  
+design_1_i/cic_compiler_0/U0/i_synth/interpolator.interpolation_filter/int/gen_stages[0].gen_unfolded.int_comb_stage/gen_split_accum[0].gen_sum_struct.gen_sum/gen_structural.gen_virtex.gen_dsp48e.gen_dsp48e1_v6.dsp48e1_v6: When the DSP48E1 USE_MULT attribute is set to NONE, the CEM input pin should be tied to GND to save power.
+Related violations: <none>
+
+REQP-28#3 Advisory
+enum_USE_MULT_NONE_connects_CEM_GND  
+design_1_i/cic_compiler_0/U0/i_synth/interpolator.interpolation_filter/int/gen_stages[1].gen_unfolded.int_comb_stage/gen_split_accum[0].gen_sum_struct.gen_sum/gen_structural.gen_virtex.gen_dsp48e.gen_dsp48e1_v6.dsp48e1_v6: When the DSP48E1 USE_MULT attribute is set to NONE, the CEM input pin should be tied to GND to save power.
+Related violations: <none>
+
+REQP-28#4 Advisory
+enum_USE_MULT_NONE_connects_CEM_GND  
+design_1_i/cic_compiler_0/U0/i_synth/interpolator.interpolation_filter/int/gen_stages[2].gen_unfolded.int_comb_stage/gen_split_accum[0].gen_sum_struct.gen_sum/gen_structural.gen_virtex.gen_dsp48e.gen_dsp48e1_v6.dsp48e1_v6: When the DSP48E1 USE_MULT attribute is set to NONE, the CEM input pin should be tied to GND to save power.
+Related violations: <none>
+
+REQP-28#5 Advisory
+enum_USE_MULT_NONE_connects_CEM_GND  
+design_1_i/fir_compiler_0/U0/i_synth/g_polyphase_interpolation.i_polyphase_interpolation/g_parallel.g_paths[0].g_symmetric.g_accum.i_accum/i_add_accum/g_dsp48.g_dsp48e1.i_dsp48e1: When the DSP48E1 USE_MULT attribute is set to NONE, the CEM input pin should be tied to GND to save power.
+Related violations: <none>
+
+REQP-28#6 Advisory
+enum_USE_MULT_NONE_connects_CEM_GND  
+design_1_i/fir_compiler_1/U0/i_synth/g_single_rate.i_single_rate/g_op_paths[0].g_combine.i_ext_mult/g_two_col_comb.i_gen_upper_bits/i_add_accum/g_dsp48.g_dsp48e1.i_dsp48e1: When the DSP48E1 USE_MULT attribute is set to NONE, the CEM input pin should be tied to GND to save power.
+Related violations: <none>
+
+REQP-30#1 Advisory
+enum_MREG_0_connects_CEM_GND  
+design_1_i/cic_compiler_0/U0/i_synth/interpolator.interpolation_filter/comb/gen_stages[0].gen_folded.int_comb_stage/gen_split_accum[0].gen_sum_struct.gen_sum/gen_structural.gen_virtex.gen_dsp48e.gen_dsp48e1_v6.dsp48e1_v6: When the DSP48E1 MREG attribute is set to 0, the CEM input pin should be tied to GND to save power.
+Related violations: <none>
+
+REQP-30#2 Advisory
+enum_MREG_0_connects_CEM_GND  
+design_1_i/cic_compiler_0/U0/i_synth/interpolator.interpolation_filter/int/gen_stages[0].gen_unfolded.int_comb_stage/gen_split_accum[0].gen_sum_struct.gen_sum/gen_structural.gen_virtex.gen_dsp48e.gen_dsp48e1_v6.dsp48e1_v6: When the DSP48E1 MREG attribute is set to 0, the CEM input pin should be tied to GND to save power.
+Related violations: <none>
+
+REQP-30#3 Advisory
+enum_MREG_0_connects_CEM_GND  
+design_1_i/cic_compiler_0/U0/i_synth/interpolator.interpolation_filter/int/gen_stages[1].gen_unfolded.int_comb_stage/gen_split_accum[0].gen_sum_struct.gen_sum/gen_structural.gen_virtex.gen_dsp48e.gen_dsp48e1_v6.dsp48e1_v6: When the DSP48E1 MREG attribute is set to 0, the CEM input pin should be tied to GND to save power.
+Related violations: <none>
+
+REQP-30#4 Advisory
+enum_MREG_0_connects_CEM_GND  
+design_1_i/cic_compiler_0/U0/i_synth/interpolator.interpolation_filter/int/gen_stages[2].gen_unfolded.int_comb_stage/gen_split_accum[0].gen_sum_struct.gen_sum/gen_structural.gen_virtex.gen_dsp48e.gen_dsp48e1_v6.dsp48e1_v6: When the DSP48E1 MREG attribute is set to 0, the CEM input pin should be tied to GND to save power.
+Related violations: <none>
+
+REQP-30#5 Advisory
+enum_MREG_0_connects_CEM_GND  
+design_1_i/fir_compiler_0/U0/i_synth/g_polyphase_interpolation.i_polyphase_interpolation/g_parallel.g_paths[0].g_symmetric.g_accum.i_accum/i_add_accum/g_dsp48.g_dsp48e1.i_dsp48e1: When the DSP48E1 MREG attribute is set to 0, the CEM input pin should be tied to GND to save power.
+Related violations: <none>
+
+REQP-30#6 Advisory
+enum_MREG_0_connects_CEM_GND  
+design_1_i/fir_compiler_1/U0/i_synth/g_single_rate.i_single_rate/g_op_paths[0].g_combine.i_ext_mult/g_two_col_comb.i_gen_upper_bits/i_add_accum/g_dsp48.g_dsp48e1.i_dsp48e1: When the DSP48E1 MREG attribute is set to 0, the CEM input pin should be tied to GND to save power.
+Related violations: <none>
+
+REQP-181#1 Advisory
+writefirst  
+Synchronous clocking is detected for BRAM (design_1_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_MM2S_FULL.I_MM2S_FULL_WRAPPER/GEN_INCLUDE_MM2S_SF.I_RD_SF/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg) in SDP mode with WRITE_FIRST write-mode. This is the preferred mode for best power characteristics, however it may exhibit address collisions if the same address appears on both read and write ports resulting in unknown or corrupted read data. It is suggested to confirm via simulation that an address collision never occurs and if so it is suggested to try and avoid this situation. If address collisions cannot be avoided, the write-mode may be set to READ_FIRST which guarantees that the read data is the prior contents of the memory at the cost of additional power in the design. See the FPGA Memory Resources User Guide for additional information.
+Related violations: <none>
+
+REQP-181#2 Advisory
+writefirst  
+Synchronous clocking is detected for BRAM (design_1_i/axi_dma_0/U0/I_PRMRY_DATAMOVER/GEN_S2MM_FULL.I_S2MM_FULL_WRAPPER/GEN_ENABLE_INDET_BTT_SF.I_INDET_BTT/I_DATA_FIFO/BLK_MEM.I_SYNC_FIFOGEN_FIFO/xpm_fifo_instance.xpm_fifo_sync_inst/xpm_fifo_base_inst/gen_sdpram.xpm_memory_base_inst/gen_wr_a.gen_word_narrow.mem_reg) in SDP mode with WRITE_FIRST write-mode. This is the preferred mode for best power characteristics, however it may exhibit address collisions if the same address appears on both read and write ports resulting in unknown or corrupted read data. It is suggested to confirm via simulation that an address collision never occurs and if so it is suggested to try and avoid this situation. If address collisions cannot be avoided, the write-mode may be set to READ_FIRST which guarantees that the read data is the prior contents of the memory at the cost of additional power in the design. See the FPGA Memory Resources User Guide for additional information.
+Related violations: <none>
+
+

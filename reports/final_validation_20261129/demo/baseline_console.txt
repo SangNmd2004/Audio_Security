@@ -1,0 +1,11 @@
+Programming; waiting for UART...
+Receipt: D:\XilinxProjects\project_3\build\security\rekey_v3_board_runs\hardened_20261129_144019_816bc7c6\result.json
+Traceback (most recent call last):
+  File "D:\XilinxProjects\project_3\scripts\run_streaming_hardened.py", line 132, in <module>
+    main()
+  File "D:\XilinxProjects\project_3\scripts\run_streaming_hardened.py", line 85, in main
+    con.wait(PROMPT,0,90)
+  File "D:\XilinxProjects\project_3\scripts\run_rekey_v3_board.py", line 25, in wait
+    if time.monotonic()>end:raise TimeoutError('UART waiting for '+pattern)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: UART waiting for Select \(6=session, S=SD rekey, B=SD baseline, D=status\): 

@@ -1,0 +1,53 @@
+{
+  "scope": "Digital single-kit acceptance only",
+  "tasks": [
+    {
+      "task": 1,
+      "status": "COMPLETE_SCOPED",
+      "evidence": "timing_scope.json",
+      "limits": "RO/DAC I/O excluded; warnings retained"
+    },
+    {
+      "task": 2,
+      "status": "COMPLETE",
+      "evidence": "ccm/summary.json",
+      "limits": "RTL/public fixtures, not a NIST-issued RTL certification"
+    },
+    {
+      "task": 3,
+      "status": "COMPLETE_SCOPED",
+      "evidence": "dds_scope.json",
+      "limits": "No new native off-grid SFDR claims"
+    },
+    {
+      "task": 4,
+      "status": "COMPLETE",
+      "evidence": "rekey_scope.json",
+      "limits": "Legacy observation tolerances preserved"
+    },
+    {
+      "task": 5,
+      "status": "COMPLETE",
+      "evidence": "host_final/receipt.json",
+      "limits": "19 functional PASS; LOC FAIL separate"
+    },
+    {
+      "task": 6,
+      "status": "COMPLETE",
+      "evidence": "../../README.md",
+      "limits": "Historical entries marked superseded"
+    },
+    {
+      "task": 7,
+      "status": "COMPLETE_SCOPED",
+      "evidence": "demo_02/summary.json",
+      "limits": "New WAVs CRC/model only, not PC sample-compared"
+    },
+    {
+      "task": 8,
+      "status": "COMPLETE",
+      "evidence": "release_manifest.json",
+      "limits": "Core portable assets verified; Git source snapshot bound by tree/tag; clean-room BSP rebuild not claimed."
+    }
+  ]
+}

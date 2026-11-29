@@ -1,0 +1,21 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/XilinxProjects/project_3/project_3.srcs/sources_1/new/sbox.v" into library work
+INFO: [VRFC 10-311] analyzing module sbox
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/XilinxProjects/project_3/project_3.srcs/sources_1/new/subbytes.v" into library work
+INFO: [VRFC 10-311] analyzing module subbytes
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/XilinxProjects/project_3/project_3.srcs/sources_1/new/shiftrows_1.v" into library work
+INFO: [VRFC 10-311] analyzing module shiftrows
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/XilinxProjects/project_3/project_3.srcs/sources_1/new/mixcolumns_1.v" into library work
+INFO: [VRFC 10-311] analyzing module mix_col
+INFO: [VRFC 10-311] analyzing module mixcolumns
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/XilinxProjects/project_3/project_3.srcs/sources_1/new/addroundkey.v" into library work
+INFO: [VRFC 10-311] analyzing module addroundkey
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/XilinxProjects/project_3/project_3.srcs/sources_1/new/key_expansion.v" into library work
+INFO: [VRFC 10-311] analyzing module key_expansion
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/XilinxProjects/project_3/project_3.srcs/sources_1/new/aes_top_en.v" into library work
+INFO: [VRFC 10-311] analyzing module aes_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/XilinxProjects/project_3/rtl/rekey_v3_axi.v" into library work
+INFO: [VRFC 10-311] analyzing module rekey_v3_axi
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/XilinxProjects/project_3/rtl/aes_ccm_stream_wrapper_v3.v" into library work
+INFO: [VRFC 10-311] analyzing module aes_ccm_stream_wrapper_v3
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/XilinxProjects/project_3/reports/final_validation_20261129/ccm/tx/kat.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_rekey_v3_tx

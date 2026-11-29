@@ -8,6 +8,7 @@ Cập nhật 29/11/2026. Ghi chú đóng gói nguồn, không phải xác nhận
 
 - Vivado/Vitis 2020.2, ZC702/xc7z020clg484-1, BSP phù hợp XSA.
 - Python và thư viện theo từng script/test; không suy mọi test chỉ cần Python tiêu chuẩn.
+- KAT bổ sung dùng `cryptography` và `pycryptodome`; phiên bản cụ thể được khóa trong `tests/fixtures/ccm_v3_kat.json`. Vector dự án nonce12/AAD12/payload16/tag16 không được gọi là vector do NIST cấp; mẫu ACVP NIST đính kèm chỉ kiểm hai software oracle ở kích thước riêng của nó.
 - PQClean: https://github.com/PQClean/PQClean, checkout local commit `0586a824fc0d49df0b6b6e9179d8d15d06d0974f` lúc kiểm kê.
 - Checkout `PQClean/` giữ local, bỏ khỏi Git dự án để tránh gitlink thiếu `.gitmodules`.
 - `mlkem_src/` là bản target đã chỉnh RNG/error propagation, giữ trong gói nguồn. Không tùy tiện chạy `tools/python/prepare_mlkem_src.py`: sao chép upstream có thể thay file target ngoài các guard đang có.
