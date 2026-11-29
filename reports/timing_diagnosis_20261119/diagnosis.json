@@ -1,0 +1,34 @@
+{
+    "project":  "D:/PVHop/pvhop.xpr",
+    "original_routed_dcp_sha256":  "85f9c97f7d81f7277af7d01b408d6f9d16eb265c58c1ab621a589276fb2be917",
+    "initial":  {
+                    "wns_ns":  -0.337313,
+                    "tns_ns":  -1.803357,
+                    "whs_ns":  0.048598,
+                    "ths_ns":  0,
+                    "worst_10_clk_fpga_1_paths":  "XSDB slave address/readback inside hop_ila_src and hop_ila_dst"
+                },
+    "physical_optimization_trial":  {
+                                        "directive":  "AggressiveExplore",
+                                        "after_setup_slack_ns":  -0.199,
+                                        "after_hold_slack_ns":  0.049,
+                                        "status":  "NOT_CLOSED"
+                                    },
+    "debug_constraint_metadata":  {
+                                      "original_declared_input_hz":  300000000,
+                                      "original_divider":  false,
+                                      "original_requested_net":  "clk",
+                                      "measured_xsdb_clock":  "clk_fpga_1, 200MHz"
+                                  },
+    "candidate":  {
+                      "method":  "Use verified PS7 FCLK_CLK1 200MHz input and supported MMCM debug hub divider to real 100MHz; processing/sample clocks unchanged",
+                      "status":  "BOUNDED_TIMING_DRC_BITSTREAM_PASS",
+                      "output_folder":  "debughub100_trial",
+                      "max_threads":  1,
+                      "xsdb_registers":  85,
+                      "xsdb_clock_period_ns":  10
+                  },
+    "baseline_and_board":  "No baseline bundle changed; board not programmed",
+    "rejected_20mhz_candidate":  "Vivado 2020.2 C_CLK_INPUT_FREQ_HZ minimum is 25MHz; no placement/route was launched for that attempt",
+    "final_result":  "observer_result.json"
+}

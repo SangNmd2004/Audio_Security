@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/XilinxProjects/project_3/rtl/hop_test_observer.v" into library work
+INFO: [VRFC 10-311] analyzing module hop_test_observer
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/XilinxProjects/project_3/reports/hop_v3_test_20261125_214036/edge/tb_metadata_edge.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_metadata_edge

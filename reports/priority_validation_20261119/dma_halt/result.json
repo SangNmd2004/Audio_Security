@@ -1,0 +1,8 @@
+{
+  "status": "BOARD_DMA_HALT_ABORT_PASS",
+  "scope": "actual RX DMA RS cleared while active; bounded firmware timeout and abort, no deliberate media removal",
+  "fail_phase": 4,
+  "auth_err": 0,
+  "board_quiesced": true,
+  "files_closed": true
+}

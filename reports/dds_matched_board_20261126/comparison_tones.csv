@@ -1,0 +1,17 @@
+configuration,source_experiment,capture,TW10,frequency_nominal_Hz,FFT_samples,digital_SFDR_dBc,source,raw_csv,independence
+paper_P10_W10,dds_matched_board_20261126,tone53_a,53,10351562.5,4096,76.64192331863437,BOARD,reports/dds_matched_board_20261126/tone53_a.csv,Repeated deterministic fixture; not independent random trials
+IP_P10_W10,dds_matched_board_20261126,tone53_a,53,10351562.5,4096,75.53300416294478,BOARD,reports/dds_matched_board_20261126/tone53_a.csv,Repeated deterministic fixture; not independent random trials
+paper_P10_W10,dds_matched_board_20261126,tone73_a,73,14257812.5,4096,76.64192331863435,BOARD,reports/dds_matched_board_20261126/tone73_a.csv,Repeated deterministic fixture; not independent random trials
+IP_P10_W10,dds_matched_board_20261126,tone73_a,73,14257812.5,4096,75.53300416294478,BOARD,reports/dds_matched_board_20261126/tone73_a.csv,Repeated deterministic fixture; not independent random trials
+paper_P10_W10,dds_matched_board_20261126,tone151_a,151,29492187.5,4096,76.64192331863434,BOARD,reports/dds_matched_board_20261126/tone151_a.csv,Repeated deterministic fixture; not independent random trials
+IP_P10_W10,dds_matched_board_20261126,tone151_a,151,29492187.5,4096,75.53300416294474,BOARD,reports/dds_matched_board_20261126/tone151_a.csv,Repeated deterministic fixture; not independent random trials
+paper_P10_W10,dds_matched_board_20261126,tone53_b,53,10351562.5,4096,76.64192331863437,BOARD,reports/dds_matched_board_20261126/tone53_b.csv,Repeated deterministic fixture; not independent random trials
+IP_P10_W10,dds_matched_board_20261126,tone53_b,53,10351562.5,4096,75.53300416294478,BOARD,reports/dds_matched_board_20261126/tone53_b.csv,Repeated deterministic fixture; not independent random trials
+paper_P10_W10,dds_matched_board_20261126,tone73_b,73,14257812.5,4096,76.64192331863435,BOARD,reports/dds_matched_board_20261126/tone73_b.csv,Repeated deterministic fixture; not independent random trials
+IP_P10_W10,dds_matched_board_20261126,tone73_b,73,14257812.5,4096,75.53300416294478,BOARD,reports/dds_matched_board_20261126/tone73_b.csv,Repeated deterministic fixture; not independent random trials
+paper_P10_W10,dds_matched_board_20261126,tone151_b,151,29492187.5,4096,76.64192331863434,BOARD,reports/dds_matched_board_20261126/tone151_b.csv,Repeated deterministic fixture; not independent random trials
+IP_P10_W10,dds_matched_board_20261126,tone151_b,151,29492187.5,4096,75.53300416294474,BOARD,reports/dds_matched_board_20261126/tone151_b.csv,Repeated deterministic fixture; not independent random trials
+paper_P10_W10,dds_paired_board_20261126,dense_a,73,14257812.5,4096,76.64192331863435,BOARD,reports/dds_paired_board_20261126/dense_a.csv,Repeated deterministic fixture; not independent random trials
+IP_P28_W12,dds_paired_board_20261126,dense_a,73,14257812.5,4096,90.21739378317056,BOARD,reports/dds_paired_board_20261126/dense_a.csv,Repeated deterministic fixture; not independent random trials
+paper_P10_W10,dds_paired_board_20261126,dense_b,73,14257812.5,4096,76.64192331863435,BOARD,reports/dds_paired_board_20261126/dense_b.csv,Repeated deterministic fixture; not independent random trials
+IP_P28_W12,dds_paired_board_20261126,dense_b,73,14257812.5,4096,90.21739378317056,BOARD,reports/dds_paired_board_20261126/dense_b.csv,Repeated deterministic fixture; not independent random trials

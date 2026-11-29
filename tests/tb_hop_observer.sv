@@ -18,7 +18,7 @@ module tb_hop_observer;
     .hop_index(index),.hop_valid(event_),.hop_src_clk(clk),.hop_src_aresetn(rst),.center_bw(ftw),.valid(valid));
   wire [127:0] src_record,dst_record;wire src_event,dst_event;
   hop_test_observer observer(clk,rst,index,event_,src_record,src_event,
-    fast,rst,ftw,valid,1'b1,1'b1,dst_record,dst_event);
+    fast,rst,ftw,valid,1'b1,1'b1,dst_record,dst_event,32'd0,32'd0,);
   integer sf,df,ns=0,nd=0;
   always @(posedge clk) begin
     if(event_ && hopper.hop_transfer_busy) $fatal(1,"CDC source overrun");

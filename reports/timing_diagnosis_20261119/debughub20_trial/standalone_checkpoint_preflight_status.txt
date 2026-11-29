@@ -1,0 +1,2 @@
+DEBUG_CORES=
+DEBUG_HUB20_ERROR=Expected one dbg_hub

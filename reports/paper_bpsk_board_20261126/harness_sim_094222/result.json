@@ -1,0 +1,13 @@
+{
+  "status": "HARNESS_SIM_PASS",
+  "board": false,
+  "records_checked": 6562,
+  "mismatches": 0,
+  "TW_SEL_combinations": 2048,
+  "reset_restarts": 1,
+  "decimation_cycles": 32,
+  "hop_dwell_cycles": 64,
+  "symbol_cycles": 32,
+  "core_unchanged": true,
+  "scope": "Deterministic measurement fixture, not paper hop generator"
+}

@@ -1,0 +1,25 @@
+PV_CLASS unconstrained_internal_endpoints UNIQUE_PATH_LINES=192 TRNG_LINES=192 OTHER_LINES=0
+PV_EXAMPLE unconstrained_internal_endpoints design_1_i/security_trng_axi_0/inst/raw_source/cells[0].source_cell/ring_osc_gen[0].latch_reg[0]/CLR
+PV_EXAMPLE unconstrained_internal_endpoints design_1_i/security_trng_axi_0/inst/raw_source/cells[0].source_cell/ring_osc_gen[0].latch_reg[0]/D
+PV_EXAMPLE unconstrained_internal_endpoints design_1_i/security_trng_axi_0/inst/raw_source/cells[0].source_cell/ring_osc_gen[1].latch_reg[1]/CLR
+PV_EXAMPLE unconstrained_internal_endpoints design_1_i/security_trng_axi_0/inst/raw_source/cells[0].source_cell/ring_osc_gen[1].latch_reg[1]/D
+PV_EXAMPLE unconstrained_internal_endpoints design_1_i/security_trng_axi_0/inst/raw_source/cells[0].source_cell/ring_osc_gen[2].latch_reg[2]/CLR
+PV_CLASS no_clock UNIQUE_PATH_LINES=192 TRNG_LINES=192 OTHER_LINES=0
+PV_EXAMPLE no_clock There is 1 register/latch pin with no clock driven by root clock pin: design_1_i/security_trng_axi_0/inst/raw_source/cells[0].source_cell/sreg_reg[0]/Q (HIGH)
+PV_EXAMPLE no_clock There is 1 register/latch pin with no clock driven by root clock pin: design_1_i/security_trng_axi_0/inst/raw_source/cells[0].source_cell/sreg_reg[1]/Q (HIGH)
+PV_EXAMPLE no_clock There is 1 register/latch pin with no clock driven by root clock pin: design_1_i/security_trng_axi_0/inst/raw_source/cells[0].source_cell/sreg_reg[2]/Q (HIGH)
+PV_EXAMPLE no_clock There is 1 register/latch pin with no clock driven by root clock pin: design_1_i/security_trng_axi_0/inst/raw_source/cells[0].source_cell/sreg_reg[3]/Q (HIGH)
+PV_EXAMPLE no_clock There is 1 register/latch pin with no clock driven by root clock pin: design_1_i/security_trng_axi_0/inst/raw_source/cells[0].source_cell/sreg_reg[4]/Q (HIGH)
+PV_CLASS constant_clock UNIQUE_PATH_LINES=1 TRNG_LINES=0 OTHER_LINES=1
+PV_EXAMPLE constant_clock There are 0 register/latch pins with constant_clock.
+PV_OTHER_EXAMPLE constant_clock There are 0 register/latch pins with constant_clock.
+PV_CLASS multiple_clock UNIQUE_PATH_LINES=1 TRNG_LINES=0 OTHER_LINES=1
+PV_EXAMPLE multiple_clock There are 0 register/latch pins with multiple clocks.
+PV_OTHER_EXAMPLE multiple_clock There are 0 register/latch pins with multiple clocks.
+PV_CLASS pulse_width_clock UNIQUE_PATH_LINES=1 TRNG_LINES=0 OTHER_LINES=1
+PV_EXAMPLE pulse_width_clock There are 0 register/latch pins which need pulse_width check
+PV_OTHER_EXAMPLE pulse_width_clock There are 0 register/latch pins which need pulse_width check
+PV_ALIAS_PATTERN *system_ila_0*net_slot_0_axis_tdata* COUNT=0
+PV_ALIAS_PATTERN *system_ila_0*net_slot_2_axis_tdata* COUNT=0
+PV_ALIAS_PATTERN *system_ila_0*net_slot_3_axis_tdata* COUNT=0
+PV_ALIAS_PATTERN *system_ila_1*probe1_1* COUNT=0

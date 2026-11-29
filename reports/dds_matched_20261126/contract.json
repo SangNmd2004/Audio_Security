@@ -1,0 +1,19 @@
+{
+  "phase_bits": 10,
+  "output_bits": 10,
+  "clock_Hz": 200000000,
+  "SEL": 0,
+  "Noise_Shaping": "None",
+  "Amplitude_Mode": "Full_Range",
+  "Memory_Type": "Auto",
+  "Latency": "Auto",
+  "representation": "Paper unsigned offset-binary; IP signed. Fit gain/DC, no bit-exact claim between architectures.",
+  "waveform_RMS_tolerance": 0.006,
+  "tones": [
+    53,
+    73,
+    151
+  ],
+  "FFT_samples": 16384,
+  "scope": "Normalized DDS-IP variant, not unchanged production P28/W12 or complete BPSK/FHSS"
+}

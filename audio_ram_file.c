@@ -171,12 +171,15 @@ int ar_stream_reader_read_block(ar_stream_reader *r, uint32_t *tx_buf, uint32_t 
     return 0;
 }
 
-void ar_stream_reader_close(ar_stream_reader *r) {
+int ar_stream_reader_close(ar_stream_reader *r) {
     if (r && r->is_open) {
-        (void)f_close(&r->file);
+        FRESULT result = f_close(&r->file);
+        r->close_error = result != FR_OK;
         r->is_open = 0;
         r->input_crc = ~r->input_crc;
+        return result == FR_OK ? 0 : -1;
     }
+    return 0;
 }
 
 int ar_stream_writer_open(ar_stream_writer *w, uint32_t sample_rate, uint32_t expected_samples) {
@@ -237,11 +240,12 @@ int ar_stream_writer_write_block(ar_stream_writer *w, const uint32_t *rx_buf, ui
 }
 
 int ar_stream_writer_finish(ar_stream_writer *w, int abort_flag, char published_name[24]) {
+    if (published_name) published_name[0] = 0;
     if (!w || !w->is_open) return -1;
-    (void)f_sync(&w->file);
-    (void)f_close(&w->file);
+    FRESULT synced = f_sync(&w->file), closed = f_close(&w->file);
+    w->close_error = closed != FR_OK;
     w->is_open = 0;
-    if (abort_flag || w->samples_written != w->expected_samples) {
+    if (abort_flag || synced != FR_OK || closed != FR_OK || w->samples_written != w->expected_samples) {
         (void)f_unlink(w->temp_name);
         return -1;
     }
@@ -250,8 +254,10 @@ int ar_stream_writer_finish(ar_stream_writer *w, int abort_flag, char published_
         (void)f_unlink(w->temp_name);
         return -1;
     }
-    uint8_t actual_h[44];
-    if (f_size(&vf) != (uint64_t)w->expected_samples * 2 + 44 || read_exact(&vf, actual_h, 44)) {
+    uint8_t actual_h[44], expected_h[44];
+    header(expected_h, w->sample_rate, w->expected_samples * 2);
+    if (f_size(&vf) != (uint64_t)w->expected_samples * 2 + 44 || read_exact(&vf, actual_h, 44) ||
+        memcmp(actual_h, expected_h, sizeof actual_h)) {
         (void)f_close(&vf);
         (void)f_unlink(w->temp_name);
         return -1;
@@ -267,8 +273,9 @@ int ar_stream_writer_finish(ar_stream_writer *w, int abort_flag, char published_
         verify = crc_update(verify, scratch, n);
         left -= n;
     }
-    (void)f_close(&vf);
-    if (verify != w->output_crc || f_rename(w->temp_name, w->final_name) != FR_OK) {
+    closed = f_close(&vf);
+    w->close_error |= closed != FR_OK;
+    if (closed != FR_OK || verify != w->output_crc || f_rename(w->temp_name, w->final_name) != FR_OK) {
         (void)f_unlink(w->temp_name);
         return -1;
     }

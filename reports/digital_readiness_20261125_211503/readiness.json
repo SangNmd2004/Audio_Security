@@ -1,0 +1,384 @@
+{
+  "date": "2026-11-25",
+  "scope": "digital only; no DAC/LO; no board programmed",
+  "host_suite_return_code": 1,
+  "artifact_checks": {
+    "baseline": {
+      "exists": true,
+      "manifest_sha256": "28243ea0716776997b061d26a8a089e52ab2bd46da826b9f223d119e010b158d",
+      "artifacts": [
+        {
+          "name": "rekey_v3.bit",
+          "path": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_hardened_deploy_20261118_171742\\rekey_v3.bit",
+          "exists": true,
+          "sha256": "ac82777b79deb3852ef90ebe724f2e45f770c6f1f06703fc54c860e006e7259a",
+          "matches_recorded_hash": true
+        },
+        {
+          "name": "ps7_init.tcl",
+          "path": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_hardened_deploy_20261118_171742\\ps7_init.tcl",
+          "exists": true,
+          "sha256": "1887ec423b2be956ce4bfec8968d8fc5d368645e27731d58b8ef2d6824693f60",
+          "matches_recorded_hash": true
+        },
+        {
+          "name": "rekey_v3.elf",
+          "path": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_hardened_deploy_20261118_171742\\rekey_v3.elf",
+          "exists": true,
+          "sha256": "c12b31a4a41e24fe435be5a3792a57fe805d091fb9a4e1ddb05cfbeb2758ef99",
+          "matches_recorded_hash": true
+        }
+      ]
+    },
+    "observer": {
+      "exists": true,
+      "manifest_sha256": "5c367c2d3750502c8bf3992c036a68f33a333fef04ae09efef8e71a20f6db452",
+      "artifacts": [
+        {
+          "name": "pvhop_debughub100_routed.dcp",
+          "path": "D:\\XilinxProjects\\project_3\\reports\\timing_diagnosis_20261119\\debughub100_trial\\pvhop_debughub100_routed.dcp",
+          "exists": true,
+          "sha256": "3da9aeddc1c4e070de63ed95a5e0b61061a204a59c23eabe4e93368faf10395c",
+          "matches_recorded_hash": true
+        },
+        {
+          "name": "pvhop_debughub100.bit",
+          "path": "D:\\XilinxProjects\\project_3\\reports\\timing_diagnosis_20261119\\debughub100_trial\\pvhop_debughub100.bit",
+          "exists": true,
+          "sha256": "f11e5cab80d722c68923c24d3a89f4de41bbfa6cee72fe68e17b137465e045f0",
+          "matches_recorded_hash": true
+        },
+        {
+          "name": "pvhop_debughub100.ltx",
+          "path": "D:\\XilinxProjects\\project_3\\reports\\timing_diagnosis_20261119\\debughub100_trial\\pvhop_debughub100.ltx",
+          "exists": true,
+          "sha256": "150058abb6e3995a63fd12abbc963a6f4aa228bf1b2b55e309a0fcd86b001525",
+          "matches_recorded_hash": true
+        },
+        {
+          "name": "verified_timing.rpt",
+          "path": "D:\\XilinxProjects\\project_3\\reports\\timing_diagnosis_20261119\\debughub100_trial\\verified_timing.rpt",
+          "exists": true,
+          "sha256": "eb42836fbd9ab9e473146833e411fc445956f44afc29d2ccba5cfe10b4520270",
+          "matches_recorded_hash": true
+        },
+        {
+          "name": "verified_drc.rpt",
+          "path": "D:\\XilinxProjects\\project_3\\reports\\timing_diagnosis_20261119\\debughub100_trial\\verified_drc.rpt",
+          "exists": true,
+          "sha256": "caef3c2c8f8b2813f2f5dac5505c7329e7b1a179bda8199f45a70dc216fe2cc1",
+          "matches_recorded_hash": true
+        },
+        {
+          "name": "implement.tcl",
+          "path": "D:\\XilinxProjects\\project_3\\reports\\timing_diagnosis_20261119\\debughub100_trial\\implement.tcl",
+          "exists": true,
+          "sha256": "d43764676e6c54d731cdd10c28bbc718729ad13029be97f64940cb1c190d2365",
+          "matches_recorded_hash": true
+        },
+        {
+          "name": "export_verified.tcl",
+          "path": "D:\\XilinxProjects\\project_3\\reports\\timing_diagnosis_20261119\\debughub100_trial\\export_verified.tcl",
+          "exists": true,
+          "sha256": "6ebe7efdce6c3b56a8f6feb1b644987a43f8f5795fce3c39d23d8851d20c6fe2",
+          "matches_recorded_hash": true
+        }
+      ]
+    },
+    "campaign": {
+      "exists": true,
+      "manifest_sha256": "28243ea0716776997b061d26a8a089e52ab2bd46da826b9f223d119e010b158d",
+      "artifacts": [
+        {
+          "name": "rekey_v3.bit",
+          "path": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_hardened_deploy_20261118_171742\\rekey_v3.bit",
+          "exists": true,
+          "sha256": "ac82777b79deb3852ef90ebe724f2e45f770c6f1f06703fc54c860e006e7259a",
+          "matches_recorded_hash": true
+        },
+        {
+          "name": "ps7_init.tcl",
+          "path": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_hardened_deploy_20261118_171742\\ps7_init.tcl",
+          "exists": true,
+          "sha256": "1887ec423b2be956ce4bfec8968d8fc5d368645e27731d58b8ef2d6824693f60",
+          "matches_recorded_hash": true
+        },
+        {
+          "name": "rekey_v3.elf",
+          "path": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_hardened_deploy_20261118_171742\\rekey_v3.elf",
+          "exists": true,
+          "sha256": "c12b31a4a41e24fe435be5a3792a57fe805d091fb9a4e1ddb05cfbeb2758ef99",
+          "matches_recorded_hash": true
+        }
+      ]
+    }
+  },
+  "board_tests_run": true,
+  "com3_present": true,
+  "com3_exclusive_open_close": true,
+  "passive_uart_bytes": 0,
+  "current_source_checks": [
+    {
+      "path": "D:\\XilinxProjects\\project_3\\audio_ram_file.c",
+      "sha256": "ce8967308df228f29ef0fca7e7291ebeedd2403158fe4543bf8d1a818e3b1752",
+      "matches_deployed_record": true
+    },
+    {
+      "path": "D:\\XilinxProjects\\project_3\\audio_ram_file.h",
+      "sha256": "c99c5f79e7442c34384d5e4039d62463e29c9c037db8ba6fa608b8700c0e1838",
+      "matches_deployed_record": true
+    },
+    {
+      "path": "D:\\XilinxProjects\\project_3\\sd_stream_worker.c",
+      "sha256": "74af8e0621e3c01548fcdce3946c080e664387b02ad9b4de8d13420bb5ad215d",
+      "matches_deployed_record": true
+    },
+    {
+      "path": "D:\\XilinxProjects\\project_3\\scripts\\run_streaming_hardened.py",
+      "sha256": "e35035ec89bb547634b6d36faa9355ebbd4ea300124284748f896e038ec67282",
+      "matches_deployed_record": true
+    }
+  ],
+  "board_runs": [
+    {
+      "status": "BOARD_STREAMING_PASS",
+      "bundle": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_hardened_deploy_20261118_171742\\manifest.json",
+      "expected": {
+        "samples": 1248533,
+        "sample_rate": 48000,
+        "input_crc32": "91b24bc7",
+        "output_crc32": "8c2eec53"
+      },
+      "input_sha256": "88638e63464f47b57ab3af6f54f105302e122eac484892872ea6f32fb81f1c99",
+      "board_quiesced": true,
+      "samples": 1248533,
+      "sample_rate": 48000,
+      "blocks": 305,
+      "rekeys": 0,
+      "rekey_events": [],
+      "input_crc32": "91b24bc7",
+      "output_crc32": "8c2eec53",
+      "auth_ok": 39040,
+      "auth_err": 0,
+      "last_seq": 39039,
+      "elapsed_us": 2847619,
+      "max_gap_us": 41259,
+      "published_file": "0:/AR0102.WAV",
+      "kem_calls": 1,
+      "keygen_us": 1634,
+      "encaps_us": 1829,
+      "decaps_us": 2064,
+      "kem_us": 5528,
+      "init_kdf_us": 201,
+      "model_crc_match": true,
+      "pcm_verification": "board readback CRC vs independent model; PC WAV comparison pending",
+      "role": "baseline",
+      "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261125_211736_6c0b097d\\result.json",
+      "receipt_sha256": "c584b55a7d80cbd3f181014964cc717635aabceb96e08204ae872e665ecd44f4"
+    },
+    {
+      "status": "BOARD_STREAMING_PASS",
+      "bundle": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_hardened_deploy_20261118_171742\\manifest.json",
+      "expected": {
+        "samples": 1248533,
+        "sample_rate": 48000,
+        "input_crc32": "91b24bc7",
+        "output_crc32": "8c2eec53"
+      },
+      "input_sha256": "88638e63464f47b57ab3af6f54f105302e122eac484892872ea6f32fb81f1c99",
+      "board_quiesced": true,
+      "samples": 1248533,
+      "sample_rate": 48000,
+      "blocks": 305,
+      "rekeys": 3,
+      "rekey_events": [
+        {
+          "epoch": 2,
+          "target": 63,
+          "observed_slot": 63,
+          "arm_busy": 3,
+          "switch_busy": 3,
+          "wait_us": 158189
+        },
+        {
+          "epoch": 3,
+          "target": 79,
+          "observed_slot": 79,
+          "arm_busy": 3,
+          "switch_busy": 3,
+          "wait_us": 158119
+        },
+        {
+          "epoch": 4,
+          "target": 95,
+          "observed_slot": 95,
+          "arm_busy": 3,
+          "switch_busy": 3,
+          "wait_us": 165014
+        }
+      ],
+      "input_crc32": "91b24bc7",
+      "output_crc32": "8c2eec53",
+      "auth_ok": 39040,
+      "auth_err": 0,
+      "last_seq": 39039,
+      "elapsed_us": 2839815,
+      "max_gap_us": 16257,
+      "published_file": "0:/AR0103.WAV",
+      "kem_calls": 1,
+      "keygen_us": 1634,
+      "encaps_us": 1827,
+      "decaps_us": 2065,
+      "kem_us": 5527,
+      "init_kdf_us": 201,
+      "model_crc_match": true,
+      "pcm_verification": "board readback CRC vs independent model; PC WAV comparison pending",
+      "role": "rekey",
+      "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261125_211802_15276ee1\\result.json",
+      "receipt_sha256": "2b5d843fde1514f4ffe31e6f9cfbba32936482f53b4e9363f9415dd59847c5c9"
+    },
+    {
+      "status": "NEGATIVE_CONTROL_PASS",
+      "bundle": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_hardened_deploy_20261118_171742\\manifest.json",
+      "expected": {
+        "samples": 1248533,
+        "sample_rate": 48000,
+        "input_crc32": "91b24bc7",
+        "output_crc32": "8c2eec53"
+      },
+      "input_sha256": "88638e63464f47b57ab3af6f54f105302e122eac484892872ea6f32fb81f1c99",
+      "board_quiesced": true,
+      "fail_phase": 4,
+      "auth_err": 124,
+      "files_closed": true,
+      "note": "Intentionally skewed rekey triggered hardware MAC auth error and failed closed as expected",
+      "kem_calls": 1,
+      "keygen_us": 1635,
+      "encaps_us": 1826,
+      "decaps_us": 2064,
+      "kem_us": 5526,
+      "init_kdf_us": 201,
+      "model_crc_match": false,
+      "pcm_verification": "board readback CRC vs independent model; PC WAV comparison pending",
+      "role": "negative_control",
+      "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261125_211831_ce6613d2\\result.json",
+      "receipt_sha256": "780e62d435c44f6677d0599dafb83edfa3d64060f2258a66af886cf70eb16ae1"
+    },
+    {
+      "status": "BOARD_STREAMING_PASS",
+      "bundle": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_hardened_deploy_20261118_171742\\manifest.json",
+      "expected": {
+        "samples": 1248533,
+        "sample_rate": 48000,
+        "input_crc32": "91b24bc7",
+        "output_crc32": "8c2eec53"
+      },
+      "input_sha256": "88638e63464f47b57ab3af6f54f105302e122eac484892872ea6f32fb81f1c99",
+      "board_quiesced": true,
+      "samples": 1248533,
+      "sample_rate": 48000,
+      "blocks": 305,
+      "rekeys": 0,
+      "rekey_events": [],
+      "input_crc32": "91b24bc7",
+      "output_crc32": "8c2eec53",
+      "auth_ok": 39040,
+      "auth_err": 0,
+      "last_seq": 39039,
+      "elapsed_us": 2847022,
+      "max_gap_us": 38759,
+      "published_file": "0:/AR0104.WAV",
+      "kem_calls": 1,
+      "keygen_us": 1636,
+      "encaps_us": 1828,
+      "decaps_us": 2065,
+      "kem_us": 5530,
+      "init_kdf_us": 201,
+      "model_crc_match": true,
+      "pcm_verification": "board readback CRC vs independent model; PC WAV comparison pending",
+      "role": "baseline_restored",
+      "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261125_211856_5dcfe753\\result.json",
+      "receipt_sha256": "a8ed89d0f32f0f9d7c2ac6abc10e21ba7350566123493d0bab1db6adc6f361c9"
+    }
+  ],
+  "board_baseline_restored": true,
+  "pc_wav_sample_comparison_this_audit": false,
+  "com3_released_and_reopen_verified": true,
+  "readiness": {
+    "digital_baseline": "BOARD_RETEST_PASS",
+    "comparative_hopping_measurement": "NOT_READY_OBSERVABILITY_AND_DEPLOYMENT_GATES_PENDING",
+    "scope": "Single ZC702 digital loopback; no DAC or LO; file replay not real-time audio"
+  },
+  "rtl_v3": {
+    "build_dir": "D:\\XilinxProjects\\project_3\\build\\security\\digital_readiness_20261125_211503\\rtl_v3_212046",
+    "units": [
+      {
+        "status": "RTL_PASS",
+        "unit": "axi",
+        "board": false
+      },
+      {
+        "status": "RTL_PASS",
+        "unit": "tx",
+        "board": false,
+        "frames": 5,
+        "hops": 138,
+        "reference": "Python AESCCM/AES ECB",
+        "rekey_during": "SEND stall and PACK stall"
+      },
+      {
+        "status": "RTL_PASS",
+        "unit": "rx",
+        "board": false
+      },
+      {
+        "status": "RTL_PASS",
+        "unit": "loopback",
+        "board": false,
+        "symbols": 4096,
+        "frames": 128,
+        "rekeys": 3,
+        "auth_errors": 0,
+        "epoch_carry": "255->256 (accelerated initial state)",
+        "abort": "busy/armed, used session retained"
+      }
+    ]
+  },
+  "host_summary": {
+    "functional_groups_pass": 15,
+    "functional_groups_total": 15,
+    "loc_check": "FAIL",
+    "loc_existing_failures": [
+      "reports/priority_validation_20261119/observed_design_recreate.tcl:1853",
+      "reports/priority_validation_20261119/clean_recreate/design_1_clean.tcl:1853",
+      "docs/status/STATUS.md:101"
+    ],
+    "functional_suite_scope": "HOST models/mocks; ratchet/two-node tests do not prove board PFS or a two-board link"
+  },
+  "selected_paper": {
+    "title": "FPGA Implementation of a BPSK Modulator with Frequency Hopping",
+    "authors": "Beritelli et al.",
+    "conference": "ICYRIME 2021",
+    "proceedings_published": "2022-04-11",
+    "url": "https://ceur-ws.org/Vol-3118/p06.pdf",
+    "number_of_papers_to_reconstruct": 1,
+    "rtl_reconstruction": "NOT_STARTED",
+    "code_access": "No author RTL link identified in the checked paper/metadata; not a claim that none exists elsewhere"
+  },
+  "next_required_features": [
+    "Complete and board-validate a matched observer deployment bundle; capture or validate epoch/slot mapping and timestamp origins before making latency claims",
+    "Reconstruct the selected BPSK/DDS component in isolation with documented quantizer/reset/latency assumptions, plus a common stimulus/checker for the existing component",
+    "Collect matched component metrics and a bounded no-rekey/3-rekey system comparison; obtain PC sample comparison of the new WAVs at the final SD transfer"
+  ],
+  "report_artifacts": {
+    "KE_HOACH_GON_VA_KIEM_TRA_SAN_SANG_20261125.docx": {
+      "bytes": 41958,
+      "sha256": "8b674e359e7fffdff6e7f99ab6ed95b7a41cdbd19bfa066c05a20989fa9d4472"
+    },
+    "KE_HOACH_GON_VA_KIEM_TRA_SAN_SANG_20261125.pdf": {
+      "bytes": 194460,
+      "sha256": "731e19ca1e8e7934e77a985f739951ba931ebc24d2e94af369176ca28aec029a"
+    }
+  },
+  "report_pages": 3
+}

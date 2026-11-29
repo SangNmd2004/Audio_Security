@@ -1,0 +1,8 @@
+{
+  "operation": "PC copy AR0101.WAV",
+  "error": "OSError22 invalid argument; subsequent WinError87 reading E root",
+  "partial_bytes": 0,
+  "preserved_partial": "reports\\priority_validation_20261119\\read_failure_AR0101_partial.WAV",
+  "intervention": "user unplugged/replugged reader; no format or filesystem repair",
+  "root_cause": "UNDETERMINED"
+}

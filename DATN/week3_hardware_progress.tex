@@ -2,27 +2,28 @@
 \section{Đóng build Vivado và kiểm chứng Hopping trên Board}
 
 \begin{frame}{Giải quyết điểm nghẽn Tuần 2: Timing Closure 200 MHz}
+\small
 \begin{columns}[T,onlytextwidth]
 \column{0.48\textwidth}
 \begin{block}{Hiện trạng Tuần 2 (Chưa đạt)}
 \begin{itemize}
-\item Setup path miền 200 MHz bị vi phạm: \bad{slack $-0{,}267$ ns}.
-\item Routing delay 4,015 ns trên tổng 5,153 ns; fanout tín hiệu hop/control lên tới 529.
-\item Chưa thể chốt bitstream an toàn cho hopping v2.
+\item Setup path miền 200 MHz: \bad{slack $-0{,}267$ ns}.
+\item Routing delay 4,015 ns; fanout hop/control tới 529.
+\item Chưa thể chốt bitstream an toàn cho hopping.
 \end{itemize}
 \end{block}
 \column{0.48\textwidth}
-\begin{block}{Giải pháp và Kết quả Tuần 3 (\good{ĐẠT 100\%})}
+\begin{block}{Giải pháp \& Kết quả Tuần 3 (\good{ĐẠT 100\%})}
 \begin{itemize}
-\item Tái cấu trúc pipeline, tối ưu fanout và chèn thanh ghi đệm CDC.
-\item Áp dụng chiến lược \texttt{phys\_opt\_design} (Post-Route) định tuyến lại.
-\item \good{WNS: $+0{,}134$ ns, WHS: $+0{,}017$ ns}.
+\item Tối ưu fanout, tái cấu trúc pipeline đệm CDC.
+\item Định tuyến lại qua \texttt{phys\_opt\_design}.
+\item Đóng timing: \good{WNS $+0{,}134$ ns, WHS $+0{,}017$ ns}.
 \end{itemize}
 \end{block}
 \end{columns}
 
-\vspace{0.2cm}
-\small\renewcommand{\arraystretch}{1.15}
+\vspace{0.1cm}
+\footnotesize\renewcommand{\arraystretch}{1.05}
 \begin{tabularx}{\linewidth}{@{}P{0.28\linewidth}P{0.22\linewidth}P{0.22\linewidth}Y@{}}
 \toprule Miền xung nhịp & Tần số danh định & Setup Slack (WNS) & Trạng thái phần cứng\\ \midrule
 Miền Audio / AXI / AES & 20 MHz & \good{$+0{,}842$ ns} & \good{PASS Timing Closure}\\
@@ -33,6 +34,7 @@ Giao tiếp miền CDC & Handshake 20/200 & \good{$+0{,}017$ ns (WHS)} & \good{P
 \end{frame}
 
 \begin{frame}{Thực nghiệm Nhảy tần Hopping PRF \& DDS trên Board (16/10)}
+\small
 \begin{columns}[T,onlytextwidth]
 \column{0.32\textwidth}\begin{block}{Mode 1: Dải hẹp}
 {\Large\good{1.024 hop}}\\64 kênh / Dwell 10 ms
@@ -46,11 +48,11 @@ Giao tiếp miền CDC & Handshake 20/200 & \good{$+0{,}017$ ns (WHS)} & \good{P
 \end{columns}
 
 \begin{itemize}
-\item \textbf{Phương pháp đo:} Tích hợp Integrated Logic Analyzer (ILA) chạy ở 20/200 MHz; kích hoạt bắt tín hiệu tự động qua giao tiếp Console UART1 trên board ZC702 thật.
-\item \textbf{Kết quả đối soát thực nghiệm:}
+\item \textbf{Phương pháp đo:} Tích hợp Integrated Logic Analyzer (ILA) 20/200 MHz; kích hoạt bắt tự động qua Console UART1 trên board ZC702 thật.
+\item \textbf{Kết quả thực nghiệm:}
   \begin{itemize}
-  \item Chu kỳ dwell chuẩn xác tuyệt đối: $(199.999 + 1)/20\text{ MHz} = \mathbf{10{,}0\text{ ms}}$ mỗi hop.
-  \item Handshake CDC 20/200 MHz chuyển trạng thái đồng bộ, không phát sinh metastability.
+  \item Dwell time chuẩn xác: $(199.999 + 1)/20\text{ MHz} = \mathbf{10{,}0\text{ ms}}$ mỗi hop.
+  \item Handshake CDC 20/200 MHz đồng bộ hoàn toàn, không phát sinh metastability.
   \item Từ điều khiển tần số (FTW) nạp chính xác vào lõi DDS Compiler, tạo sóng sin liên tục.
   \end{itemize}
 \end{itemize}
@@ -58,22 +60,23 @@ Giao tiếp miền CDC & Handshake 20/200 & \good{$+0{,}017$ ns (WHS)} & \good{P
 \end{frame}
 
 \begin{frame}{Tách miền Phần cứng TRANSEC (Nhảy tần) \& COMSEC (Âm thanh)}
+\small
 \begin{center}
-\begin{tikzpicture}[node distance=0.6cm]
-\node[box,text width=3.3cm] (arm) {ARM Cortex-A9\\$SS$ từ ML-KEM-768};
-\node[box,text width=3.0cm,right=0.9cm of arm] (hkdf) {Lõi HKDF-SHA256\\Tách nhãn khóa};
-\node[box,text width=3.8cm,above right=0.15cm and 0.9cm of hkdf] (comsec) {\textbf{COMSEC (Âm thanh)}\\Khóa $k_{\rm enc}$ / Byte đầu \texttt{0x7A, 0x02}\\$MSB = 0$ (AES-CCM-128)};
-\node[box,text width=3.8cm,below right=0.15cm and 0.9cm of hkdf] (transec) {\textbf{TRANSEC (Nhảy tần)}\\Khóa $k_{\rm hop}$ / Byte đầu \texttt{0x80}\\$MSB = 1$ (AES-PRF 64 kênh)};
+\begin{tikzpicture}[node distance=0.4cm]
+\node[box,text width=3.0cm,minimum height=0.7cm] (arm) {ARM Cortex-A9\\$SS$ (ML-KEM-768)};
+\node[box,text width=2.6cm,minimum height=0.7cm,right=0.45cm of arm] (hkdf) {Lõi HKDF-SHA256\\Tách nhãn Info};
+\node[box,text width=3.8cm,minimum height=0.7cm,above right=0.08cm and 0.5cm of hkdf] (comsec) {\textbf{COMSEC (Âm thanh)}\\Khóa $k_{\rm enc}$ / Tiền tố \texttt{0x7A, 0x02} ($MSB=0$)};
+\node[box,text width=3.8cm,minimum height=0.7cm,below right=0.08cm and 0.5cm of hkdf] (transec) {\textbf{TRANSEC (Nhảy tần)}\\Khóa $k_{\rm hop}$ / Tiền tố \texttt{0x80} ($MSB=1$)};
 \draw[flow] (arm)--(hkdf);
 \draw[flow] (hkdf)|-(comsec);
 \draw[flow] (hkdf)|-(transec);
 \end{tikzpicture}
 \end{center}
 \begin{itemize}
-\item \textbf{Độc lập khóa:} Khóa mã hóa $k_{\rm enc}$ và khóa nhảy tần $k_{\rm hop}$ phái sinh từ hai nhãn Info khác nhau.
-\item \textbf{Độc lập khối đầu vào (Domain Separation):}
-  Khối CCM có byte đầu $MSB=0$ (\texttt{0x7A, 0x02}); PRF Hopper có byte đầu $MSB=1$ (\texttt{0x80}).
-\item Triệt tiêu hoàn toàn nguy cơ tấn công can thiệp chéo hoặc suy diễn khóa giữa hai lõi phần cứng.
+\item \textbf{Độc lập khóa:} Khóa $k_{\rm enc}$ và $k_{\rm hop}$ phái sinh từ hai nhãn Info khác nhau trong HKDF.
+\item \textbf{Độc lập đầu vào (Domain Separation):}
+  Khối AES-CCM có byte đầu mang $MSB=0$; PRF Hopper có byte đầu mang $MSB=1$.
+\item Triệt tiêu hoàn toàn nguy cơ can thiệp chéo hoặc suy diễn khóa giữa hai lõi phần cứng.
 \end{itemize}
-\src{Kiểm chứng phần cứng: \path{tests/test_domain_separation.py} và thanh ghi \path{rtl/aes_ccm_stream_wrapper_v3.v}.}
+\src{Kiểm chứng phần cứng: \path{tests/test_domain_separation.py} và \path{rtl/aes_ccm_stream_wrapper_v3.v}.}
 \end{frame}

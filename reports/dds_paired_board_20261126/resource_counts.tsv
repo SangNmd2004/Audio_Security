@@ -1,0 +1,4 @@
+scope	LUT	FF	RAMB18	RAMB36	DSP	CARRY4
+paper	11	10	1	0	0	3
+production_dds	66	202	1	0	0	12
+entire_fixture	1480	3014	3	14	0	97

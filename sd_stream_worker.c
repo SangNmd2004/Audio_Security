@@ -1,6 +1,9 @@
 #include "sd_stream_worker.h"
 #include <string.h>
-
+static uint32_t stream_blocks(uint32_t samples) {
+    return (uint32_t)(((uint64_t)samples + AUDIO_SD_TAIL_SAMPLES + AR_STREAM_BLOCK_SAMPLES - 1u) /
+                      AR_STREAM_BLOCK_SAMPLES);
+}
 int sd_stream_worker_init(sd_stream_worker *w, uint32_t pool_size, uintptr_t tx_base, uintptr_t rx_base) {
     if (!w || pool_size < SG_DEPTH || pool_size > SG_MAX_POOL) return -1;
     memset(w, 0, sizeof(*w));
@@ -9,7 +12,6 @@ int sd_stream_worker_init(sd_stream_worker *w, uint32_t pool_size, uintptr_t tx_
     w->rx_base = rx_base ? rx_base : SD_STREAM_RX_BASE;
     return sg_stream_init(&w->ledger, w->tx_base, pool_size, w->rx_base, pool_size);
 }
-
 int sd_stream_worker_open(sd_stream_worker *w, const char *input_path) {
     if (!w || !input_path) return -1;
     if (ar_stream_reader_open(&w->reader, input_path, &w->sample_rate, &w->total_samples) != 0) return -1;
@@ -20,9 +22,8 @@ int sd_stream_worker_open(sd_stream_worker *w, const char *input_path) {
     w->is_running = 1;
     return 0;
 }
-
 int sd_stream_step_sd_reader(sd_stream_worker *w) {
-    if (!w || !w->is_running || w->abort_flag || w->reader.eof_reached) return 0;
+    if (!w || !w->is_running || w->abort_flag || w->blocks_read >= stream_blocks(w->total_samples)) return 0;
     sg_buf_item item;
     if (sg_stream_acquire_tx_for_read(&w->ledger, &item) <= 0) return 0;
     uint32_t samples = 0, *dst = (uint32_t*)(uintptr_t)item.address;
@@ -34,7 +35,6 @@ int sd_stream_step_sd_reader(sd_stream_worker *w) {
     w->blocks_read++;
     return 1;
 }
-
 int sd_stream_step_sd_writer(sd_stream_worker *w) {
     if (!w || !w->is_running || w->abort_flag) return 0;
     sg_buf_item item;
@@ -48,19 +48,16 @@ int sd_stream_step_sd_writer(sd_stream_worker *w) {
     w->blocks_written++;
     return 1;
 }
-
 int sd_stream_worker_finish(sd_stream_worker *w, char published_name[24]) {
     if (!w) return -1;
-    ar_stream_reader_close(&w->reader);
-    int res = ar_stream_writer_finish(&w->writer, w->abort_flag, published_name);
+    int input_error = ar_stream_reader_close(&w->reader);
+    int res = ar_stream_writer_finish(&w->writer, w->abort_flag || input_error, published_name);
     w->is_running = 0;
     return res;
 }
-
 void sd_stream_worker_abort(sd_stream_worker *w) {
     if (w) w->abort_flag = 1;
 }
-
 #if defined(__arm__) || defined(__aarch64__)
 #include "rekey_v3_audio.h"
 #include "rekey_async.h"
@@ -69,13 +66,11 @@ void sd_stream_worker_abort(sd_stream_worker *w) {
 #include "xtime_l.h"
 #include "sleep.h"
 #include <stdio.h>
-
 static uint64_t stream_micros(void) {
     XTime t;
     XTime_GetTime(&t);
     return t / COUNTS_PER_SECOND * 1000000u + (t % COUNTS_PER_SECOND) * UINT64_C(1000000) / COUNTS_PER_SECOND;
 }
-
 int sd_stream_audio_run(rv3_hw *h, uint32_t rekeys) {
     sd_stream_worker worker;
     sgx_metrics m = {0};
@@ -96,19 +91,19 @@ int sd_stream_audio_run(rv3_hw *h, uint32_t rekeys) {
 
     static FATFS fs;
     FRESULT fr = f_mount(&fs, "0:/", 1);
-    if (fr != FR_OK && fr != FR_EXIST) {
+    if (fr != FR_OK) {
         printf("[STREAM] FatFS mount failed: %d\r\n", (int)fr);
-        return -1;
+        goto failed;
     }
 
     if (sd_stream_worker_open(&worker, "0:/input.wav") != 0) {
         printf("[STREAM] Cannot open input.wav or setup output WAV.\r\n");
-        f_mount(NULL, "0:/", 0);
-        return -1;
+        goto failed;
     }
     phase = 2;
 
-    uint32_t total_blocks = (worker.total_samples + AR_STREAM_BLOCK_SAMPLES - 1u) / AR_STREAM_BLOCK_SAMPLES;
+    uint32_t total_blocks = stream_blocks(worker.total_samples);
+    uint32_t expected_epoch = h->read(h->context, h->tx, RV3_EPOCH) + rekeys;
     printf("[STREAM] File opened: %lu samples, rate=%lu, %lu blocks expected.\r\n",
            (unsigned long)worker.total_samples, (unsigned long)worker.sample_rate, (unsigned long)total_blocks);
 
@@ -120,7 +115,7 @@ int sd_stream_audio_run(rv3_hw *h, uint32_t rekeys) {
     phase = 3;
 
     /* Prime TX pool from SD */
-    while (worker.blocks_read < worker.pool_size && !worker.reader.eof_reached) {
+    while (worker.blocks_read < worker.pool_size && worker.blocks_read < total_blocks) {
         if (sd_stream_step_sd_reader(&worker) < 0) goto failed;
     }
 
@@ -160,7 +155,7 @@ int sd_stream_audio_run(rv3_hw *h, uint32_t rekeys) {
     printf("[STREAM] Streaming pipeline ACTIVE...\r\n");
 
     /* Main streaming loop until all blocks are written to SD */
-    while (worker.blocks_written < total_blocks) {
+    while (worker.blocks_written < total_blocks || tx_in_flight || rx_in_flight) {
         uint64_t now = stream_micros();
         if (now - start_us > UINT64_C(60000000)) {
             printf("[STREAM] Timeout waiting for stream completion.\r\n");
@@ -168,7 +163,7 @@ int sd_stream_audio_run(rv3_hw *h, uint32_t rekeys) {
         }
 
         /* 1. SD Step: Read next blocks into freed TX buffers */
-        while (!worker.reader.eof_reached) {
+        while (worker.blocks_read < total_blocks) {
             int r = sd_stream_step_sd_reader(&worker);
             if (r < 0) goto failed;
             if (r == 0) break;
@@ -264,7 +259,13 @@ int sd_stream_audio_run(rv3_hw *h, uint32_t rekeys) {
     }
 
     uint32_t auth_ok = Xil_In32(h->rx + 0x20u), auth_err = Xil_In32(h->rx + 0x24u), last_seq = Xil_In32(h->rx + 0x28u);
-    if (auth_err != 0 || auth_ok == 0) {
+    sgx_status(&m);
+    uint32_t expected_frames = total_blocks * (AR_STREAM_BLOCK_SAMPLES / 32u);
+    if (auth_err || auth_ok != expected_frames || last_seq != expected_frames - 1u || m.errors || m.busy ||
+        worker.blocks_read != total_blocks || worker.blocks_written != total_blocks ||
+        Xil_In32(h->tx + RV3_EPOCH) != expected_epoch || Xil_In32(h->rx + RV3_EPOCH) != expected_epoch ||
+        (Xil_In32(h->tx + RV3_CONTROL) & 7u) != RV3_VALID ||
+        (Xil_In32(h->rx + RV3_CONTROL) & 7u) != RV3_VALID) {
         printf("[STREAM] Auth failure: auth_ok=%lu, auth_err=%lu\r\n", (unsigned long)auth_ok, (unsigned long)auth_err);
         goto failed;
     }
@@ -282,12 +283,15 @@ int sd_stream_audio_run(rv3_hw *h, uint32_t rekeys) {
 
 failed:
     sgx_status(&m);
-    (void)sgx_close();
+    uint32_t failed_auth = Xil_In32(h->rx + 0x24u);
     sd_stream_worker_abort(&worker);
     if (!h->failed) rv3_hw_abort(h);
+    int quiesced = sgx_close() == 0;
+    int cleaned = quiesced && sd_stream_worker_finish(&worker, NULL) != 0 && !worker.writer.is_open &&
+                  !worker.reader.is_open && !worker.reader.close_error && !worker.writer.close_error;
     f_mount(NULL, "0:/", 0);
-    printf("[STREAM] STREAM_V1 FAIL phase=%d auth_err=%lu; temporary TMP cleaned, no completed WAV published.\r\n",
-           phase, (unsigned long)Xil_In32(h->rx + 0x24u));
+    printf("[STREAM] STREAM_V1 FAIL phase=%d auth_err=%lu quiesced=%d files_closed=%d; no completed WAV published.\r\n",
+           phase, (unsigned long)failed_auth, quiesced, cleaned);
     return -1;
 }
 #endif

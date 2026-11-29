@@ -1,6 +1,6 @@
 # Rekey hai tầng V3 — đặc tả triển khai
 
-Cập nhật: 2026-10-17. Board SD baseline/rekey PASS theo UART/readback CRC và CRC mô hình độc lập.
+Cập nhật rà soát sơ đồ:2026-10-22. Board SD baseline/rekey PASS theo UART/readback CRC và CRC mô hình.
 Chưa so từng mẫu từ WAV chép lại PC; báo cáo `docs/results/REKEY_V3_BOARD_20261017.md`.
 Checkpoint V2 SD/hopping giữ nguyên. Project V3, app và test riêng, không sửa wire V2.
 
@@ -21,6 +21,9 @@ Không cam kết luồng thời gian thực liên tục; phép thử file vẫn 
 - HKDF info: nhãn vai trò V3 || direction8 || session64 || epoch32.
   Hai nhãn độc lập COMSEC và TRANSEC; salt cố định là nhãn giao thức, không coi là entropy.
 - Không gọi phép dẫn xuất tất định này là phục hồi sau lộ khóa hoặc forward secrecy.
+- Master được giữ trong context C; mô hình ratchet Python chưa tích hợp firmware.
+  Sơ đồ đã đối chiếu: `../diagrams/02-session.md`, `../diagrams/07-key-lifecycle.md`.
+- Wire/RX/rekey: `../diagrams/03-frame-ccm.md`, `../diagrams/05-rx-gating.md`, `../diagrams/04-rekey.md`.
 
 ## Thanh ghi V3 (cùng cửa sổ địa chỉ 6-bit, TX/RX riêng)
 | Offset | Read | Write |

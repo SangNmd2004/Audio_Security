@@ -1,0 +1,9 @@
+{
+  "status": "RTL_PASS",
+  "unit": "tx",
+  "board": false,
+  "frames": 5,
+  "hops": 138,
+  "reference": "Python AESCCM/AES ECB",
+  "rekey_during": "SEND stall and PACK stall"
+}

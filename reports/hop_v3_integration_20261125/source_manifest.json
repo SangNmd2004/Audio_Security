@@ -1,0 +1,44 @@
+{
+  "script_tcl_syntax": "COMPLETE",
+  "real_vivado_apply": "PENDING_USER_GUI",
+  "board_changed": false,
+  "sha256": {
+    "rtl/aes_ccm_stream_wrapper_v3.v": "0325010808f802d2785379fe056bd4aa4e80ba2e188b91f253251d0c2ed9eb8c",
+    "rtl/hop_test_observer.v": "bf0bbb7483f09d550b7d852503dd9c910f7302e18b727000c1b4a51677034a09",
+    "tests/test_hop_v3_observed.py": "8993fdb1b35ca85b55f5e247a3a0affdf992af630ae3f172a355e68d37511191",
+    "tests/tb_hop_observer.sv": "d3da174980e27031de2d898c06e448d6058dec5a66485a293bc84be04fc9aac8",
+    "scripts/integrate_hop_v3_observation.tcl": "b9aa937a3aa76c088eb2212bf99d8a22c2a9bcb1c0ec34bf264fd4322a73fe34",
+    "docs/features/hop-prf.md": "24996afcebd165d659e96f70bc86e63ed988e3a6a6c72fa4319984c0c365b365",
+    "docs/status/STATUS.md": "d67c269392578e5a33cdb1a858d8295891c571447e21fa3b1e5544c805d4d06a",
+    "scripts/hop_v3_connections.tcl": "75e133823f38dce680fe49013ef1d3525c6a1a308bba1549fbf6d85761170d73",
+    "scripts/check_hop_v3_current.tcl": "93f26b8f1332a1bf4dbb89f08b8c2090d42a13b7be4bffc14cf147fda85c6cfa",
+    "tests/test_hop_v3_connections.tcl": "cf7cf55c15ec1e6762fb93f2f6c1dbc0057c415618bfcc2340107145d4a5f2d7"
+  },
+  "simulation_results": "D:\\XilinxProjects\\project_3\\reports\\hop_v3_test_20261125_214036\\results.json",
+  "compatibility_results": "D:\\XilinxProjects\\project_3\\reports\\hop_v3_integration_20261125\\compatibility\\results.json",
+  "integration_policy": "Modify canonical RTL and existing PVHop project; no parallel deployment variant",
+  "probe2_format": "src_metadata[63:0]={PRF epoch32,slot32}, latched with src_record/event",
+  "project_apply_status": "USER_GUI_STOPPED_AT_UPDATE_FILES; corrected script ready to re-source",
+  "new_bitstream_built": false,
+  "new_board_capture": false,
+  "loopback_results": "D:\\XilinxProjects\\project_3\\reports\\hop_v3_integration_20261125\\loopback\\results.json",
+  "loopback_status": "RTL_PASS",
+  "update_files_api_test": {
+    "return_code": 0,
+    "pass_marker": true,
+    "scope": "Exact production update_files commands only, isolated minimal project; PVHop not opened",
+    "result_file": "D:\\XilinxProjects\\project_3\\reports\\hop_v3_integration_20261125\\update_api_fixed\\result.txt"
+  },
+  "checker": {
+    "path": "D:\\XilinxProjects\\project_3\\scripts\\check_hop_v3_current.tcl",
+    "sha256": "93f26b8f1332a1bf4dbb89f08b8c2090d42a13b7be4bffc14cf147fda85c6cfa",
+    "read_only_static_check": true,
+    "test": {
+      "exit_code": 0,
+      "pass_marker": true,
+      "out": "D:\\XilinxProjects\\project_3\\reports\\hop_v3_integration_20261125\\checker_api_215540",
+      "scope": "Real Vivado synthetic module-refresh regression plus exact checker helper procedures; actual PVHop check pending user GUI"
+    },
+    "actual_PVHop_result": "PENDING_USER_GUI"
+  }
+}

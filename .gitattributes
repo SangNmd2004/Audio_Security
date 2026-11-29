@@ -1,0 +1,4 @@
+# Preserve exact bytes of sealed measurements and source snapshots.
+/reports/** -text
+/docs/results/** -text
+/research/** -text

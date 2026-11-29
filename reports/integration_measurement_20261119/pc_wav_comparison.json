@@ -1,0 +1,329 @@
+{
+  "status": "ALL_PCM_PASS",
+  "files": [
+    {
+      "file": "AR0028.WAV",
+      "mode": "baseline",
+      "index": "1",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0029.WAV",
+      "mode": "rekey",
+      "index": "2",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0030.WAV",
+      "mode": "baseline",
+      "index": "3",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0031.WAV",
+      "mode": "rekey",
+      "index": "4",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0032.WAV",
+      "mode": "baseline",
+      "index": "5",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0033.WAV",
+      "mode": "rekey",
+      "index": "6",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0034.WAV",
+      "mode": "baseline",
+      "index": "7",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0035.WAV",
+      "mode": "rekey",
+      "index": "8",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0036.WAV",
+      "mode": "baseline",
+      "index": "9",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0037.WAV",
+      "mode": "rekey",
+      "index": "10",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0038.WAV",
+      "mode": "baseline",
+      "index": "11",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0039.WAV",
+      "mode": "rekey",
+      "index": "12",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0040.WAV",
+      "mode": "baseline",
+      "index": "13",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0041.WAV",
+      "mode": "rekey",
+      "index": "14",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0042.WAV",
+      "mode": "baseline",
+      "index": "15",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0043.WAV",
+      "mode": "rekey",
+      "index": "16",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0044.WAV",
+      "mode": "baseline",
+      "index": "17",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0045.WAV",
+      "mode": "rekey",
+      "index": "18",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0046.WAV",
+      "mode": "baseline",
+      "index": "19",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0047.WAV",
+      "mode": "rekey",
+      "index": "20",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0048.WAV",
+      "mode": "baseline",
+      "index": "21",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0049.WAV",
+      "mode": "rekey",
+      "index": "22",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0050.WAV",
+      "mode": "baseline",
+      "index": "23",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0051.WAV",
+      "mode": "rekey",
+      "index": "24",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0052.WAV",
+      "mode": "baseline",
+      "index": "25",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0053.WAV",
+      "mode": "rekey",
+      "index": "26",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0054.WAV",
+      "mode": "baseline",
+      "index": "27",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0055.WAV",
+      "mode": "rekey",
+      "index": "28",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0056.WAV",
+      "mode": "baseline",
+      "index": "29",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0057.WAV",
+      "mode": "rekey",
+      "index": "30",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0026.WAV",
+      "mode": "prior_hardened",
+      "index": "prior",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0027.WAV",
+      "mode": "prior_hardened",
+      "index": "prior",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "output_crc32": "8c2eec53",
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    }
+  ],
+  "samples_per_file": 1248533,
+  "all_equal_to_same_model": true,
+  "source_sha256": "88638e63464f47b57ab3af6f54f105302e122eac484892872ea6f32fb81f1c99",
+  "card_access": "read-only; files copied to local evidence directory"
+}

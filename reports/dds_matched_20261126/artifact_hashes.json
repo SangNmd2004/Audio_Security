@@ -1,0 +1,19 @@
+{
+  "research/dds_matched/test_equal.py": "9cdebf3e01d585deaec78417283b6afe003ea631f71ad181e0115bde7df9c293",
+  "research/dds_matched/matched_harness.v": "cc57ce7f1dea5727c95978b19728c208f51aee571435df47b938db1bcbfeb6c8",
+  "research/dds_matched/build_manually.tcl": "2272c3786fcb20133c8dfe97d1a9290abfd2a2e683ce44219c99b53c3e2bc346",
+  "research/dds_matched/prepare_board.tcl": "1b0cc57fc4c368311ac9b441237eb7d746f0add43dc1045a9a7146f318f05a44",
+  "research/dds_matched/prepare_sim.tcl": "f64c9220cbdd10a8abc69326bdc34b2c4bd653686a3ba08735920177d96b2f4b",
+  "research/paper_bpsk/beritelli_bpsk.v": "8de7b0bc20640071fe5cfb99a358f9daddae462647ca0c42bed8e5bd0076c531",
+  "research/paper_bpsk/reference.py": "7cb99205745f623ca4d4e7e3109d17971ac46560005a8ef30e760437c3e65791",
+  "reports/dds_matched_20261126/board_configuration.tsv": "7cbcecf8a121e047c0e4190a69243fa8f31ff018da105c75815b80a3ab03b550",
+  "reports/dds_matched_20261126/board_project_ready.txt": "39c43a6c95f282d6337eed3bee50613f25106c12aa27e47585eaf74379cd8cad",
+  "reports/dds_matched_20261126/contract.json": "f1bd1bf27ea17ebe983ffc434ce5672919bee5a454fb2026a233a28c9a0314c3",
+  "reports/dds_matched_20261126/HANDOFF.md": "512c550add34fd0c8b7c381a14f2206fa5981f1259a25b8cd4ea406f6090b3f3",
+  "reports/dds_matched_20261126/matched_ip_configuration.tsv": "b7c407bc0106221f1d0f9a8283d5a079af0f6f6924c82248b078ea8001a7b003",
+  "reports/dds_matched_20261126/reconstruction_contract.json": "9dd8b197f7d0ffb169221040c8cc408167493d2ff1b2ffa887a916119907331b",
+  "reports/dds_matched_20261126/samples.hex": "293b5b9910d5dda00569acf251bd038b1316d6917b6d690e1dae9c3259104e95",
+  "reports/dds_matched_20261126/simulation_result.json": "603792a48ef24dcdca1ae290442ee249cc8afad80c83f1e302231659c2006f46",
+  "reports/dds_matched_20261126/sine10.mem": "0c3ee3e5a2ff2024d8e40340c864a3102f81442163215e9450ee6b493f573c32",
+  "reports/dds_matched_20261126/tb_equal.sv": "e1004e837cac47d508ff72d7586a6b4cd3c7fdb45fc8e704a11d2d5221564620"
+}

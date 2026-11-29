@@ -3,12 +3,19 @@
 #include "ff.h"
 #include "xil_cache.h"
 #include "xparameters.h"
+#include "sleep.h"
+#include "api.h"
+
 // Define Hardware Base Addresses (Phải khớp với cấu hình AXI Crossbar trong dut_top.v)
 #define DMA_BASE_ADDR        0x40000000
 #define ADPCM_EN_BASE_ADDR   0x40010000
 #define AES_EN_BASE_ADDR     0x40020000
 #define AES_DE_BASE_ADDR     0x40030000
 #define ADPCM_DE_BASE_ADDR   0x40040000
+
+// ĐỊA CHỈ AXI CỦA FREQ_SWEEPER (Bạn hãy kiểm tra trong file xparameters.h
+// của Vitis xem Vivado đã cấp địa chỉ nào cho nó. Thường là 0x43C00000)
+#define FREQ_SWEEPER_BASE_ADDR 0x43C00000
 
 // DMA Register Offsets (Tương thích với Xilinx AXI DMA Simple Mode)
 #define MM2S_DMACR      (DMA_BASE_ADDR + 0x00)
@@ -37,59 +44,93 @@ uint8_t *TxBufferPtr = (uint8_t *)TX_BUFFER_BASE;
 uint8_t *RxBufferPtr = (uint8_t *)RX_BUFFER_BASE;
 uint32_t *TxDmaBuffer = (uint32_t *)TX_DMA_BUFFER_BASE;
 uint32_t *RxDmaBuffer = (uint32_t *)RX_DMA_BUFFER_BASE;
+
+// Prototypes
+int init_dma(void);
+uint32_t calc_ftw(uint32_t freq_hz);
+
+// Hàm tính FTW
+uint32_t calc_ftw(uint32_t freq_hz) {
+    return (uint32_t)(((unsigned long long)freq_hz * 4294967296ULL) / 200000000);
+}
+
+// --- DỮ LIỆU ẢO ĐỂ LỪA BỘ MIXER ---
+#define FAKE_SAMPLES 1024
+int32_t fake_audio[FAKE_SAMPLES];
+
+void pump_fake_audio_for_ila() {
+    printf(">> Dang bom am thanh ao bang DMA de soi ILA (Khoang vai giay)...\r\n");
+    for(int i = 0; i < FAKE_SAMPLES; i++) {
+        fake_audio[i] = 10000; 
+    }
+    Xil_DCacheFlushRange((UINTPTR)fake_audio, FAKE_SAMPLES * sizeof(int32_t));
+
+    for(int k = 0; k < 1000; k++) {
+        init_dma();
+        
+        // Cấu hình AES và ADPCM (Bắt buộc để thông đường ống)
+        for (int i = 0; i < 4; i++) {
+            HW_WRITE(AES_EN_BASE_ADDR + (i * 4), 0x12345678);
+            HW_WRITE(AES_DE_BASE_ADDR + (i * 4), 0x12345678);
+        }
+        HW_WRITE(ADPCM_DE_BASE_ADDR + 0x08, FAKE_SAMPLES);
+        
+        // Mở van cống xả (S2MM) để dữ liệu có chỗ thoát, không bị kẹt
+        HW_WRITE(S2MM_DA, (uint32_t)RxDmaBuffer);
+        HW_WRITE(S2MM_LENGTH, FAKE_SAMPLES * sizeof(int32_t));
+        
+        // Bơm nước vào (MM2S)
+        HW_WRITE(MM2S_SA, (uint32_t)fake_audio);
+        HW_WRITE(MM2S_LENGTH, FAKE_SAMPLES * sizeof(int32_t));
+        
+        int timeout = 2000000;
+        while (!(HW_READ(MM2S_DMASR) & 0x00000002) && timeout > 0) { timeout--; }
+        if (timeout <= 0) {
+            printf(">> [CANH BAO]: Cap AXI-Stream bi ket (Khong co TREADY)!\r\n");
+            break;
+        }
+    }
+    printf(">> Da bom xong! Moi ban chon chuc nang tiep theo.\r\n");
+}
 #define MAX_FILE_SIZE       (16 * 1024 * 1024)
 
-#define PIPELINE_LATENCY_BYTES 64 
+#define PIPELINE_LATENCY_BYTES 64
 #define AES_KEY_SIZE 16
 
 static FATFS fatfs;
+extern char inbyte(void); // Hàm chặn lấy ký tự từ bàn phím qua UART
 
 //---------------------------------------------------------
-// DMA Controller (Bare-metal for Gowin/RISC-V)
+// DMA Controller
 //---------------------------------------------------------
 int init_dma() {
-    // Soft-Reset DMA channels
-    HW_WRITE(MM2S_DMACR, 0x00000004); 
-    HW_WRITE(S2MM_DMACR, 0x00000004); 
-
-    // Wait for reset to finish (bit 2 clears to 0)
+    HW_WRITE(MM2S_DMACR, 0x00000004);
+    HW_WRITE(S2MM_DMACR, 0x00000004);
     while (HW_READ(MM2S_DMACR) & 0x00000004);
     while (HW_READ(S2MM_DMACR) & 0x00000004);
-
-    // Xóa các cờ ngắt cũ (ghi 1 để xóa) trước khi bắt đầu
-    HW_WRITE(MM2S_DMASR, 0x00007000); 
+    HW_WRITE(MM2S_DMASR, 0x00007000);
     HW_WRITE(S2MM_DMASR, 0x00007000);
-
-    // Bật DMA (Run/Stop = 1), Tắt ngắt (Interrupts = 0)
-    HW_WRITE(MM2S_DMACR, 0x00000001); 
-    HW_WRITE(S2MM_DMACR, 0x00000001); 
-
+    HW_WRITE(MM2S_DMACR, 0x00000001);
+    HW_WRITE(S2MM_DMACR, 0x00000001);
     return 0;
 }
 
 int wait_for_dma_transfer(const char* name) {
     int timeout = 20000000;
-
-    // Chờ cờ IOC_Irq (Interrupt on Complete) - Bit 12
-    // Cờ này chỉ bật lên = 1 khi DMA đã THỰC SỰ CHUYỂN XONG DỮ LIỆU.
-    // Điều này an toàn tuyệt đối so với việc check bit Idle.
     while (!(HW_READ(S2MM_DMASR) & 0x00001000) && timeout > 0) timeout--;
-
     if (timeout <= 0) {
-        printf("LỖI: %s S2MM DMA Timeout / Bị treo!\r\n", name);
+        printf("LỖI: %s S2MM DMA Timeout!\r\n", name);
         printf("Trạng thái MM2S_SR: 0x%08x\r\n", HW_READ(MM2S_DMASR));
         printf("Trạng thái S2MM_SR: 0x%08x\r\n", HW_READ(S2MM_DMASR));
-        printf("Số byte S2MM thực tế nhận được: %d bytes\r\n", HW_READ(S2MM_LENGTH));
+        printf("S2MM yêu cầu nhận: %d bytes\r\n", HW_READ(DMA_BASE_ADDR + 0x58)); // S2MM_LENGTH
         return -1;
     }
     return 0;
 }
 
-// Hàm parse WAV header động
 int parse_wav_header(uint8_t *buffer, uint32_t max_size, uint32_t *data_offset, uint32_t *data_size) {
     if (buffer[0] != 'R' || buffer[1] != 'I' || buffer[2] != 'F' || buffer[3] != 'F') return -1;
     if (buffer[8] != 'W' || buffer[9] != 'A' || buffer[10] != 'V' || buffer[11] != 'E') return -1;
-
     uint32_t offset = 12;
     while (offset < max_size - 8) {
         uint32_t chunk_size = (buffer[offset+7] << 24) | (buffer[offset+6] << 16) | (buffer[offset+5] << 8) | buffer[offset+4];
@@ -100,201 +141,240 @@ int parse_wav_header(uint8_t *buffer, uint32_t max_size, uint32_t *data_offset, 
         }
         offset += 8 + chunk_size;
     }
-    return -1; 
-}
-
-// Hàm nạp AES key từ SD card
-int load_aes_key_from_sd(uint32_t *key_buffer) {
-    FIL fil;
-    FRESULT f_res;
-    UINT bytes_read;
-    f_res = f_open(&fil, "aes_key.bin", FA_READ);
-    if (f_res == FR_OK) {
-        f_res = f_read(&fil, key_buffer, AES_KEY_SIZE, &bytes_read);
-        f_close(&fil);
-        if (f_res == FR_OK && bytes_read == AES_KEY_SIZE) {
-            printf("Đã nạp khóa AES từ aes_key.bin thành công.\r\n");
-            return 0;
-        }
-    }
-    printf("CẢNH BÁO: Không thể đọc khóa. Sử dụng khóa mặc định!\r\n");
-    key_buffer[0] = 0x12345678;
-    key_buffer[1] = 0x12345678;
-    key_buffer[2] = 0x12345678;
-    key_buffer[3] = 0x12345678;
     return -1;
 }
 
-// Flush cache (Removed empty gowin_dcache_flush, using Xilinx API inline instead)
+//---------------------------------------------------------
+// ML-KEM-768 & HITLESS REKEYING LOGIC
+//---------------------------------------------------------
+uint32_t current_epoch = 0;
 
-int main() {
-    FIL fil_in;
-    FRESULT f_res;
-    UINT bytes_read;
-
-    printf("\r\n--- Bắt đầu chạy Audio Pipeline trên Gowin RISC-V ---\r\n");
-
-    if (init_dma() != 0) {
-        printf("Lỗi: Không thể khởi tạo DMA\r\n");
-        return -1;
+void setup_mlkem_and_trigger_fpga() {
+    static uint8_t pk[PQCLEAN_MLKEM768_CLEAN_CRYPTO_PUBLICKEYBYTES] __attribute__((aligned(32)));
+    static uint8_t sk[PQCLEAN_MLKEM768_CLEAN_CRYPTO_SECRETKEYBYTES] __attribute__((aligned(32)));
+    static uint8_t ct[PQCLEAN_MLKEM768_CLEAN_CRYPTO_CIPHERTEXTBYTES] __attribute__((aligned(32)));
+    static uint8_t shared_secret_tx[PQCLEAN_MLKEM768_CLEAN_CRYPTO_BYTES] __attribute__((aligned(32)));
+    static uint8_t shared_secret_rx[PQCLEAN_MLKEM768_CLEAN_CRYPTO_BYTES] __attribute__((aligned(32)));
+    uint32_t k_hop[4];
+    uint32_t k_enc[4];
+    
+    printf("\r\n[ML-KEM] Sinh khoa va dong goi Shared Secret...\r\n");
+    PQCLEAN_MLKEM768_CLEAN_crypto_kem_keypair(pk, sk);
+    PQCLEAN_MLKEM768_CLEAN_crypto_kem_enc(ct, shared_secret_tx, pk);
+    PQCLEAN_MLKEM768_CLEAN_crypto_kem_dec(shared_secret_rx, ct, sk);
+    
+    // KDF Đơn giản
+    memcpy((uint8_t*)k_hop, shared_secret_tx, 16);
+    memcpy((uint8_t*)k_enc, shared_secret_tx + 16, 16);
+    
+    // Ghi khóa vào PENDING_KEY (AES TX và RX)
+    for (int i = 0; i < 4; i++) {
+        HW_WRITE(AES_EN_BASE_ADDR + 0x10 + (i * 4), k_hop[i]);
+        HW_WRITE(AES_DE_BASE_ADDR + 0x10 + (i * 4), k_hop[i]);
     }
-    printf("Khởi tạo DMA thành công!\r\n");
+    
+    // Đảo Epoch
+    current_epoch = (current_epoch == 0) ? 1 : 0;
+    HW_WRITE(AES_EN_BASE_ADDR + 0x20, current_epoch);
+    HW_WRITE(AES_DE_BASE_ADDR + 0x20, current_epoch);
+    
+    printf("[AXI] Pushed new key. Epoch = %d.\r\n", (int)current_epoch);
+}
 
+//---------------------------------------------------------
+// Khối xử lý thẻ SD cũ của bạn (Gói gọn vào 1 hàm)
+//---------------------------------------------------------
+int run_audio_pipeline() {
+    FIL fil_in; FRESULT f_res; UINT bytes_read;
+    printf("\r\n--- Bắt đầu chạy Audio Pipeline (AES + ADPCM) ---\r\n");
+
+    if (init_dma() != 0) return -1;
     f_res = f_mount(&fatfs, "0:/", 1);
-    if (f_res != FR_OK) {
-        printf("Lỗi: Không thể mount thẻ SD (Mã lỗi: %d)\r\n", f_res);
-        return -1;
-    }
-    printf("Mount thẻ SD thành công!\r\n");
-
+    if (f_res != FR_OK) { printf("Lỗi mount SD\r\n"); return -1; }
     f_res = f_open(&fil_in, "input.wav", FA_READ);
-    if (f_res != FR_OK) {
-        printf("Lỗi: Không thể mở file input.wav (Mã lỗi: %d)\r\n", f_res);
-        return -1;
-    }
+    if (f_res != FR_OK) { printf("Lỗi mở input.wav\r\n"); return -1; }
 
-    f_res = f_read(&fil_in, TxBufferPtr, MAX_FILE_SIZE, &bytes_read);
-    if (f_res != FR_OK) {
-        printf("Lỗi: Không thể đọc file input.wav\r\n");
-        f_close(&fil_in);
-        return -1;
-    }
-    printf("Đọc thành công %d bytes từ file input.wav\r\n", bytes_read);
+    f_read(&fil_in, TxBufferPtr, MAX_FILE_SIZE, &bytes_read);
     f_close(&fil_in);
 
     uint32_t wav_data_offset = 44;
     uint32_t wav_data_size = bytes_read > 44 ? bytes_read - 44 : 0;
-    uint16_t num_channels = *(uint16_t *)(TxBufferPtr + 22); // Lấy số kênh từ header
-    
-    if (parse_wav_header(TxBufferPtr, bytes_read, &wav_data_offset, &wav_data_size) == 0) {
-        printf("Tìm thấy Audio Data ở offset %d, kích thước %d bytes\r\n", wav_data_offset, wav_data_size);
-    } else {
-        printf("CẢNH BÁO: Không thể phân tích WAV header, dùng cấu hình mặc định (44 bytes).\r\n");
-    }
+    uint16_t num_channels = *(uint16_t *)(TxBufferPtr + 22);
 
-    if (wav_data_offset + wav_data_size > bytes_read) {
-         wav_data_size = bytes_read - wav_data_offset;
-    }
+    parse_wav_header(TxBufferPtr, bytes_read, &wav_data_offset, &wav_data_size);
+    if (wav_data_offset + wav_data_size > bytes_read) wav_data_size = bytes_read - wav_data_offset;
 
-    // TÍNH TOÁN LẠI SỐ MẪU VÀ CHUYỂN ĐỔI 16-BIT SANG 32-BIT CHO DMA
-    uint32_t num_samples = wav_data_size / 2; // Số lượng mẫu 16-bit
-    if (num_channels == 2) {
-        num_samples = num_samples / 2; // Chỉ lấy số mẫu của kênh Left
-    }
+    uint32_t num_samples = wav_data_size / 2;
+    if (num_channels == 2) num_samples = num_samples / 2;
     
-    // Padding để chia hết cho block AES (16 bytes = 4 words)
-    uint32_t padded_samples = ((num_samples + 3) / 4) * 4;
-    
-    // Thêm các Word rỗng để đẩy hết dữ liệu còn kẹt trong Pipeline ra ngoài
-    // Pipeline AES + ADPCM có độ trễ lớn, ta nhồi thêm 1024 words để chắc chắn đẩy hết data ra
-    uint32_t latency_words = 1024; 
-    uint32_t tx_dma_words = padded_samples + latency_words;
-    
+    // Sửa lỗi TIMEOUT triệt để:
+    // ADPCM Encoder nén 8 mẫu thành 1 word.
+    // Lõi AES cần ĐÚNG 32 words để đóng thành 1 block.
+    // Vậy đầu vào của ADPCM phải là bội số của 8 * 32 = 256 mẫu!
+    // Nếu không, AES sẽ bị lẻ block và giữ lại không xuất ra -> S2MM chờ mãi mãi -> TIMEOUT.
+    uint32_t padded_samples = ((num_samples + 255) / 256) * 256;
+    uint32_t tx_dma_words = padded_samples + 1024; // 1024 là latency
+    // rx_transfer_bytes là tổng số byte S2MM cần nhận (1 word PCM = 4 byte)
+    // Kích thước này phải bằng đúng kích thước dữ liệu giải nén từ ADPCM Decoder
+    uint32_t rx_transfer_bytes = padded_samples * 4;
+
     int16_t *pcm_data = (int16_t *)(TxBufferPtr + wav_data_offset);
 
     for (uint32_t i = 0; i < num_samples; i++) {
-        // Khối ADPCM Encoder (Matlab HDL Coder) khai báo đầu vào là sfix32_En20 ([-1.0, 1.0]).
-        // 1.0 = 2^20 (1048576). Giá trị lớn nhất của 16-bit PCM là 32767.
-        // Để 32767 map đúng thành 1.0 (1048576), ta phải nhân với 32 (dịch trái 5 bit).
         int16_t sample = (num_channels == 2) ? pcm_data[i * 2] : pcm_data[i];
-        TxDmaBuffer[i] = (uint32_t)(((int32_t)sample) << 5); 
+        // Bắt buộc phải có << 5 ở đây! 
+        // Vì khối ADPCM (Matlab HDL Coder) khai báo là sfix32_En20, nó cần << 5 để chuẩn hóa.
+        TxDmaBuffer[i] = (uint32_t)(((int32_t)sample) << 5);
     }
-    for (uint32_t i = num_samples; i < tx_dma_words; i++) {
-        TxDmaBuffer[i] = 0;
-    }
+    for (uint32_t i = num_samples; i < tx_dma_words; i++) TxDmaBuffer[i] = 0;
 
-    uint32_t tx_transfer_bytes = tx_dma_words * 4; // Kích thước gửi qua DMA
-    uint32_t rx_transfer_bytes = padded_samples * 4; // Kích thước nhận qua DMA
+    uint32_t tx_transfer_bytes = tx_dma_words * 4;
 
-    // Đẩy dữ liệu âm thanh từ Cache xuống DDR RAM thực tế để DMA có thể đọc
     Xil_DCacheFlushRange((INTPTR)TxDmaBuffer, tx_transfer_bytes);
 
-    printf("Khởi tạo cấu hình Hardware IPs...\r\n");
-    // Nạp Khóa AES
-    uint32_t aes_key[4];
-    load_aes_key_from_sd(aes_key);
-    for (int i = 0; i < 4; i++) {
-        HW_WRITE(AES_EN_BASE_ADDR + (i * 4), aes_key[i]); // Encrypt
-        HW_WRITE(AES_DE_BASE_ADDR + (i * 4), aes_key[i]); // Decrypt
-    }
-
-    // Cấu hình kích thước gói (Packet Size) cho khối ADPCM Decoder
-    // Đơn vị đếm là WORD (32-bit), số word đầu ra của Decoder ta chỉ cần chính xác padded_samples
-    HW_WRITE(ADPCM_DE_BASE_ADDR + 0x08, padded_samples);
+    // KỊCH BẢN 1: Nạp khóa Lượng tử lần đầu tiên trước khi truyền Audio
+    printf(">> Khoi tao ML-KEM va nap khoa lan 1...\r\n");
+    setup_mlkem_and_trigger_fpga();
     
-    printf("Bắt đầu kích hoạt DMA...\r\n");
-    // S2MM (Nhận - Địa chỉ đích)
+    // Nạp số mẫu cho ADPCM Decoder
+    HW_WRITE(ADPCM_DE_BASE_ADDR + 0x08, padded_samples);
+
     HW_WRITE(S2MM_DA, (uint32_t)RxDmaBuffer);
     HW_WRITE(S2MM_LENGTH, rx_transfer_bytes);
-
-    // MM2S (Truyền - Địa chỉ nguồn)
     HW_WRITE(MM2S_SA, (uint32_t)TxDmaBuffer);
     HW_WRITE(MM2S_LENGTH, tx_transfer_bytes);
 
-    if (wait_for_dma_transfer("Xử lý Audio") != 0) {
-        return -1;
-    }
-    printf("DMA nhận dữ liệu hoàn tất!\r\n");
+    // --- TEST SEAMLESS REKEYING ---
+    // MÌNH TẠM TẮT ĐỔI KHÓA GIỮA CHỪNG ĐỂ CHỨNG MINH 1 ĐIỀU QUAN TRỌNG:
+    // Nếu chạy qua đoạn này mà KHÔNG LỖI, tức là lõi ADPCM của Simulink đã làm rơi (drop)
+    // dữ liệu khi AES tạm dừng 13 chu kỳ để đổi khóa!
+    printf("\r\n=========================================\r\n");
+    printf(">> TEST DMA TRUYỀN THẲNG (KHÔNG ĐỔI KHÓA GIỮA CHỪNG)\r\n");
+    printf(">> DMA dang truyen Audio toc do cao...\r\n");
+    // setup_mlkem_and_trigger_fpga(); // Đổi khóa giữa chừng! TẠM TẮT
+    printf("=========================================\r\n\r\n");
 
-    // Hủy Cache cũ của vùng nhớ Rx
+    // Bây giờ mới đứng chờ DMA xong nốt
+    if (wait_for_dma_transfer("Xử lý Audio") != 0) return -1;
+
     Xil_DCacheInvalidateRange((INTPTR)RxDmaBuffer, rx_transfer_bytes);
 
-    // CHUYỂN ĐỔI TỪ SFIX32_EN20 CỦA HARDWARE VỀ LẠI 16-BIT PCM
     int16_t *pcm_out = (int16_t *)(RxBufferPtr + wav_data_offset);
-    
-    printf("--- CHẨN ĐOÁN DỮ LIỆU DMA (10 mẫu đầu) ---\r\n");
-    for (int k = 0; k < 10; k++) {
-        printf("Mẫu %d: TX = 0x%08X, RX = 0x%08X\r\n", k, TxDmaBuffer[k], RxDmaBuffer[k]);
-    }
-    printf("-----------------------------------------\r\n");
-
     for (uint32_t i = 0; i < num_samples; i++) {
-        // Hardware xuất ra định dạng sfix32_En20 mang biên độ [-1.0, 1.0] (tương đương [-2^20, 2^20])
-        // Ta cần chia lại cho 32 (Dịch phải 5 bit) để đưa về scale của 16-bit PCM ([-32768, 32767])
         int32_t raw_val = (int32_t)RxDmaBuffer[i];
-        int32_t pcm_val = raw_val >> 5;
-        
-        // Cắt giá trị (Clipping) để chống tràn số nếu có nhiễu vượt biên
+        // Bộ lọc FIR mới (Thiết kế bởi MATLAB) có tổng hệ số 32767.
+        // Tỷ lệ suy hao của khối FIR là: 32767 / 262144 = 1/8. 
+        // Để trả về biên độ gốc, ta chỉ việc nhân 8 (cực kỳ tròn và hoàn hảo!)
+        int32_t pcm_val = raw_val * 8;
         if (pcm_val > 32767) pcm_val = 32767;
         if (pcm_val < -32768) pcm_val = -32768;
-        
+
         if (num_channels == 2) {
-            pcm_out[i * 2] = (int16_t)pcm_val;      // Ghi Left
-            pcm_out[i * 2 + 1] = (int16_t)pcm_val;  // Ghi Right (Mix mono vào cả 2 tai)
+            pcm_out[i * 2] = (int16_t)pcm_val;
+            pcm_out[i * 2 + 1] = (int16_t)pcm_val;
         } else {
             pcm_out[i] = (int16_t)pcm_val;
         }
     }
-    
-    // Copy lại WAV Header vì RxBufferPtr có thể bị ghi đè hoặc chưa có
-    for (uint32_t i = 0; i < wav_data_offset; i++) {
-        RxBufferPtr[i] = TxBufferPtr[i];
-    }
 
-    // Mở file output.wav để ghi
+    for (uint32_t i = 0; i < wav_data_offset; i++) RxBufferPtr[i] = TxBufferPtr[i];
+
     FIL fil_out;
     f_res = f_open(&fil_out, "0:/output.wav", FA_WRITE | FA_CREATE_ALWAYS);
-    if (f_res != FR_OK) {
-        printf("LỖI: Không thể tạo file output.wav\r\n");
-        return -1;
-    }
-
+    if (f_res != FR_OK) return -1;
     uint32_t out_size = wav_data_offset + (num_samples * (num_channels == 2 ? 4 : 2));
-
-    // BẮT BUỘC: Flush vùng nhớ RxBufferPtr từ Cache xuống RAM
-    // Vì thư viện xilffs trên Zynq sử dụng SDIO DMA để ghi thẻ SD!
-    // Nếu không Flush, SD DMA sẽ đọc dữ liệu rác (toàn số 0) từ RAM vật lý thay vì Cache.
     Xil_DCacheFlushRange((INTPTR)RxBufferPtr, out_size);
 
     uint32_t bytes_written;
-    f_res = f_write(&fil_out, RxBufferPtr, out_size, &bytes_written);
-    if (f_res != FR_OK || bytes_written != out_size) {
-        printf("Lỗi: Ghi file output.wav (Ghi được %d/%d bytes)\r\n", bytes_written, out_size);
-    } else {
-        printf("Ghi thành công %d bytes ra file output.wav\r\n", bytes_written);
-    }
+    f_write(&fil_out, RxBufferPtr, out_size, &bytes_written);
     f_close(&fil_out);
+    printf("Hoàn thành! Ghi file output.wav thành công.\r\n");
+    return 0;
+}
 
-    printf("--- Hoàn thành chương trình ---\r\n");
+//---------------------------------------------------------
+// Hàm Cấu hình Tần Số Nhảy (Từ Menu UART)
+//---------------------------------------------------------
+void configure_sweeper(uint32_t start_hz, uint32_t stop_hz, uint32_t step_hz, uint32_t dwell_time) {
+    // CHUYỂN ĐỔI HERTZ SANG TUNING WORD (FTW) CHO DDS
+    uint32_t start_ftw = calc_ftw(start_hz);
+    uint32_t stop_ftw = calc_ftw(stop_hz);
+    uint32_t step_ftw = calc_ftw(step_hz);
+
+    uint32_t length_ftw = stop_ftw - start_ftw;
+    uint32_t numb = length_ftw / step_ftw;
+
+    printf("\r\n[FREQ] Cấu hình quét: %u Hz -> %u Hz (Buoc: %u Hz)\r\n", start_hz, stop_hz, step_hz);
+
+    // Bắn lệnh Tuning Word xuống thanh ghi AXI
+    HW_WRITE(FREQ_SWEEPER_BASE_ADDR + 0x04, start_ftw);   // slv_reg1: Center init
+    HW_WRITE(FREQ_SWEEPER_BASE_ADDR + 0x08, start_ftw);   // slv_reg2: Start
+    HW_WRITE(FREQ_SWEEPER_BASE_ADDR + 0x0C, stop_ftw);    // slv_reg3: Stop
+    HW_WRITE(FREQ_SWEEPER_BASE_ADDR + 0x10, length_ftw);  // slv_reg4: Length
+    HW_WRITE(FREQ_SWEEPER_BASE_ADDR + 0x14, step_ftw);    // slv_reg5: Step
+    HW_WRITE(FREQ_SWEEPER_BASE_ADDR + 0x18, numb);        // slv_reg6: Numb_step
+    HW_WRITE(FREQ_SWEEPER_BASE_ADDR + 0x1C, dwell_time);  // slv_reg7: Time Dwell
+
+    // Bật mạch (Enable = 1, Start = 0)
+    HW_WRITE(FREQ_SWEEPER_BASE_ADDR + 0x00, 0x01);
+    usleep(100);
+    // Kích hoạt FSM đẩy cấu hình vào BRAM (Start = 1)
+    HW_WRITE(FREQ_SWEEPER_BASE_ADDR + 0x00, 0x03);
+    usleep(100);
+    // Nhả chốt (Start = 0), Sweep Engine dưới FPGA tự động chạy vòng lặp
+    HW_WRITE(FREQ_SWEEPER_BASE_ADDR + 0x00, 0x01);
+
+    printf("=> Mạch phần cứng đã bắt đầu nhảy tần tự động!\r\n");
+}
+
+//---------------------------------------------------------
+// MAIN LOP - INTERACTIVE MENU
+//---------------------------------------------------------
+int main() {
+    char user_input;
+
+    // Tạm dừng 1 chút để Terminal kịp kết nối
+    usleep(500000);
+
+    while(1) {
+        printf("\r\n==============================================\r\n");
+        printf(" HỆ THỐNG TRUYỀN TIN BẢO MẬT & NHẢY TẦN (DUC)\r\n");
+        printf("==============================================\r\n");
+        printf(" 1. Quet Bang Hep      (10MHz - 30MHz)\r\n");
+        printf(" 2. Quet Bang Trung    (30MHz - 80MHz)\r\n");
+        printf(" 3. Quet Bang Rong     (80MHz - 120MHz)\r\n");
+        printf(" 4. Quet Toan Bang     (10MHz - 150MHz)\r\n");
+        printf(" 5. Ma Hoa Audio Tu The SD (AES+ADPCM)\r\n");
+        printf("==============================================\r\n");
+        printf(" Mời bạn bấm phím (1-5) tren ban phim: ");
+
+        // Đọc 1 ký tự từ JTAG Terminal (Bỏ qua Enter/Xuống dòng)
+        do {
+            user_input = inbyte();
+        } while (user_input == '\r' || user_input == '\n');
+
+        printf("%c\r\n", user_input); // Echo lại cho người dùng thấy
+
+        // Tham số dwell_time = 50,000 (tức là nán lại 1ms ở mỗi tần số với clock 50MHz)
+        if (user_input == '1') {
+            configure_sweeper(10000000, 30000000, 1000000, 50000);
+        }
+        else if (user_input == '2') {
+            configure_sweeper(30000000, 80000000, 2000000, 50000);
+        }
+        else if (user_input == '3') {
+            configure_sweeper(80000000, 120000000, 2000000, 50000);
+        }
+        else if (user_input == '4') {
+            configure_sweeper(10000000, 150000000, 5000000, 10000);
+        }
+        else if (user_input == '5') {
+            run_audio_pipeline();
+        }
+        else {
+            printf("Lua chon khong hop le. Vui long bam tu 1 den 5!\r\n");
+        }
+    }
+
     return 0;
 }

@@ -1,0 +1,34 @@
+{
+  "status": "FROZEN_BEFORE_HARDWARE_CAPTURE",
+  "phase_bits": 10,
+  "output_bits": 10,
+  "SEL": 0,
+  "clock_nominal_Hz": 200000000,
+  "sequence": [
+    "sweep_a",
+    "tone53_a",
+    "tone73_a",
+    "tone151_a",
+    "sweep_b",
+    "tone53_b",
+    "tone73_b",
+    "tone151_b"
+  ],
+  "data_pairs_each": 4096,
+  "expected_total_pairs": 32768,
+  "FFT_samples_each": 4096,
+  "sweep_mode": 3,
+  "phase_lag_tags_locked_from_simulation": 1,
+  "RMS_tolerance": 0.006,
+  "gain_bounds": [
+    507,
+    513
+  ],
+  "abs_DC_max": 2,
+  "vendor_golden_sha256": "610d6677dd61e92b06f7dee121e989e198405ea7fed0159fdffaf1fb45dfe2f5",
+  "bit_sha256": "c93dddce4187fd02503a2f784f75a53a97a8019a7e6ced83f0ceb0f486992da2",
+  "sweep_and_tones": "All records checked; exact trigger on mode/TW/counter; no post-hoc trimming or alignment search",
+  "stop_policy": "Keep every raw capture; stop at first mismatch; restore production if safe",
+  "scope": "Digital DDS only. Signedness, LUT rounding, phase-output interfaces and pipeline remain implementation differences despite matched P/W.",
+  "charts": "Collect and validate numbers first; no new data charts generated in this stage."
+}

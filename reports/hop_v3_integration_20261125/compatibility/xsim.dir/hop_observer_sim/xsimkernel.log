@@ -1,0 +1,7 @@
+Running: xsim.dir/hop_observer_sim/xsimk.exe -runall -simmode gui -wdb hop_observer_sim.wdb -simrunnum 0 -socket 59974
+Design successfully loaded
+Design Loading Memory Usage: 8936 KB (Peak: 8936 KB)
+Design Loading CPU Usage: 15 ms
+Simulation completed
+Simulation Memory Usage: 9484 KB (Peak: 9484 KB)
+Simulation CPU Usage: 811 ms

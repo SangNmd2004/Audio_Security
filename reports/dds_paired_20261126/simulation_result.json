@@ -1,0 +1,21 @@
+{
+  "status": "REAL_IP_PAIRED_SIM_PASS",
+  "board": false,
+  "samples": 244934,
+  "common_clock_Hz": 200000000,
+  "common_input": "SEL0; TW28=TW10<<18; same stimulus each sample clock",
+  "TW_covered": 1024,
+  "paper_sample_mismatches": 0,
+  "DDS_phase_lag_samples": 7,
+  "DDS_sine_lag_samples": 7,
+  "lag_definition": "Output tagged n compared with closed-form phase(n-lag); simulation, not full-link latency",
+  "DDS_gain": 2045.991000072643,
+  "DDS_DC": 0.002179620332246546,
+  "DDS_normalized_RMS_error": 0.0005610420114741729,
+  "paper_normalized_RMS_error": 0.0005453554126603855,
+  "FFT_samples": 16384,
+  "FFT_TW10": 73,
+  "paper_digital_SFDR_dBc": 76.64192331863435,
+  "DDS_digital_SFDR_dBc": 90.21739378317056,
+  "scope": "DDS component only; real vendor IP simulation, not physical RF/SFDR"
+}

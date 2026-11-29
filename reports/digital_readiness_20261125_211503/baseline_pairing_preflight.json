@@ -1,0 +1,30 @@
+{
+  "verify_artifacts": "PASS",
+  "xsa_hash_match": true,
+  "bsp_config": {
+    "HasSg": 1,
+    "HasStsCntrlStrm": 0,
+    "BaseAddr": "0x40000000",
+    "SgLengthWidth": 26,
+    "IRQ": [
+      61,
+      62
+    ],
+    "STDIN_STDOUT": "0xE0001000"
+  },
+  "bsp_files": {
+    "bspinclude\\\\include\\\\xparameters.h": {
+      "exists": true,
+      "hash_match": true
+    },
+    "bsplib\\\\lib\\\\libxil.a": {
+      "exists": true,
+      "hash_match": true
+    },
+    "bsplib\\\\lib\\\\libxilffs.a": {
+      "exists": true,
+      "hash_match": true
+    }
+  },
+  "xsa_embedded_bit_matches": true
+}

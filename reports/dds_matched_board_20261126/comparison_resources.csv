@@ -1,0 +1,4 @@
+configuration,phase_bits,output_bits,clock_nominal_Hz,LUT,FF,BRAM_tiles,DSP,phase_lag_tags,Noise_Shaping,phase_output_enabled,frequency_step_Hz,resource_scope
+paper_P10_W10,10,10,200000000,11,10,0.5,0,0,None,False,195312.5,"in-situ hierarchy, excludes shared clock/ILA/harness"
+IP_P10_W10,10,10,200000000,11,43,0.5,0,1,None,True,195312.5,"in-situ hierarchy, excludes shared clock/ILA/harness"
+IP_P28_W12,28,12,200000000,66,202,0.5,0,7,Auto,True,0.7450580596923828,"in-situ hierarchy, excludes shared clock/ILA/harness"

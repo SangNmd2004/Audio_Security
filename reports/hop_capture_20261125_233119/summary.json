@@ -1,0 +1,72 @@
+{
+  "status": "BOARD_CAPTURE_CAMPAIGN_PASS",
+  "scope": "Single ZC702 digital loopback; one nominal10-30MHz mode; capture spans include post-DMA events",
+  "campaigns": [
+    {
+      "mode": "public_fixture",
+      "row": {
+        "mode": "public_fixture",
+        "events": 1024,
+        "channels": 64,
+        "epochs": "1/2/3/4",
+        "targets": "54/70/86",
+        "source_period_cycles": 200000,
+        "max_relative_cdc_skew_cycles": 0,
+        "nominal_capture_span_s": 10.23,
+        "worker_elapsed_us": 2862665,
+        "auth_ok": 39040,
+        "auth_errors": 0,
+        "output_crc32": "8c2eec53",
+        "wav": "0:/AR0108.WAV"
+      },
+      "restore_receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261125_234008_94e09b8d\\result.json",
+      "restore_wav": "0:/AR0109.WAV",
+      "sha256": {
+        "dds_1.csv": "cb92afa2c0c7f254d98a7614331a653b4de5b13c38db00ac49c02b513c22f3e5",
+        "dds_2.csv": "af691eaf10dcc7f6dec4a4843890d0c82fa5bdd2075c7235accc009fb195e207",
+        "dds_3.csv": "2dda9e41324e2a370ca6975dcf7e3f0c3dd33e4a56e168069afe7779ff78e45f",
+        "dst.csv": "e1c70686cc441acff131d923d19e71f02070c2bc98e322db24309c2b9af5c518",
+        "dst.ila": "d1cb3786a84386e19a7c46b36dc9c6efe8e66ee5fa9f75f7c76e1eb0005a6175",
+        "program.txt": "c9144341fc0f5184491e635d52fe4674417bf08e33bd49a4e2e18622ffa08999",
+        "result.json": "080cecd7703dfec341ce9b7de01511ce935b81776274138639f80b233b0c62fb",
+        "src.csv": "8281d3a8e27597a7ccdc6185cf9d550ead823e2422e4afe5eff199959f5ec931",
+        "src.ila": "5acf63c474632ec9f1e60cb7e016d1a06e7e062caa54da05fa8ab6f0d58a10ff",
+        "uart.txt": "45955f8c91e47fbc2606269f1a61842cae83e27a9370546e047b7f421ef2061d"
+      }
+    },
+    {
+      "mode": "operational_KEM",
+      "row": {
+        "mode": "operational_KEM",
+        "events": 1024,
+        "channels": 64,
+        "epochs": "1/2/3/4",
+        "targets": "65/81/97",
+        "source_period_cycles": 200000,
+        "max_relative_cdc_skew_cycles": 0,
+        "nominal_capture_span_s": 10.23,
+        "worker_elapsed_us": 2839723,
+        "auth_ok": 39040,
+        "auth_errors": 0,
+        "output_crc32": "8c2eec53",
+        "wav": "0:/AR0110.WAV"
+      },
+      "restore_receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261125_234358_acad65da\\result.json",
+      "restore_wav": "0:/AR0111.WAV",
+      "sha256": {
+        "dst.csv": "3bb0b78ac152f4689e6ab0085270da65fb6437a98287ccd0a6aebe41f090f1d4",
+        "dst.ila": "618d79a18a983cb6bb0ee156408ed52f93c1402a788068c95553303fe28a799e",
+        "program.txt": "0f159ee2c6d33ed5523f2d80413cd7f8082e5a031f80374d4c7f0546eba87e0f",
+        "result.json": "fde1e6dd9ccb704a5911c878e84523088ce2d9b19762b31675ebc5e3d7c6672d",
+        "src.csv": "63b38dd20cc38e616d4bd7b21c577a9d9312919897660d8caed2daaa04d010c0",
+        "src.ila": "a731fca0e2477ea394dd27707c15e338dd429cf08217c7a13528338a38c7bbb3",
+        "uart.txt": "499ff548cc4f62bf6d51972a9596d98324e646de3a4e1a521f4423080cd6264b"
+      }
+    }
+  ],
+  "com3_reopen_verified": true,
+  "baseline_restored": true,
+  "keys_exported": false,
+  "external_wav_sample_comparison": false,
+  "export_timing_rechecked": false
+}

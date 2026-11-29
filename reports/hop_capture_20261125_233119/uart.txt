@@ -1,0 +1,10 @@
+PV_HOP_READY PUBLIC_FIXTURE KEM_CALLS=0; arm ILA then G
+PV_HOP_SESSION PUBLIC_MASTER=a0..bf SESSION=cd13713221cf3966 KEM_CALLS=0
+[STREAM] BEGIN: Initializing pool N=8 (128KiB TX/RX), rekeys=3...
+[STREAM] File opened: 1248533 samples, rate=48000, 305 blocks expected.
+[STREAM] Streaming pipeline ACTIVE...
+[STREAM] STREAM_V1 REKEY epoch=2 target=54 observed_slot=54 arm_busy=3 switch_busy=3 wait_us=158067
+[STREAM] STREAM_V1 REKEY epoch=3 target=70 observed_slot=70 arm_busy=3 switch_busy=3 wait_us=156521
+[STREAM] STREAM_V1 REKEY epoch=4 target=86 observed_slot=86 arm_busy=3 switch_busy=3 wait_us=158570
+[STREAM] STREAM_V1 COMPLETE samples=1248533 rate=48000 blocks=305 rekeys=3 input_crc32=91b24bc7 output_crc32=8c2eec53 auth_ok=39040 auth_err=0 last_seq=39039 elapsed_us=2862665 max_gap_us=35559 file=0:/AR0108.WAV
+PV_HOP_DONE rc=0 epoch=4 auth_ok=39040 auth_err=0

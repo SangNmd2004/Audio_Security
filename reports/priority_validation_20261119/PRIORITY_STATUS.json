@@ -1,0 +1,23 @@
+{
+    "file_large_and_eof":  "BOARD_AND_EXACT_PCM_PASS",
+    "verified_wavs":  13,
+    "verified_samples":  10024908,
+    "large_pair_equal":  true,
+    "eof_samples":  [
+                        4031,
+                        4032,
+                        4033,
+                        4068,
+                        4095,
+                        4096,
+                        4097,
+                        8192
+                    ],
+    "memory_evidence":  "same logged N=8 TX/RX pools,128KiB per lane,fixed DDR bases; configuration/code evidence,not measured whole-DDR high-water",
+    "driver_fault_cases":  5,
+    "actual_dma_halt":  "BOARD_DMA_HALT_ABORT_PASS",
+    "file_publication":  "NO_UNEXPECTED_WAV_OR_TMP",
+    "hopping":  "OBSERVER_TIMING_DRC_BITSTREAM_PASS_BOARD_CAPTURE_PENDING",
+    "sd_read_issue":  "reader unplug/replug recovered; root cause undetermined; original input hash verified restored",
+    "observer_result":  "reports/timing_diagnosis_20261119/observer_result.json"
+}

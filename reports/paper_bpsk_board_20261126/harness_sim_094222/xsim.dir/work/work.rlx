@@ -1,0 +1,7 @@
+0.7
+2020.2
+Nov 18 2020
+09:47:47
+D:/XilinxProjects/project_3/reports/paper_bpsk_board_20261126/harness_sim_094222/tb_harness.sv,1795660942,systemVerilog,,,,tb_harness,,,,,,,,
+D:/XilinxProjects/project_3/research/paper_bpsk/beritelli_bpsk.v,1795625721,systemVerilog,,D:/XilinxProjects/project_3/research/paper_bpsk/paper_bpsk_harness.v,,beritelli_bpsk,,,,,,,,
+D:/XilinxProjects/project_3/research/paper_bpsk/paper_bpsk_harness.v,1795660941,systemVerilog,,D:/XilinxProjects/project_3/reports/paper_bpsk_board_20261126/harness_sim_094222/tb_harness.sv,,paper_bpsk_harness,,,,,,,,

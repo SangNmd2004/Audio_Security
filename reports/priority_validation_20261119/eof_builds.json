@@ -1,0 +1,68 @@
+{
+  "status": "ARM_LINK_PASS",
+  "variants": [
+    {
+      "samples": 4031,
+      "input": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_4031.wav",
+      "card_name": "PV4031.WAV",
+      "manifest": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\eof_bundle_4031\\manifest.json",
+      "elf_sha256": "dddb715b1e3a4582a612e4240ca421ac4222bb4fed43ab33912207b771643c4b"
+    },
+    {
+      "samples": 4032,
+      "input": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_4032.wav",
+      "card_name": "PV4032.WAV",
+      "manifest": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\eof_bundle_4032\\manifest.json",
+      "elf_sha256": "fcedd7fa236b37e392ea8368f7df29cbed63bba3ab3c98805378e01d7b579a84"
+    },
+    {
+      "samples": 4033,
+      "input": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_4033.wav",
+      "card_name": "PV4033.WAV",
+      "manifest": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\eof_bundle_4033\\manifest.json",
+      "elf_sha256": "b90a5138bb410a16634393b9ddb407655d777d94125000edf588a40372f6bbf8"
+    },
+    {
+      "samples": 4068,
+      "input": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_4068.wav",
+      "card_name": "PV4068.WAV",
+      "manifest": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\eof_bundle_4068\\manifest.json",
+      "elf_sha256": "4b87b25c801abd230a30ba3500c7eb23f66112daf1da5faeadf915f0b543711e"
+    },
+    {
+      "samples": 4095,
+      "input": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_4095.wav",
+      "card_name": "PV4095.WAV",
+      "manifest": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\eof_bundle_4095\\manifest.json",
+      "elf_sha256": "9832e26b974e6aa7ca97fd82dc446377676735f85372230ad40e2b30700438e7"
+    },
+    {
+      "samples": 4096,
+      "input": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_4096.wav",
+      "card_name": "PV4096.WAV",
+      "manifest": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\eof_bundle_4096\\manifest.json",
+      "elf_sha256": "89413a0a3fbaf1c3ce33949d7868141f5047047cf3d57fdd94ae1bdf3b66ff40"
+    },
+    {
+      "samples": 4097,
+      "input": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_4097.wav",
+      "card_name": "PV4097.WAV",
+      "manifest": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\eof_bundle_4097\\manifest.json",
+      "elf_sha256": "7863601f7ce6465b51ace8f44b7e5523c23844dfcf9576780de8d603b92f8269"
+    },
+    {
+      "samples": 8192,
+      "input": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_8192.wav",
+      "card_name": "PV8192.WAV",
+      "manifest": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\eof_bundle_8192\\manifest.json",
+      "elf_sha256": "abed19ba44f97f0dbeb1020d632d12be41560ff957d6d046ffccb1e99104d2c5"
+    },
+    {
+      "samples": 2497066,
+      "input": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_next_fixtures_20261118\\large_2497066.wav",
+      "card_name": "PV2497.WAV",
+      "manifest": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\eof_bundle_2497066\\manifest.json",
+      "elf_sha256": "45f3a744d4d1d07eda26a1d5d3c469ac674c1ff380c6238ee81d495f7474e01e"
+    }
+  ]
+}

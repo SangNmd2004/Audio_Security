@@ -1,0 +1,74 @@
+{
+  "status": "MATCHED_DATA_VALIDATED_READY_FOR_CHARTS",
+  "board": true,
+  "data_pairs": 32768,
+  "scalar_samples": 65536,
+  "windows": 8,
+  "phase_bits": 10,
+  "output_bits": 10,
+  "all_paper_model_bits_correct": true,
+  "all_IP_vendor_model_bits_correct": true,
+  "RMS_range": [
+    0.002245786828279496,
+    0.002267562092975347
+  ],
+  "tone73_delta_IP_minus_paper_dB": -1.108919155689577,
+  "baseline_restored": true,
+  "restored_file": "0:/AR0121.WAV",
+  "restoration_PC_WAV_verified": false,
+  "COM3_reopened_and_released": true,
+  "charts_created": false,
+  "configs": [
+    {
+      "configuration": "paper_P10_W10",
+      "phase_bits": 10,
+      "output_bits": 10,
+      "clock_nominal_Hz": 200000000,
+      "LUT": 11,
+      "FF": 10,
+      "BRAM_tiles": 0.5,
+      "DSP": 0,
+      "phase_lag_tags": 0,
+      "Noise_Shaping": "None",
+      "phase_output_enabled": false,
+      "frequency_step_Hz": 195312.5,
+      "resource_scope": "in-situ hierarchy, excludes shared clock/ILA/harness"
+    },
+    {
+      "configuration": "IP_P10_W10",
+      "phase_bits": 10,
+      "output_bits": 10,
+      "clock_nominal_Hz": 200000000,
+      "LUT": 11,
+      "FF": 43,
+      "BRAM_tiles": 0.5,
+      "DSP": 0,
+      "phase_lag_tags": 1,
+      "Noise_Shaping": "None",
+      "phase_output_enabled": true,
+      "frequency_step_Hz": 195312.5,
+      "resource_scope": "in-situ hierarchy, excludes shared clock/ILA/harness"
+    },
+    {
+      "configuration": "IP_P28_W12",
+      "phase_bits": 28,
+      "output_bits": 12,
+      "clock_nominal_Hz": 200000000,
+      "LUT": 66,
+      "FF": 202,
+      "BRAM_tiles": 0.5,
+      "DSP": 0,
+      "phase_lag_tags": 7,
+      "Noise_Shaping": "Auto",
+      "phase_output_enabled": true,
+      "frequency_step_Hz": 0.7450580596923828,
+      "resource_scope": "in-situ hierarchy, excludes shared clock/ILA/harness"
+    }
+  ],
+  "scope_limits": [
+    "Carrier only SEL0",
+    "P/W matched but signedness/rounding/phase-output/pipeline still differ",
+    "Digital spectra before DAC/LO; nominal clocks not calibrated",
+    "Resource counts in-situ, not standalone synthesis or causal cost removal"
+  ]
+}

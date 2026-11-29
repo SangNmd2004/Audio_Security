@@ -1,0 +1,505 @@
+[
+  {
+    "name": "USBC \u2556;x.",
+    "index": 0,
+    "error": "FileNotFoundError(2, 'No such file or directory')"
+  },
+  {
+    "name": "System Volume Information",
+    "index": 1,
+    "directory_not_copied": true
+  },
+  {
+    "name": "OUTPUT.WAV",
+    "index": 2,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\002.bin",
+    "size": 2497110,
+    "sha256": "b21bf687123938824f45478f93a61ad973fe01637af05ce1826411377c533b96"
+  },
+  {
+    "name": "AR0021.TMP",
+    "index": 3,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\003.bin",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "LB0001.WAV",
+    "index": 4,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\004.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "LB0002.WAV",
+    "index": 5,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\005.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "input.wav",
+    "index": 6,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\006.bin",
+    "size": 2497110,
+    "sha256": "88638e63464f47b57ab3af6f54f105302e122eac484892872ea6f32fb81f1c99"
+  },
+  {
+    "name": "LB0003.WAV",
+    "index": 7,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\007.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "LB0004.WAV",
+    "index": 8,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\008.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0001.WAV",
+    "index": 9,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\009.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0002.WAV",
+    "index": 10,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\010.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0003.WAV",
+    "index": 11,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\011.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0004.WAV",
+    "index": 12,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\012.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "SGORIG.WAV",
+    "index": 13,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\013.bin",
+    "size": 2497110,
+    "sha256": "88638e63464f47b57ab3af6f54f105302e122eac484892872ea6f32fb81f1c99"
+  },
+  {
+    "name": "OUTPUT.WA0",
+    "index": 14,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\014.bin",
+    "size": 1048420,
+    "sha256": "61da3b84ab46bfea237af0ac9f97ce9a4288e17de493f897452d9cc6a21d17e6"
+  },
+  {
+    "name": "AR0005.WAV",
+    "index": 15,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\015.bin",
+    "size": 32686,
+    "sha256": "8bd395dda8e85ef708d0f24a732157cfb8594149a23e6abd774f2dde4339348f"
+  },
+  {
+    "name": "AR0006.WAV",
+    "index": 16,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\016.bin",
+    "size": 524332,
+    "sha256": "6660457d7a46692121ec25b65d730bac3fd40dd03c31da876404d001eee2fa24"
+  },
+  {
+    "name": "AR0007.WAV",
+    "index": 17,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\017.bin",
+    "size": 524332,
+    "sha256": "6660457d7a46692121ec25b65d730bac3fd40dd03c31da876404d001eee2fa24"
+  },
+  {
+    "name": "AR0008.WAV",
+    "index": 18,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\018.bin",
+    "size": 524332,
+    "sha256": "6660457d7a46692121ec25b65d730bac3fd40dd03c31da876404d001eee2fa24"
+  },
+  {
+    "name": "AR0009.WAV",
+    "index": 19,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\019.bin",
+    "size": 524332,
+    "sha256": "6660457d7a46692121ec25b65d730bac3fd40dd03c31da876404d001eee2fa24"
+  },
+  {
+    "name": "AR0010.WAV",
+    "index": 20,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\020.bin",
+    "size": 524332,
+    "sha256": "6660457d7a46692121ec25b65d730bac3fd40dd03c31da876404d001eee2fa24"
+  },
+  {
+    "name": "AR0011.WAV",
+    "index": 21,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\021.bin",
+    "size": 524332,
+    "sha256": "6660457d7a46692121ec25b65d730bac3fd40dd03c31da876404d001eee2fa24"
+  },
+  {
+    "name": "AR0012.WAV",
+    "index": 22,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\022.bin",
+    "size": 524332,
+    "sha256": "6660457d7a46692121ec25b65d730bac3fd40dd03c31da876404d001eee2fa24"
+  },
+  {
+    "name": "AR0013.WAV",
+    "index": 23,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\023.bin",
+    "size": 524332,
+    "sha256": "6660457d7a46692121ec25b65d730bac3fd40dd03c31da876404d001eee2fa24"
+  },
+  {
+    "name": "AR0014.WAV",
+    "index": 24,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\024.bin",
+    "size": 524332,
+    "sha256": "6660457d7a46692121ec25b65d730bac3fd40dd03c31da876404d001eee2fa24"
+  },
+  {
+    "name": "AR0015.WAV",
+    "index": 25,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\025.bin",
+    "size": 524332,
+    "sha256": "6660457d7a46692121ec25b65d730bac3fd40dd03c31da876404d001eee2fa24"
+  },
+  {
+    "name": "AR0016.WAV",
+    "index": 26,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\026.bin",
+    "size": 524332,
+    "sha256": "6660457d7a46692121ec25b65d730bac3fd40dd03c31da876404d001eee2fa24"
+  },
+  {
+    "name": "AR0017.WAV",
+    "index": 27,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\027.bin",
+    "size": 4194092,
+    "sha256": "e6f885a8974a3a76e94cff7b446c2bdd7c288b3d8f5d70652f0d724ab0f6fcef"
+  },
+  {
+    "name": "AR0018.WAV",
+    "index": 28,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\028.bin",
+    "size": 4194092,
+    "sha256": "e6f885a8974a3a76e94cff7b446c2bdd7c288b3d8f5d70652f0d724ab0f6fcef"
+  },
+  {
+    "name": "AR0019.WAV",
+    "index": 29,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\029.bin",
+    "size": 2497110,
+    "sha256": "2ce3c056f09261db35276803674a71c5952702755035609c26e8fd2b580f0096"
+  },
+  {
+    "name": "AR0020.WAV",
+    "index": 30,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\030.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0022.TMP",
+    "index": 31,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\031.bin",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "AR0025.TMP",
+    "index": 32,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\032.bin",
+    "size": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "name": "AR0023.WAV",
+    "index": 33,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\033.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0024.WAV",
+    "index": 34,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\034.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "FOUND.000",
+    "index": 35,
+    "directory_not_copied": true
+  },
+  {
+    "name": "AR0026.WAV",
+    "index": 36,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\036.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0027.WAV",
+    "index": 37,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\037.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0028.WAV",
+    "index": 38,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\038.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0029.WAV",
+    "index": 39,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\039.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0030.WAV",
+    "index": 40,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\040.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0031.WAV",
+    "index": 41,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\041.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0032.WAV",
+    "index": 42,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\042.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0033.WAV",
+    "index": 43,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\043.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0034.WAV",
+    "index": 44,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\044.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0035.WAV",
+    "index": 45,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\045.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0036.WAV",
+    "index": 46,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\046.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0037.WAV",
+    "index": 47,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\047.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0038.WAV",
+    "index": 48,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\048.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0039.WAV",
+    "index": 49,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\049.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0040.WAV",
+    "index": 50,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\050.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0041.WAV",
+    "index": 51,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\051.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0042.WAV",
+    "index": 52,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\052.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0043.WAV",
+    "index": 53,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\053.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0044.WAV",
+    "index": 54,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\054.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0045.WAV",
+    "index": 55,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\055.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0046.WAV",
+    "index": 56,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\056.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0047.WAV",
+    "index": 57,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\057.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0048.WAV",
+    "index": 58,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\058.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0049.WAV",
+    "index": 59,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\059.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0050.WAV",
+    "index": 60,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\060.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0051.WAV",
+    "index": 61,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\061.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0052.WAV",
+    "index": 62,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\062.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0053.WAV",
+    "index": 63,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\063.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0054.WAV",
+    "index": 64,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\064.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0055.WAV",
+    "index": 65,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\065.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0056.WAV",
+    "index": 66,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\066.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "AR0057.WAV",
+    "index": 67,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\067.bin",
+    "size": 2497110,
+    "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+  },
+  {
+    "name": "BOOT.BIN",
+    "index": 68,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\068.bin",
+    "size": 4408596,
+    "sha256": "2bd9370fef038facf73688d79270e0cfe2b07411d7af8a16c47139394de0abad"
+  },
+  {
+    "name": "image.ub",
+    "index": 69,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\069.bin",
+    "size": 23649128,
+    "sha256": "94a916f8d2be21813bbe1834d89e920519784e568e6c59867f7299919ce6f298"
+  },
+  {
+    "name": "autostart.sh",
+    "index": 70,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\070.bin",
+    "size": 377,
+    "sha256": "fdb47796e4ebf02ce8dc6287c27e61b8d0e00c8d637895a6ee93f52a53da96c9"
+  },
+  {
+    "name": "SYSTEM~1.--0",
+    "index": 71,
+    "directory_not_copied": true
+  },
+  {
+    "name": "input.wa0",
+    "index": 72,
+    "backup": "reports\\integration_measurement_20261119\\sd_root_backup\\072.bin",
+    "size": 1048558,
+    "sha256": "6897112dbb4e8b6eca4e2d15384783067ad866482383f2f987d1d6cffa31024f"
+  }
+]

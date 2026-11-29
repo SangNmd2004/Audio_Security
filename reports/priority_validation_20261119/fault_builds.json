@@ -1,0 +1,68 @@
+{
+  "status": "ARM_LINK_PASS",
+  "original_elf_unchanged": true,
+  "objects": {
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\rekey_v3_main.o": "e3a3b4c8456de2bb9aa1c060155ea400e0e606fb5e63e4f29a9ca94952282c43",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\rekey_v3_session.o": "f299330f31397c477b323d3584ec0b0489344b97aa723e7fdf0c1297f585030d",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\rekey_v3_hw.o": "09869003684b9cc04f2054372b1215657c96095cbffd799947657b8c372037e4",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\rekey_v3_audio.o": "1887d87d5aad01c40b53dc08f529529048e072cb8977675be0da81b9c9588327",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\audio_sd_loopback.o": "22f0bd7c7620a91479ef13163aac609abafc06e7c627dc56282f0743f0e2dc4b",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\hop_diagnostic_uart.o": "a8009667322ac74722083ad9f2aa498e74ff81504633dac94179cb5758a16ee9",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\audio_ram_file.o": "3e3cb75c13b0aef3fede2848f954c54fbe77278a94d450de18e6ef74aea9086b",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\rekey_async.o": "b88f212b1937b6570bb9280dee3b0fde5ce0f969b816e6ebf6c7d6da649fde44",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\sg_ownership.o": "57ad9ea35f26a7ef7384d2f63c3dd1befefd5440123091a8205b0dc6ac106af0",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\sg_xilinx.o": "62af47a3b997a11d1539c86dbcd2b3d0d24cde1958371628d5abe860bc3deec2",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\rekey_sg_dma.o": "fd7f9c99ab1a52e747c0e16fc5ee0cedfa6d5e122c198b61d3a30f3c4f0824ca",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\rekey_sg_audio.o": "c685d536770bb5bd8e1ff3e8acafbc526dbbcf7829f42911f51232ed579f0fbb",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\crypto_aes.o": "c8bf86bbc60d00f8bca2b247256fc01a20e76b0f56facb7f7162aa4957fbb8c3",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\crypto_cbd.o": "68fb1ac695eabc174a2d429a39d1e1940d5eff54bfe878d207b4295b7f898935",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\crypto_fips202.o": "bbb602c4a6e9e9c2da24fb81f12830423544241db4ea7eed78b8063d142b42a6",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\crypto_indcpa.o": "d32514c44f77a4f4d61f25d87a814490d18e120ab64f356f7c3ef57b6afa81a7",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\crypto_kem.o": "cdb2882e60f9de2c0d4d09a987c3168a86ba7e957a874387482384aa81194cc2",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\crypto_nistseedexpander.o": "b823c126db432b52d51c2e76de06151d8007ca07c3cd00452317ca948e63b2e3",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\crypto_ntt.o": "6add8acf2222fbf844fddc9c895d58950feed76f3848f4f7e2aa2f689a3f1633",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\crypto_pl_trng.o": "226a930d727713a17a5cfa74ef2634b1623eee8a023c0f9896d0b46444d944d6",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\crypto_poly.o": "d4768a9798c94b26a133b2f4c74129689d04f6430366c381018efed27029b9be",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\crypto_polyvec.o": "03dbe8151d308070a77faf1dd992a60229c45c5681421f2a3170b4a34593f2f7",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\crypto_randombytes.o": "d3fb031fb079920dca981f0df3ebb7758fa31c95dee1eed8aa492e3b9c0f0495",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\crypto_reduce.o": "005532c2feac9acc4d46b5191f7b67fe822a7b19f808156d46acaa21057ad8d1",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\crypto_sha2.o": "fb46c8e712b94ae237357a0de10f37b4152a70172e4c76b1c549c37dd9a78d66",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\crypto_sp800-185.o": "08801bb6e2d89e5d166516127805315819a1b075cf39d2fbf3c7688e21b99f8d",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\crypto_symmetric-shake.o": "94c84adf72ed23682a7222bb6af6d0377daa1901e25125c2f20569139a563146",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\crypto_verify.o": "c35f302400453bfe5c9a52fac5342668baaab402824d3baf8a088b94805f475a",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\sd_stream_worker.o": "a976c116ea249d239d1fbadf7a7c52298eee42a8296d0153b02114f5b651200a",
+    "D:\\XilinxProjects\\project_3\\build\\security\\rekey_sg_firmware_nominal\\sd_latency_probe.o": "8b5d9422babdb336a3e5afdf1bcd1920629b02a906b0c4e1e320c3912d0e48fe"
+  },
+  "variants": [
+    {
+      "kind": 0,
+      "manifest": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fault_bundle_0\\manifest.json",
+      "elf_sha256": "f806b10187ff9e9b12f6eb3adc2cc49dc94943ded4ca71d4f63a5d600277e910"
+    },
+    {
+      "kind": 1,
+      "manifest": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fault_bundle_1\\manifest.json",
+      "elf_sha256": "76b19e0e233c35d284104f58388890e85e09eff0ddf97827a2d732ba54ebcb17"
+    },
+    {
+      "kind": 2,
+      "manifest": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fault_bundle_2\\manifest.json",
+      "elf_sha256": "f33dedbf51afdba693971313970b8dc3ea303b6f1f33923de08974d93de0a209"
+    },
+    {
+      "kind": 3,
+      "manifest": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fault_bundle_3\\manifest.json",
+      "elf_sha256": "f2d5de504cc1c6279b9dc00d20867f7676ec12d4eb78983b171c3f152dbfa0f3"
+    },
+    {
+      "kind": 4,
+      "manifest": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fault_bundle_4\\manifest.json",
+      "elf_sha256": "7a4ff832ca1331b73104ec366cac4c9a1ccfe39b671aeeeb1a41835c0a1a9149"
+    },
+    {
+      "kind": 5,
+      "manifest": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fault_bundle_5\\manifest.json",
+      "elf_sha256": "b88e8ba16835718a76dd8069903f18061b8fe7e815cb1da87f5a8f8323de0a0c"
+    }
+  ]
+}

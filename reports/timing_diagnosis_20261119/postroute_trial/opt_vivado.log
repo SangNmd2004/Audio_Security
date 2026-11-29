@@ -1,0 +1,267 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Thu Nov 19 14:18:20 2026
+# Process ID: 26028
+# Current directory: C:/Users/Admin/Downloads/boardgamade_lan_alpha_v0.1-20261118T105346Z-1-001/boardgamade_lan_alpha_v0.1
+# Command line: vivado.exe -mode batch -source D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\postroute_trial\optimize.tcl -log D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\postroute_trial\opt_vivado.log -journal D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\postroute_trial\opt_vivado.jou
+# Log file: D:/XilinxProjects/project_3/reports/timing_diagnosis_20261119/postroute_trial/opt_vivado.log
+# Journal file: D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\postroute_trial\opt_vivado.jou
+#-----------------------------------------------------------
+source {D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\postroute_trial\optimize.tcl}
+# set out {D:/XilinxProjects/project_3/reports/timing_diagnosis_20261119/postroute_trial}
+# set fh [open "$out/status.txt" w]
+# proc emit {s} {global fh; puts $fh $s;flush $fh;puts $s}
+# proc snapshot {label} {
+#  global out
+#  set setup [get_timing_paths -delay_type max -max_paths 1]
+#  set hold [get_timing_paths -delay_type min -max_paths 1]
+#  emit "$label SETUP=[get_property SLACK $setup] HOLD=[get_property SLACK $hold]"
+#  foreach clock [get_clocks] {emit "$label CLOCK=$clock PERIOD=[get_property PERIOD $clock]"}
+#  foreach p [get_timing_paths -delay_type max -max_paths 10] {
+#   emit "$label PATH SLACK=[get_property SLACK $p] FROM=[get_property STARTPOINT_PIN $p] TO=[get_property ENDPOINT_PIN $p]"
+#  }
+#  report_timing_summary -file "$out/${label}_timing.rpt"
+#  return [list [get_property SLACK $setup] [get_property SLACK $hold]]
+# }
+# if {[catch {
+#  set_param general.maxThreads 1
+#  open_project -read_only {D:/PVHop/pvhop.xpr}
+#  if {[get_property NEEDS_REFRESH [get_runs impl_1]]} {error "Implementation needs refresh"}
+#  if {![string match {*Complete*} [get_property STATUS [get_runs impl_1]]]} {error "Implementation is not complete"}
+#  open_run impl_1
+#  snapshot BEFORE
+#  emit "PHYS_OPT_STARTED AggressiveExplore"
+#  phys_opt_design -directive AggressiveExplore
+#  set result [snapshot AFTER]
+#  write_checkpoint -force "$out/pvhop_postroute_opt.dcp"
+#  if {[lindex $result 0]>=0 && [lindex $result 1]>=0} {
+#   emit "POSTROUTE_SETUP_HOLD_PASS; pulse-width/coverage/DRC and artifact export still require review"
+#  } else {emit "POSTROUTE_TIMING_NOT_CLOSED"}
+#  close_project
+# } message]} {emit "POSTROUTE_ERROR=$message";catch {close_project};close $fh;exit 1}
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/XilinxProjects/project_3/ip_repo'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/XilinxProjects/project_3/ip/aes_en'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/DownloadD/New folder/adpcm_de/ipcore'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/DownloadD/New folder/adpcm_en/ipcore'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'd:/XilinxProjects/project_3/ip/aes_de'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2020.2/data/ip'.
+WARNING: [BD 41-1663] The design 'design_1.bd' cannot be modified due to following reason(s):
+* Project is read-only. Please run 'save_project_as' before making any change to the bd-design. 
+
+WARNING: [BD 41-1661] One or more IPs have been locked in the design 'design_1.bd'. Please run report_ip_status for more details and recommendations on how to fix this issue.
+List of locked IPs:
+design_1_xbar_0
+design_1_ADPCMEnco_ip_0_0
+design_1_ADPCMDeco_ip_0_0
+design_1_system_ila_0_0
+design_1_GND_0
+design_1_GND1_0
+design_1_GND2_0
+design_1_axi_dma_0_0
+design_1_auto_us_0
+design_1_xlslice_0_0
+design_1_auto_us_1
+design_1_xlslice_1_0
+design_1_auto_cc_0
+design_1_mult_gen_0_0
+design_1_cic_compiler_0_0
+design_1_axi_quad_spi_0_0
+design_1_auto_us_2
+design_1_auto_pc_0
+design_1_axi_mem_intercon_0
+design_1_axis_broadcaster_0_0
+design_1_util_ds_buf_1_0
+design_1_axis_data_fifo_0_0
+design_1_hop_monitor_ready_1_0
+design_1_dds_compiler_0_0
+design_1_system_ila_1_0
+design_1_fir_compiler_0_0
+design_1_system_ila_2_0
+design_1_fir_compiler_1_0
+design_1_hop_ila_dst_0
+design_1_hop_ila_src_0
+design_1_proc_sys_reset_0_0
+design_1_processing_system7_0_0
+design_1_selectio_wiz_0_0
+design_1_xbar_1
+design_1_auto_pc_1
+design_1_ps7_0_axi_periph_0
+design_1_rst_ps7_0_50M_0
+design_1_util_ds_buf_0_0
+design_1_util_ds_buf_2_0
+design_1_util_ds_buf_3_0
+design_1_util_ds_buf_4_0
+design_1_util_ds_buf_5_0
+design_1_xlconcat_0_0
+design_1_xlconstant_1_0
+
+open_project: Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1126.840 ; gain = 0.000
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.708 . Memory (MB): peak = 1241.242 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 5062 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 1 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+WARNING: [Constraints 18-550] Could not create 'SLEW' constraint because net 'design_1_i/util_ds_buf_1/OBUF_IN[0]' is not directly connected to top level port. Synthesis is ignored for SLEW but preserved for implementation.
+WARNING: [Constraints 18-550] Could not create 'SLEW' constraint because net 'design_1_i/util_ds_buf_2/OBUF_IN[0]' is not directly connected to top level port. Synthesis is ignored for SLEW but preserved for implementation.
+WARNING: [Constraints 18-550] Could not create 'SLEW' constraint because net 'design_1_i/util_ds_buf_3/OBUF_IN[0]' is not directly connected to top level port. Synthesis is ignored for SLEW but preserved for implementation.
+WARNING: [Constraints 18-550] Could not create 'SLEW' constraint because net 'design_1_i/util_ds_buf_4/OBUF_IN[0]' is not directly connected to top level port. Synthesis is ignored for SLEW but preserved for implementation.
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2178.266 ; gain = 52.191
+Restored from archive | CPU: 5.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2178.266 ; gain = 52.191
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.052 . Memory (MB): peak = 2178.266 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1658 instances were transformed.
+  CFGLUT5 => CFGLUT5 (SRL16E, SRLC32E): 1584 instances
+  RAM16X1D => RAM32X1D (RAMD32(x2)): 33 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 34 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 1 instance 
+  SRLC32E => SRL16E: 6 instances
+
+open_run: Time (s): cpu = 00:00:31 ; elapsed = 00:01:01 . Memory (MB): peak = 2178.266 ; gain = 1051.426
+get_timing_paths: Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2296.918 ; gain = 118.652
+BEFORE SETUP=-0.337 HOLD=0.049
+BEFORE CLOCK=clk_fpga_0 PERIOD=50.000
+BEFORE CLOCK=clk_fpga_1 PERIOD=5.000
+BEFORE CLOCK=dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_inst/SERIES7_BSCAN.bscan_inst/TCK PERIOD=33.000
+BEFORE PATH SLACK=-0.337 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[5]/D
+BEFORE PATH SLACK=-0.213 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[3]/D
+BEFORE PATH SLACK=-0.173 FROM=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[2]/C TO=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[7]/D
+BEFORE PATH SLACK=-0.163 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[3]/D
+BEFORE PATH SLACK=-0.154 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[7]/D
+BEFORE PATH SLACK=-0.124 FROM=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[2]/C TO=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[0]/D
+BEFORE PATH SLACK=-0.115 FROM=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[5]/C TO=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0_reg[3]/D
+BEFORE PATH SLACK=-0.097 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0_reg[5]/D
+BEFORE PATH SLACK=-0.091 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[5]/D
+BEFORE PATH SLACK=-0.062 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[0]/D
+WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
+PHYS_OPT_STARTED AggressiveExplore
+Command: phys_opt_design -directive AggressiveExplore
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Vivado_Tcl 4-241] Physical synthesis in post route mode ( 100.0% nets are fully routed)
+INFO: [Vivado_Tcl 4-137] Directive used for phys_opt_design is: AggressiveExplore
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.032 . Memory (MB): peak = 2405.691 ; gain = 0.000
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 1 CPUs
+INFO: [Physopt 32-668] Current Timing Summary | WNS=-0.337 | TNS=-1.803 | WHS=0.049 | THS=0.000 |
+Phase 1 Physical Synthesis Initialization | Checksum: 1fd5dd681
+
+Time (s): cpu = 00:00:19 ; elapsed = 00:00:20 . Memory (MB): peak = 2422.844 ; gain = 17.152
+
+Phase 2 Critical Path Optimization
+INFO: [Physopt 32-668] Current Timing Summary | WNS=-0.337 | TNS=-1.803 | WHS=0.049 | THS=0.000 |
+INFO: [Physopt 32-663] Processed net design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_1[5].  Re-placed instance design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[5]
+INFO: [Physopt 32-952] Improved path group WNS = -0.320. Path group: clk_fpga_1. Processed net: design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_1[5].
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_fpga_1. Processed net: design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_1[5].
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_fpga_1. Processed net: design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[1].
+INFO: [Physopt 32-952] Improved path group WNS = -0.213. Path group: clk_fpga_1. Processed net: design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0[5]_i_3_n_0.
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_fpga_1. Processed net: design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_1[3].
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_fpga_1. Processed net: design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0[3]_i_2_n_0.
+INFO: [Physopt 32-952] Improved path group WNS = -0.199. Path group: clk_fpga_1. Processed net: design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0_reg[7]_i_11_n_0.
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_fpga_1. Processed net: design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0_reg[7]_i_11_n_0.
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_fpga_1. Processed net: design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0[7]_i_27_n_0.
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_fpga_1. Processed net: design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0_reg[7]_i_44_n_0.
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_fpga_1. Processed net: design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0[7]_i_51_n_0.
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_fpga_1. Processed net: design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_muStatus[3].
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_fpga_1. Processed net: design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/s_daddr_o[3].
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_fpga_1. Processed net: design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_1[3].
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_fpga_1. Processed net: design_1_i/processing_system7_0/inst/FCLK_CLK_unbuffered[1].
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_fpga_1. Processed net: design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0[3]_i_2_n_0.
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_fpga_1. Processed net: design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0_reg[7]_i_11_n_0.
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_fpga_1. Processed net: design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0[7]_i_27_n_0.
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_fpga_1. Processed net: design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0_reg[7]_i_44_n_0.
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_fpga_1. Processed net: design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0[7]_i_51_n_0.
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_fpga_1. Processed net: design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_muStatus[3].
+INFO: [Physopt 32-953] Path group WNS did not improve. Path group: clk_fpga_1. Processed net: design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/s_daddr_o[3].
+INFO: [Physopt 32-668] Current Timing Summary | WNS=-0.199 | TNS=-1.414 | WHS=0.049 | THS=0.000 |
+Phase 2 Critical Path Optimization | Checksum: 1fd5dd681
+
+Time (s): cpu = 00:01:24 ; elapsed = 00:01:29 . Memory (MB): peak = 2706.926 ; gain = 301.234
+
+Phase 3 Hold Fix Optimization
+INFO: [Physopt 32-668] Current Timing Summary | WNS=-0.199 | TNS=-1.414 | WHS=0.049 | THS=0.000 |
+INFO: [Physopt 32-66] No high hold slack nets found for hold slack optimization.
+INFO: [Physopt 32-668] Current Timing Summary | WNS=-0.199 | TNS=-1.414 | WHS=0.049 | THS=0.000 |
+Phase 3 Hold Fix Optimization | Checksum: 1fd5dd681
+
+Time (s): cpu = 00:01:25 ; elapsed = 00:01:30 . Memory (MB): peak = 2706.926 ; gain = 301.234
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.036 . Memory (MB): peak = 2706.926 ; gain = 0.000
+INFO: [Physopt 32-669] Post Physical Optimization Timing Summary | WNS=-0.199 | TNS=-1.414 | WHS=0.049 | THS=0.000 |
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization   |  WNS Gain (ns)  |  TNS Gain (ns)  |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Critical Path  |          0.139  |          0.389  |            0  |              0  |                     3  |           0  |           1  |  00:01:03  |
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Summary of Hold Fix Optimizations
+=================================
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization               |  WHS Gain (ns)  |  THS Gain (ns)  |  Added LUTs  |  Added FFs  |  Optimized Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+|  LUT1 and ZHOLD Insertion   |          0.000  |          0.000  |           0  |          0  |               0  |           0  |           0  |  00:00:00  |
+|  Total                      |          0.000  |          0.000  |           0  |          0  |               0  |           0  |           0  |  00:00:00  |
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.032 . Memory (MB): peak = 2706.926 ; gain = 0.000
+Ending Physical Synthesis Task | Checksum: 1f6e1b72d
+
+Time (s): cpu = 00:01:25 ; elapsed = 00:01:30 . Memory (MB): peak = 2706.926 ; gain = 301.234
+INFO: [Common 17-83] Releasing license: Implementation
+52 Infos, 7 Warnings, 0 Critical Warnings and 0 Errors encountered.
+phys_opt_design completed successfully
+phys_opt_design: Time (s): cpu = 00:01:28 ; elapsed = 00:01:35 . Memory (MB): peak = 2706.926 ; gain = 319.156
+INFO: [Common 17-600] The following parameters have non-default value.
+general.maxThreads
+get_timing_paths: Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2706.926 ; gain = 0.000
+AFTER SETUP=-0.199 HOLD=0.049
+AFTER CLOCK=clk_fpga_0 PERIOD=50.000
+AFTER CLOCK=clk_fpga_1 PERIOD=5.000
+AFTER CLOCK=dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_inst/SERIES7_BSCAN.bscan_inst/TCK PERIOD=33.000
+AFTER PATH SLACK=-0.199 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[3]/D
+AFTER PATH SLACK=-0.173 FROM=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[2]/C TO=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[7]/D
+AFTER PATH SLACK=-0.158 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[3]/D
+AFTER PATH SLACK=-0.140 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[7]/D
+AFTER PATH SLACK=-0.132 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[5]/D
+AFTER PATH SLACK=-0.124 FROM=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[2]/C TO=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[0]/D
+AFTER PATH SLACK=-0.115 FROM=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[5]/C TO=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0_reg[3]/D
+AFTER PATH SLACK=-0.062 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0_reg[5]/D
+AFTER PATH SLACK=-0.057 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[0]/D
+AFTER PATH SLACK=-0.056 FROM=design_1_i/system_ila_0/inst/ila_lib/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[1]/C TO=design_1_i/system_ila_0/inst/ila_lib/inst/ila_core_inst/xsdb_memory_read_inst/read_addr_reg[4]/CE
+WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Writing placer database...
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Write XDEF Complete: Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2706.926 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/XilinxProjects/project_3/reports/timing_diagnosis_20261119/postroute_trial/pvhop_postroute_opt.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 2706.926 ; gain = 0.000
+POSTROUTE_TIMING_NOT_CLOSED
+# close $fh
+# exit 0
+INFO: [Common 17-206] Exiting Vivado at Thu Nov 19 14:22:16 2026...

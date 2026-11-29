@@ -1,0 +1,24 @@
+{
+  "status": "SIMULATION_PASS",
+  "board": false,
+  "tx": {
+    "status": "RTL_PASS",
+    "unit": "tx",
+    "board": false,
+    "frames": 5,
+    "hops": 138,
+    "reference": "Python AESCCM/AES ECB",
+    "rekey_during": "SEND stall and PACK stall"
+  },
+  "tests": [
+    "metadata reset",
+    "metadata abort",
+    "existing ILA source-event alignment",
+    "no missing ILA events",
+    "PRF/CCM independent Python reference",
+    "rekey SEND/PACK stall",
+    "observer metadata epoch255/256/full32",
+    "metadata held across TX abort/reset"
+  ],
+  "prechange_frames_and_hops_byte_identical": true
+}

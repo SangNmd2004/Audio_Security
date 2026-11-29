@@ -1,0 +1,1 @@
+DIGITAL_CAPTURE_COMPLETE; physical probe0/64bit, probe1/1bit

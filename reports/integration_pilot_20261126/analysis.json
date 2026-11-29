@@ -1,0 +1,153 @@
+{
+  "pilot_pairs": 3,
+  "main_successful_runs": 6,
+  "restoration_excluded": true,
+  "groups": {
+    "baseline": {
+      "n": 3,
+      "metrics": {
+        "elapsed_us": {
+          "values": [
+            2847916,
+            2845543,
+            2839775
+          ],
+          "mean": 2844411.3333333335,
+          "median": 2845543.0,
+          "min": 2839775,
+          "max": 2847916
+        },
+        "max_gap_us": {
+          "values": [
+            41396,
+            39026,
+            16328
+          ],
+          "mean": 32250.0,
+          "median": 39026.0,
+          "min": 16328,
+          "max": 41396
+        },
+        "kem_us": {
+          "values": [
+            5528,
+            5528,
+            5526
+          ],
+          "mean": 5527.333333333333,
+          "median": 5528.0,
+          "min": 5526,
+          "max": 5528
+        },
+        "init_kdf_us": {
+          "values": [
+            201,
+            201,
+            201
+          ],
+          "mean": 201.0,
+          "median": 201.0,
+          "min": 201,
+          "max": 201
+        }
+      }
+    },
+    "rekey": {
+      "n": 3,
+      "metrics": {
+        "elapsed_us": {
+          "values": [
+            2839737,
+            2839899,
+            2839781
+          ],
+          "mean": 2839805.6666666665,
+          "median": 2839781.0,
+          "min": 2839737,
+          "max": 2839899
+        },
+        "max_gap_us": {
+          "values": [
+            11445,
+            12520,
+            23351
+          ],
+          "mean": 15772.0,
+          "median": 12520.0,
+          "min": 11445,
+          "max": 23351
+        },
+        "kem_us": {
+          "values": [
+            5527,
+            5527,
+            5530
+          ],
+          "mean": 5528.0,
+          "median": 5527.0,
+          "min": 5527,
+          "max": 5530
+        },
+        "init_kdf_us": {
+          "values": [
+            201,
+            200,
+            201
+          ],
+          "mean": 200.66666666666666,
+          "median": 201.0,
+          "min": 200,
+          "max": 201
+        }
+      }
+    }
+  },
+  "pairs": [
+    {
+      "pair": 1,
+      "baseline_us": 2847916,
+      "rekey_us": 2839737,
+      "delta_us": -8179,
+      "delta_percent": -0.28719245932815435
+    },
+    {
+      "pair": 2,
+      "baseline_us": 2845543,
+      "rekey_us": 2839899,
+      "delta_us": -5644,
+      "delta_percent": -0.19834527188659598
+    },
+    {
+      "pair": 3,
+      "baseline_us": 2839775,
+      "rekey_us": 2839781,
+      "delta_us": 6,
+      "delta_percent": 0.0002112843447104084
+    }
+  ],
+  "rekeys": 9,
+  "all_slot_errors": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "rekey_wait_us": [
+    152461,
+    162283,
+    157968,
+    158282,
+    159387,
+    165028,
+    158681,
+    164655,
+    159356
+  ],
+  "rekey_minus_baseline_median_paired_us": -5644.0,
+  "inference": "Small pilot, descriptive only; negative timing delta does not prove rekey speeds up system"
+}

@@ -1,0 +1,1 @@
+{"status": "HOST_CHECKER_PASS", "positive": 1, "negative": ["prf", "ftw", "missing", "duplicate", "clock", "wrong_targets"], "synthetic_only": true}

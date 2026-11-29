@@ -1,0 +1,2 @@
+STATUS=FAILED
+ERROR=Expected one hop_ila_src. Load the matching diagnostic bitstream AND LTX. Found: 

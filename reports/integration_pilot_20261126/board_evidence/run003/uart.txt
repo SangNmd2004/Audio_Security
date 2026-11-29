@@ -1,0 +1,23 @@
+
+SECURITY_V3 READY CLOCKS=20/200MHz UART=115200_8N1
+[BOARD] ZC702 internal loopback; DAC/PLL initialization skipped.
+[LAB] Nominal-condition PL TRNG only; operating range not assessed.
+[ASYNC] R=RAM baseline, A=3 rekeys while DMA active; one audio run per PL load.
+[SG] Requires SG bit/XSA/BSP. Use R/A; Simple DMA commands B/S disabled.
+[STREAM] P=SD probe; O=Restore input.wav; T=Stream baseline; K=Stream 3 rekeys; X=Negative control (skewed rekey)
+Select (6=session, S=SD rekey, B=SD baseline, D=status): 6
+[V3] SESSION_READY SINGLE_NODE KEM_CALLS=1 KEYGEN_US=1635 ENCAPS_US=1827 DECAPS_US=2065 KEM_US=5527 INIT_KDF_US=200 EPOCH=1
+Select (6=session, S=SD rekey, B=SD baseline, D=status): K
+[STREAM] BEGIN: Initializing pool N=8 (128KiB TX/RX), rekeys=3...
+[STREAM] File opened: 1248533 samples, rate=48000, 305 blocks expected.
+[STREAM] Streaming pipeline ACTIVE...
+[STREAM] STREAM_V1 REKEY epoch=2 target=71 observed_slot=71 arm_busy=3 switch_busy=3 wait_us=158282
+[STREAM] STREAM_V1 REKEY epoch=3 target=87 observed_slot=87 arm_busy=3 switch_busy=3 wait_us=159387
+[STREAM] STREAM_V1 REKEY epoch=4 target=103 observed_slot=103 arm_busy=3 switch_busy=3 wait_us=165028
+[STREAM] STREAM_V1 COMPLETE samples=1248533 rate=48000 blocks=305 rekeys=3 input_crc32=91b24bc7 output_crc32=8c2eec53 auth_ok=39040 auth_err=0 last_seq=39039 elapsed_us=2839899 max_gap_us=12520 file=0:/AR0116.WAV
+[V3] KEM_CALLS=1 SW_EPOCH=4 TX_EPOCH=4 RX_EPOCH=4 TX_SLOT=400 RX_SEQ=39039
+[V3] TX_STATUS=00000001 RX_STATUS=00000009 AUTH_OK=39040 AUTH_ERR=0
+Select (6=session, S=SD rekey, B=SD baseline, D=status): D
+[V3] KEM_CALLS=1 SW_EPOCH=4 TX_EPOCH=4 RX_EPOCH=4 TX_SLOT=404 RX_SEQ=39039
+[V3] TX_STATUS=00000001 RX_STATUS=00000009 AUTH_OK=39040 AUTH_ERR=0
+Select (6=session, S=SD rekey, B=SD baseline, D=status): 

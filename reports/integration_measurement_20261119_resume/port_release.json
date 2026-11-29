@@ -1,0 +1,14 @@
+{
+  "com3_released": true,
+  "check": "exclusive open/read/close succeeded",
+  "received_bytes": 0,
+  "timestamp": "2026-11-19T09:30:42.315320+07:00",
+  "baseline_restored": true,
+  "restoration_receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_093009_7a932b93\\result.json",
+  "restoration_wav": "0:/AR0088.WAV",
+  "board_quiesced": true,
+  "sd_safe_for_physical_transfer": true,
+  "pc_verification_complete": true,
+  "sd_location": "PC E:",
+  "final_check_at": "2026-11-19T09:38:21.014508+07:00"
+}

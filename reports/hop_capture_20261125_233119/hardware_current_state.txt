@@ -1,0 +1,6 @@
+ILA_src=design_1_i/hop_ila_src
+EVENT_src=design_1_i/hop_test_observer_0_src_event
+METADATA_WIDTH=64
+ILA_dst=design_1_i/hop_ila_dst
+EVENT_dst=design_1_i/hop_test_observer_0_dst_event_1
+STATUS=HARDWARE_ILA_READY

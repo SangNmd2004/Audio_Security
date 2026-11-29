@@ -1,0 +1,16 @@
+{
+  "research\\paper_bpsk\\capture_checker.py": "8e48e27c04f6bc70a4d823675feb20b1a1e5cb171086c67ec72bd8a1498ae2ba",
+  "research\\paper_bpsk\\reference.py": "7cb99205745f623ca4d4e7e3109d17971ac46560005a8ef30e760437c3e65791",
+  "research\\paper_bpsk\\run_board.py": "e881cfd0afb801e44a0fc94333acd2049c9b6028d698185b580267458c2af965",
+  "research\\paper_bpsk\\test_board_harness.py": "9a7d1afa65082383374fd50a11c07df2fd01d62dc7361eb6a95be62b549afc98",
+  "research\\paper_bpsk\\test_capture_checker.py": "0a480717c6aea38426a54ea4d4e8a3a3dde1aa78629e80565c8b0f6b45b9c23b",
+  "research\\paper_bpsk\\test_reconstruction.py": "bcf81ef375961f6d40f89b4d2b57e8cf5c703ecffb720bb3cc60f539226ad798",
+  "research\\paper_bpsk\\beritelli_bpsk.v": "8de7b0bc20640071fe5cfb99a358f9daddae462647ca0c42bed8e5bd0076c531",
+  "research\\paper_bpsk\\paper_bpsk_harness.v": "4f7911817f20fb42adb980a674d660d269bae5a8e0d06604b0db3171b942bbdc",
+  "research\\paper_bpsk\\build_board.tcl": "a3bfd961ac9118e509f16b374b7b6cf0d7cda806773f2f082819ce1560528d81",
+  "research\\paper_bpsk\\build_component.tcl": "937262c77763741f1bf4a375643e0b8df907db7e72f04b5c81b0cb155ba05ace",
+  "research\\paper_bpsk\\capture_board.tcl": "647a925cecaf451e6f667b2fef8a6615a4ee97fb56c53101755d6de6d0136b2e",
+  "research\\paper_bpsk\\export_board.tcl": "62ff9596c5837216b65908e01fe08cd134bd95b5a94ecba645e39ce444efbcd4",
+  "research\\paper_bpsk\\export_user_approved.tcl": "881ee3d14553d12a524e62f1af8e9799f772e6a53ccb1f3c3be0ce9139b4bceb",
+  "research\\paper_bpsk\\rebuild_ila_timing.tcl": "e734e6937c196a9a5b335cb86d0ca4bf06ac773ac8bdf12536d323ace324d1fa"
+}

@@ -1,0 +1,3 @@
+MATCHED_BOARD_PROJECT_READY: D:/FHMatch_20261126/fhmatch.xpr
+Real IP P10/W10; Native ILA64/64/1; source clock200MHz nominal; no build launched
+synth_1=Not started;impl_1=Not started

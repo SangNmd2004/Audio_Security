@@ -1,0 +1,22 @@
+{
+ "title":"6. Lộ trình đến khi hoàn thành đồ án",
+ "intro":"Thứ tự thực hiện: bản số ổn định → kiểm nhảy tần → audio đúng nhịp → nguồn ngẫu nhiên và khóa → hai đầu độc lập → phần phát/thu RF → demo toàn hệ thống → số liệu đối chứng → bàn giao. Chỉ chuyển bước khi đã có kết quả của bước trước.",
+ "headers":["Bước","Cần làm gì?","Xong khi nào / sản phẩm phải có?"],
+ "steps":[
+ ["1. Chốt bản chạy trên kit","Nạp bản có khối quan sát mới cùng phần mềm phù hợp. Chạy lại không đổi khóa và có đổi khóa, rồi so WAV với mô hình.","Hai chế độ đều chạy đúng, WAV không sai mẫu so mô hình; không có lỗi xác thực ngoài ca cố ý. Lưu bộ chương trình và log của bản đã kiểm."],
+ ["2. Kiểm nhảy tần khi đổi khóa","Ghi lại kênh, thế hệ khóa và mốc đổi khóa trước–trong–sau rekey. So chuỗi thu được với mô hình tính toán.","Kênh và khóa khớp mô hình ở cửa sổ đổi khóa; không dùng nhầm khóa/thế hệ. Có hình hoặc bảng đối chiếu từ dữ liệu đo thực."],
+ ["3. Chạy audio đúng nhịp","Bắt đầu bằng cấp tệp theo nhịp 48 kHz. Đo độ trễ, khoảng ngắt và tình trạng bộ đệm; sau đó ghép đầu vào/đầu ra audio theo phạm vi demo.","Chạy trọn kịch bản đã chọn với nhiều lần đổi khóa; không mất/lặp mẫu so mô hình, không cạn/tràn đệm. Có số đo độ trễ và khoảng ngắt."],
+ ["4. Hoàn thiện nguồn ngẫu nhiên và khóa","Kiểm lỗi TRNG, khởi tạo lại và vòng đời phiên. Không dùng seed cố định hoặc tái dùng cặp khóa–nonce. Ghi rõ điều kiện đã đánh giá entropy.","Lỗi nguồn ngẫu nhiên được phát hiện và xử lý; khởi động lại không làm tái dùng phiên sai. Có kết quả đánh giá và giới hạn rõ, không cần tuyên bố chứng nhận NIST."],
+ ["5. Nối hai đầu độc lập","Dùng hai đầu phát/thu phù hợp; trước hết thử qua kết nối số có kiểm soát. Truyền dữ liệu thiết lập khóa thật, xác thực đối tác và thiết kế đồng bộ ban đầu.","Hai đầu tạo được phiên với nhau, truyền và khôi phục đúng tệp; thử khung sai và phát lại bị từ chối. Không còn chỉ tự kiểm KEM trên một ARM."],
+ ["6. Hoàn thiện đường phát và thu RF","Chốt phần cứng thu và cách đưa dữ liệu thu về giải mã. Kiểm DAC, dao động nội, mixer; đo qua cáp trước. Bổ sung lấy mẫu, đồng bộ và giải điều chế ở đầu thu.","Có tín hiệu/kênh đúng trên thiết bị đo và đầu thu lấy được khung số. Có sơ đồ phần cứng, cấu hình đo và dữ liệu thu; chưa suy từ loopback ra RF."],
+ ["7. Demo toàn hệ thống","Truyền audio từ đầu phát sang đầu thu qua đường RF đã kiểm. Thử đổi khóa khi đang chạy, khung sai, mất đồng bộ và khởi động lại.","Đầu thu nghe/lưu được audio đúng theo mô hình; đổi khóa và xử lý lỗi đúng kịch bản. Có video demo, log hai đầu và bộ tệp kiểm chứng."],
+ ["8. Chốt số liệu và đóng góp","So sánh có/không đổi khóa trên cùng cấu hình và đầu vào. Tổng hợp độ trễ, khoảng ngắt, tài nguyên, RAM và công suất. Chỉ nêu tăng tốc nếu có phép so CPU-only phù hợp.","Mỗi đóng góp có một phép đo hoặc ca kiểm chứng tương ứng. Có bảng so sánh, đồ thị và phần giải thích nguyên nhân/giới hạn; giữ cả sự cố ngoài dự kiến."],
+ ["9. Hoàn tất hồ sơ và bảo vệ","Chốt mã nguồn, cấu hình phần cứng/phần mềm, dữ liệu đo và hướng dẫn chạy. Hoàn thiện báo cáo, bài báo tham khảo, slide và kịch bản demo.","Người khác có thể lặp lại demo từ gói bàn giao. Báo cáo phân biệt rõ phần đã đo/chưa đo; đóng góp, bằng chứng và hạn chế thống nhất với slide/demo."]
+ ],
+ "finish_heading":"Hiểu đúng mốc hoàn thành",
+ "finish":[
+ "Mốc A — nền tảng số trên một kit: đạt bước 1–4 và có đo/bàn giao tương ứng ở bước 8–9. Có thể trình bày đây là kết quả tích hợp số; phần hai đầu và RF vẫn là việc chưa hoàn thành.",
+ "Mốc B — truyền thanh vô tuyến hai đầu: hoàn thành cả bước 1–9, gồm đường thu thực và demo audio qua RF. Đây là đích đầy đủ của mục tiêu truyền thanh vô tuyến.",
+ "Hiện tại cần bắt đầu từ bước 1. Bước 5–7 cần chốt thêm thiết bị thu/phần cứng và phát triển chức năng; chưa thể xem là các phép kiểm đã sẵn sàng chạy. Phạm vi nộp đồ án cần thống nhất với giảng viên hướng dẫn."
+ ]
+}

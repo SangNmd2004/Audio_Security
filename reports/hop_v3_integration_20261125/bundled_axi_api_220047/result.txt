@@ -1,0 +1,1 @@
+PASS: actual module refresh and repeated refresh preserve named scalar/AXI/port endpoints; true clock/AXI disconnect rejected

@@ -1,5 +1,10 @@
 # TASK-014: Rekey bất đồng bộ và DMA SG
 
+Trạng thái18/11/2026:ĐÓNG mốc Simple async/SG và soak đã đạt.
+Nguồn:SG_BOARD_PASS_20261020.md,SG_WAV_PC_20261020.json,SG_SOAK_20261020.md trong docs/results/.
+Kế hoạch17/10 dưới đây là lịch sử;streaming hardening thuộc TASK-015.
+Hồi quy hopping V3/SG theo docs/status/NEXT_ACTIONS.md.
+
 Ngày 2026-10-17. User cho triển khai kế hoạch, yêu cầu checkpoint đầy đủ.
 Giữ nguyên mốc V3 SD PASS; user xác nhận âm thanh đạt/giống nhau (chưa có file/verifier mới trên PC).
 
@@ -40,5 +45,6 @@ Mỗi đơn vị đọc <=5 source, sửa <=3 source/test + feature/status (<=5 
 ## Hoàn thành
 - Host test lỗi/timeout/ownership; ARM build riêng; board chỉ test khi còn kết nối/SD phù hợp.
 - Báo cáo rõ PASS host/simulation/board và việc cần user generate bit mới.
-- 17/10: async board PASS; SG clone validate/reopen PASS,12 nhóm host và ARM compile PASS.
-  SG chưa có bit/XSA/BSP/board mới; build guide tại docs/STREAMING_SG_BUILD_AND_TEST.md.
+- 17/10:async board PASS;SG clone validate/reopen và host/ARM compile PASS.
+- 20/10:SG board PASS,305 BD,39040 frame,MAC0,3 in-flight rekey;WAV PC và soak PASS.
+  Không đồng nghĩa live/OTA PASS;không lặp lại chuẩn bị SG đã xong.

@@ -1,0 +1,56 @@
+[
+  {
+    "local": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_4031.wav",
+    "card_name": "PV4031.WAV",
+    "samples": 4031,
+    "sha256": "deac121656b3b028b385ec01f7f1ad248aa15bd37aec2774750b5bebe9c9489a"
+  },
+  {
+    "local": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_4032.wav",
+    "card_name": "PV4032.WAV",
+    "samples": 4032,
+    "sha256": "83397b3c96a69e7c804c9f9d53690dad656e56be641b381d9dfbfefa9fe65da7"
+  },
+  {
+    "local": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_4033.wav",
+    "card_name": "PV4033.WAV",
+    "samples": 4033,
+    "sha256": "c25e270868b9848ccac406f9c9fef063950b443e717b20503a3896df23be704d"
+  },
+  {
+    "local": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_4068.wav",
+    "card_name": "PV4068.WAV",
+    "samples": 4068,
+    "sha256": "658805afd9439027eff30c127dc9d2f8fac5426089fa3446254206e017ecb40a"
+  },
+  {
+    "local": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_4095.wav",
+    "card_name": "PV4095.WAV",
+    "samples": 4095,
+    "sha256": "02f225ca0d08706b0f9d7b8873dea40232cf8c70df8d2978c56ca299a2e0d8c0"
+  },
+  {
+    "local": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_4096.wav",
+    "card_name": "PV4096.WAV",
+    "samples": 4096,
+    "sha256": "68fbb99eadc8aa1c13976f3d85fff2c6fb2e61775840dc87e8e7caa295b75e83"
+  },
+  {
+    "local": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_4097.wav",
+    "card_name": "PV4097.WAV",
+    "samples": 4097,
+    "sha256": "19f683179103d351c27bf83f258ba67ee3bdc9037181e2a76a1418b4bbc27096"
+  },
+  {
+    "local": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_8192.wav",
+    "card_name": "PV8192.WAV",
+    "samples": 8192,
+    "sha256": "f09176451bca37735c8c34f62cb2f5a2f997f5aaae58092ef7a4d190547e4886"
+  },
+  {
+    "local": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_next_fixtures_20261118\\large_2497066.wav",
+    "card_name": "PV2497.WAV",
+    "samples": 2497066,
+    "sha256": "93a85f9f0b0082919033619f69e9b51219cedf45614b8bef0ea23017d78d8a15"
+  }
+]

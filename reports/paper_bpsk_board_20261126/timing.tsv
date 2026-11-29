@@ -1,0 +1,14 @@
+setup_slack_ns	-0.331
+hold_slack_ns	0.021
+DRC_errors	0
+STATS.ELAPSED	00:03:39
+STATS.TNS	-0.650712
+STATS.THS	0.000000
+STATS.WNS	-0.331323
+STATS.WHS	0.020727
+STATS.TPWS	0.000000
+STATS.TOTAL_POWER	1.828748
+STATS.FAILED_NETS	0
+clock_clk_fpga_1_period_ns	5.000
+clock_clk_fpga_0_period_ns	20.000
+clock_dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_inst/SERIES7_BSCAN.bscan_inst/TCK_period_ns	33.000

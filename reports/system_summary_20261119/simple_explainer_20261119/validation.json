@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "pages": 4,
+  "sections": 6,
+  "research_works": 6,
+  "source_links": 10,
+  "logical_diagrams": 3,
+  "embedded_images": 2,
+  "tables": 3,
+  "equations": 0,
+  "language_layout_statistics": "checked",
+  "scope": "one-board digital loopback results; V3 hopping capture and RF validation remain pending",
+  "files": {
+    "BAO_CAO_ZC702_DE_HIEU.docx": {
+      "bytes": 612257,
+      "sha256": "5897a12bdd9627f956900c61d17035c33ac2049cd2bd96e317424ea201da2457"
+    },
+    "BAO_CAO_ZC702_DE_HIEU.pdf": {
+      "bytes": 654786,
+      "sha256": "49fc6be00a1debb2bd06e1858a5857e4507705078c96df5f1711d63aebf770f6"
+    }
+  }
+}

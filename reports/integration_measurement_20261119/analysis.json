@@ -1,0 +1,39 @@
+{
+  "paired_delta_us": {
+    "min": -38521.0,
+    "median": 5.0,
+    "p95": 13236.399999999974,
+    "max": 30301.0,
+    "mean": -1702.0
+  },
+  "paired_relative_percent": {
+    "min": -1.3383377248571364,
+    "median": 0.00017606855123401165,
+    "p95": 0.4660747248255089,
+    "max": 1.066932111554458,
+    "mean": -0.058290968653963215
+  },
+  "baseline_original_samples_per_s": {
+    "min": 433778.66997976566,
+    "median": 439640.39528208075,
+    "p95": 439659.8556421251,
+    "max": 439667.33363336266,
+    "mean": 439017.42726977105
+  },
+  "rekey_original_samples_per_s": {
+    "min": 434981.4811137322,
+    "median": 439652.4706865017,
+    "p95": 439665.53767908947,
+    "max": 439671.8236795316,
+    "mean": 439277.169658793
+  },
+  "rekey_event_count": 45,
+  "slot_error_min": 0,
+  "slot_error_max": 1,
+  "successful_frames_main_campaign": 1171200,
+  "ordinary_mac_errors": 0,
+  "raw_replays_passed": 32,
+  "restoration_receipt": null,
+  "pc_wav_comparison": "ALL_PCM_PASS_32_FILES",
+  "source_hashes_stable": true
+}

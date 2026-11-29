@@ -1,0 +1,3 @@
+DEBUG_CORES=dbg_hub design_1_i/hop_ila_dst design_1_i/hop_ila_src design_1_i/system_ila_0/inst/ila_lib design_1_i/system_ila_1/inst/ila_lib design_1_i/system_ila_2/inst/ila_lib
+DEBUG_HUB_100MHZ_CANDIDATES=design_1_i/processing_system7_0/inst/FCLK_CLK1 {design_1_i/util_ds_buf_0/U0/BUFG_O[0]} {design_1_i/util_ds_buf_5/U0/BUFG_O[0]}
+DEBUG_HUB100_ERROR=Expected one buffered 200MHz input net

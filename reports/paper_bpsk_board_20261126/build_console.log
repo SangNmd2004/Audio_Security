@@ -1,0 +1,1004 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Thu Nov 26 09:43:54 2026
+# Process ID: 25532
+# Current directory: D:/XilinxProjects/project_3
+# Command line: vivado.exe -mode batch -notrace -log reports/paper_bpsk_board_20261126/build_console.log -journal reports/paper_bpsk_board_20261126/build_console.jou -source research/paper_bpsk/build_board.tcl
+# Log file: D:/XilinxProjects/project_3/reports/paper_bpsk_board_20261126/build_console.log
+# Journal file: D:/XilinxProjects/project_3\reports/paper_bpsk_board_20261126/build_console.jou
+#-----------------------------------------------------------
+source research/paper_bpsk/build_board.tcl -notrace
+create_project: Time (s): cpu = 00:00:02 ; elapsed = 00:00:07 . Memory (MB): peak = 1108.746 ; gain = 0.000
+Wrote  : <D:\FHBpsk_20261126\fhbpsk.srcs\sources_1\bd\bench\bench.bd> 
+INFO: [IP_Flow 19-5107] Inferred bus interface 'resetn' of definition 'xilinx.com:signal:reset:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-5107] Inferred bus interface 'clk' of definition 'xilinx.com:signal:clock:1.0' (from Xilinx Repository).
+INFO: [IP_Flow 19-4728] Bus Interface 'resetn': Added interface parameter 'POLARITY' with value 'ACTIVE_LOW'.
+INFO: [IP_Flow 19-4728] Bus Interface 'clk': Added interface parameter 'ASSOCIATED_RESET' with value 'resetn'.
+WARNING: [IP_Flow 19-5661] Bus Interface 'clk' does not have any bus interfaces associated with it.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [xilinx.com:ip:ila:6.2-6] /capture: Xilinx recommends using the System ILA IP in IP Integrator. The System ILA IP is functionally equivalent to an ILA and offers additional benefits in debugging interfaces both within IP Integrator and the Hardware Manager. Consult the Programming and Debug User Guide UG908 for further details.
+WARNING: [BD 41-1306] The connection to interface pin </capture/probe0> is being overridden by the user with net <harness_record>. This pin will not be connected as a part of interface connection <SLOT_0_AXI>.
+WARNING: [BD 41-1306] The connection to interface pin </capture/probe1> is being overridden by the user with net <harness_tick>. This pin will not be connected as a part of interface connection <SLOT_0_AXI>.
+CRITICAL WARNING: [BD 41-1367] The port name 'record' of cell '/harness' is a reserved keyword in a Hardware Description Language. Please consider renaming the port.
+CRITICAL WARNING: [BD 41-1348] Reset pin /harness/resetn (associated clock /harness/clk) is connected to asynchronous reset source /processing_system7_0/FCLK_RESET1_N.
+This may prevent design from meeting timing. Please add Processor System Reset module to create a reset that is synchronous to the associated clock source /processing_system7_0/FCLK_CLK1.
+Wrote  : <D:\FHBpsk_20261126\fhbpsk.srcs\sources_1\bd\bench\bench.bd> 
+INFO: [BD 41-1662] The design 'bench.bd' is already validated. Therefore parameter propagation will not be re-run.
+VHDL Output written to : D:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/synth/bench.v
+VHDL Output written to : D:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/sim/bench.v
+VHDL Output written to : D:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/hdl/bench_wrapper.v
+INFO: [BD 41-1029] Generation completed for the IP Integrator block processing_system7_0 .
+INFO: [BD 41-1029] Generation completed for the IP Integrator block harness .
+WARNING: [IP_Flow 19-4994] Overwriting existing constraint file 'd:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_capture_0/bench_capture_0_ooc.xdc'
+INFO: [BD 41-1029] Generation completed for the IP Integrator block capture .
+Exporting to file D:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/hw_handoff/bench.hwh
+Generated Block Design Tcl file D:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/hw_handoff/bench_bd.tcl
+Generated Hardware Definition File D:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/synth/bench.hwdef
+generate_target: Time (s): cpu = 00:00:20 ; elapsed = 00:00:34 . Memory (MB): peak = 1108.746 ; gain = 0.000
+INFO: [IP_Flow 19-7066] Running IP cache check for IP bench_capture_0
+INFO: [IP_Flow 19-7066] Running IP cache check for IP bench_processing_system7_0_0
+[Thu Nov 26 09:45:04 2026] Launched bench_processing_system7_0_0_synth_1, bench_capture_0_synth_1, bench_harness_0_synth_1...
+Run output will be captured here:
+bench_processing_system7_0_0_synth_1: D:/FHBpsk_20261126/fhbpsk.runs/bench_processing_system7_0_0_synth_1/runme.log
+bench_capture_0_synth_1: D:/FHBpsk_20261126/fhbpsk.runs/bench_capture_0_synth_1/runme.log
+bench_harness_0_synth_1: D:/FHBpsk_20261126/fhbpsk.runs/bench_harness_0_synth_1/runme.log
+[Thu Nov 26 09:45:04 2026] Launched synth_1...
+Run output will be captured here: D:/FHBpsk_20261126/fhbpsk.runs/synth_1/runme.log
+[Thu Nov 26 09:45:04 2026] Waiting for synth_1 to finish...
+
+*** Running vivado
+    with args -log bench_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source bench_wrapper.tcl
+
+
+
+****** Vivado v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source bench_wrapper.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2020.2/data/ip'.
+add_files: Time (s): cpu = 00:00:02 ; elapsed = 00:00:06 . Memory (MB): peak = 1144.492 ; gain = 0.000
+Command: synth_design -top bench_wrapper -part xc7z020clg484-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 1 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 2016
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1201.781 ; gain = 57.289
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'bench_wrapper' [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/hdl/bench_wrapper.v:12]
+INFO: [Synth 8-6157] synthesizing module 'bench' [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/synth/bench.v:13]
+WARNING: [Synth 8-4446] all outputs are unconnected for this instance and logic may be removed [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/synth/bench.v:83]
+INFO: [Synth 8-6157] synthesizing module 'bench_capture_0' [D:/FHBpsk_20261126/fhbpsk.runs/synth_1/.Xil/Vivado-23828-Admin-PC/realtime/bench_capture_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bench_capture_0' (1#1) [D:/FHBpsk_20261126/fhbpsk.runs/synth_1/.Xil/Vivado-23828-Admin-PC/realtime/bench_capture_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'bench_harness_0' [D:/FHBpsk_20261126/fhbpsk.runs/synth_1/.Xil/Vivado-23828-Admin-PC/realtime/bench_harness_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bench_harness_0' (2#1) [D:/FHBpsk_20261126/fhbpsk.runs/synth_1/.Xil/Vivado-23828-Admin-PC/realtime/bench_harness_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'bench_processing_system7_0_0' [D:/FHBpsk_20261126/fhbpsk.runs/synth_1/.Xil/Vivado-23828-Admin-PC/realtime/bench_processing_system7_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'bench_processing_system7_0_0' (3#1) [D:/FHBpsk_20261126/fhbpsk.runs/synth_1/.Xil/Vivado-23828-Admin-PC/realtime/bench_processing_system7_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'TTC0_WAVE0_OUT' of module 'bench_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/synth/bench.v:134]
+WARNING: [Synth 8-7071] port 'TTC0_WAVE1_OUT' of module 'bench_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/synth/bench.v:134]
+WARNING: [Synth 8-7071] port 'TTC0_WAVE2_OUT' of module 'bench_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/synth/bench.v:134]
+WARNING: [Synth 8-7071] port 'USB0_PORT_INDCTL' of module 'bench_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/synth/bench.v:134]
+WARNING: [Synth 8-7071] port 'USB0_VBUS_PWRSELECT' of module 'bench_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/synth/bench.v:134]
+WARNING: [Synth 8-7071] port 'FCLK_CLK0' of module 'bench_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/synth/bench.v:134]
+WARNING: [Synth 8-7071] port 'FCLK_RESET0_N' of module 'bench_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/synth/bench.v:134]
+WARNING: [Synth 8-7023] instance 'processing_system7_0' of module 'bench_processing_system7_0_0' has 31 connections declared, but only 24 given [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/synth/bench.v:134]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'harness'. This will prevent further optimization [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/synth/bench.v:129]
+INFO: [Synth 8-6071] Mark debug on the nets applies keep_hierarchy on instance 'capture'. This will prevent further optimization [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/synth/bench.v:83]
+INFO: [Synth 8-6155] done synthesizing module 'bench' (4#1) [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/synth/bench.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'bench_wrapper' (5#1) [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/hdl/bench_wrapper.v:12]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1256.727 ; gain = 112.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1256.727 ; gain = 112.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1256.727 ; gain = 112.234
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1256.727 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc] for cell 'bench_i/processing_system7_0'
+Finished Parsing XDC File [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc] for cell 'bench_i/processing_system7_0'
+Parsing XDC File [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_harness_0/bench_harness_0/bench_harness_0_in_context.xdc] for cell 'bench_i/harness'
+Finished Parsing XDC File [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_harness_0/bench_harness_0/bench_harness_0_in_context.xdc] for cell 'bench_i/harness'
+Parsing XDC File [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_capture_0/bench_capture_0/bench_capture_0_in_context.xdc] for cell 'bench_i/capture'
+Finished Parsing XDC File [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_capture_0/bench_capture_0/bench_capture_0_in_context.xdc] for cell 'bench_i/capture'
+Parsing XDC File [D:/FHBpsk_20261126/fhbpsk.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [D:/FHBpsk_20261126/fhbpsk.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1280.430 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.012 . Memory (MB): peak = 1280.430 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1283.242 ; gain = 138.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg484-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1283.242 ; gain = 138.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_addr[0]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 3).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_addr[0]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 4).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_addr[10]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 5).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_addr[10]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 6).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_addr[11]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 7).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_addr[11]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 8).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_addr[12]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 9).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_addr[12]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 10).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_addr[13]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 11).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_addr[13]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 12).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_addr[14]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 13).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_addr[14]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 14).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_addr[1]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 15).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_addr[1]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 16).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_addr[2]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 17).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_addr[2]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 18).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_addr[3]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 19).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_addr[3]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 20).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_addr[4]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 21).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_addr[4]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 22).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_addr[5]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 23).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_addr[5]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 24).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_addr[6]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 25).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_addr[6]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 26).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_addr[7]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 27).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_addr[7]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 28).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_addr[8]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 29).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_addr[8]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 30).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_addr[9]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 31).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_addr[9]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 32).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_ba[0]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 33).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_ba[0]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 34).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_ba[1]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 35).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_ba[1]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 36).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_ba[2]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 37).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_ba[2]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 38).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_cas_n. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 39).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_cas_n. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 40).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_cke. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 41).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_cke. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 42).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_cs_n. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 43).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_cs_n. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 44).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_ck_p. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 45).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_ck_p. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 46).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_ck_n. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 47).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_ck_n. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 48).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dm[0]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 49).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dm[0]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 50).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dm[1]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 51).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dm[1]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 52).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dm[2]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 53).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dm[2]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 54).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dm[3]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 55).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dm[3]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 56).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dqs_p[0]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 57).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dqs_p[0]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 58).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dqs_p[1]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 59).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dqs_p[1]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 60).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dqs_p[2]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 61).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dqs_p[2]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 62).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dqs_p[3]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 63).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dqs_p[3]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 64).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dqs_n[0]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 65).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dqs_n[0]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 66).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dqs_n[1]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 67).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dqs_n[1]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 68).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dqs_n[2]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 69).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dqs_n[2]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 70).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dqs_n[3]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 71).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dqs_n[3]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 72).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[0]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 73).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[0]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 74).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[10]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 75).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[10]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 76).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[11]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 77).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[11]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 78).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[12]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 79).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[12]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 80).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[13]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 81).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[13]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 82).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[14]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 83).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[14]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 84).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[15]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 85).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[15]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 86).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[16]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 87).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[16]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 88).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[17]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 89).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[17]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 90).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[18]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 91).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[18]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 92).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[19]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 93).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[19]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 94).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[1]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 95).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[1]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 96).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[20]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 97).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[20]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 98).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[21]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 99).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[21]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 100).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[22]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 101).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[22]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 102).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[23]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 103).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[23]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 104).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[24]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 105).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[24]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 106).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[25]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 107).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[25]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 108).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[26]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 109).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[26]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 110).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[27]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 111).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[27]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 112).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[28]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 113).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[28]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 114).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[29]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 115).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[29]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 116).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[2]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 117).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[2]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 118).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[30]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 119).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[30]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 120).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[31]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 121).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[31]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 122).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[3]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 123).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[3]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 124).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[4]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 125).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[4]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 126).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[5]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 127).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[5]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 128).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[6]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 129).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[6]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 130).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[7]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 131).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[7]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 132).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[8]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 133).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[8]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 134).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_dq[9]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 135).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_dq[9]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 136).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_reset_n. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 137).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_reset_n. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 138).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_odt. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 139).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_odt. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 140).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_ras_n. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 141).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_ras_n. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 142).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_ddr_vrn. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 143).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_ddr_vrn. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 144).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_ddr_vrp. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 145).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_ddr_vrp. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 146).
+Applied set_property IO_BUFFER_TYPE = NONE for DDR_we_n. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 147).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for DDR_we_n. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 148).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[0]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 149).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[0]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 150).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[10]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 151).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[10]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 152).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[11]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 153).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[11]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 154).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[12]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 155).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[12]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 156).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[13]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 157).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[13]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 158).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[14]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 159).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[14]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 160).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[15]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 161).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[15]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 162).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[16]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 163).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[16]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 164).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[17]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 165).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[17]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 166).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[18]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 167).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[18]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 168).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[19]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 169).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[19]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 170).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[1]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 171).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[1]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 172).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[20]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 173).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[20]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 174).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[21]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 175).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[21]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 176).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[22]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 177).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[22]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 178).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[23]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 179).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[23]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 180).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[24]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 181).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[24]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 182).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[25]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 183).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[25]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 184).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[26]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 185).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[26]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 186).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[27]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 187).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[27]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 188).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[28]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 189).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[28]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 190).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[29]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 191).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[29]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 192).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[2]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 193).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[2]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 194).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[30]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 195).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[30]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 196).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[31]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 197).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[31]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 198).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[32]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 199).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[32]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 200).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[33]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 201).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[33]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 202).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[34]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 203).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[34]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 204).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[35]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 205).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[35]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 206).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[36]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 207).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[36]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 208).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[37]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 209).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[37]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 210).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[38]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 211).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[38]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 212).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[39]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 213).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[39]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 214).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[3]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 215).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[3]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 216).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[40]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 217).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[40]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 218).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[41]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 219).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[41]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 220).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[42]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 221).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[42]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 222).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[43]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 223).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[43]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 224).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[44]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 225).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[44]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 226).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[45]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 227).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[45]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 228).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[46]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 229).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[46]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 230).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[47]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 231).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[47]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 232).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[48]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 233).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[48]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 234).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[49]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 235).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[49]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 236).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[4]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 237).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[4]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 238).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[50]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 239).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[50]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 240).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[51]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 241).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[51]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 242).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[52]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 243).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[52]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 244).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[53]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 245).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[53]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 246).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[5]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 247).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[5]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 248).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[6]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 249).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[6]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 250).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[7]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 251).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[7]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 252).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[8]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 253).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[8]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 254).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_mio[9]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 255).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_mio[9]. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 256).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_ps_clk. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 257).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_ps_clk. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 258).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_ps_porb. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 259).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_ps_porb. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 260).
+Applied set_property IO_BUFFER_TYPE = NONE for FIXED_IO_ps_srstb. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 261).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for FIXED_IO_ps_srstb. (constraint file  d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0/bench_processing_system7_0_0_in_context.xdc, line 262).
+Applied set_property KEEP_HIERARCHY = SOFT for bench_i. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for bench_i/processing_system7_0. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for bench_i/harness. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for bench_i/capture. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1283.242 ; gain = 138.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 1283.242 ; gain = 138.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 1283.242 ; gain = 138.750
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1342.934 ; gain = 198.441
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1342.934 ; gain = 198.441
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 1361.992 ; gain = 217.500
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1368.859 ; gain = 224.367
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1368.859 ; gain = 224.367
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1368.859 ; gain = 224.367
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1368.859 ; gain = 224.367
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1368.859 ; gain = 224.367
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1368.859 ; gain = 224.367
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+-----------------------------+----------+
+|      |BlackBox name                |Instances |
++------+-----------------------------+----------+
+|1     |bench_capture_0              |         1|
+|2     |bench_harness_0              |         1|
+|3     |bench_processing_system7_0_0 |         1|
++------+-----------------------------+----------+
+
+Report Cell Usage: 
++------+---------------------------+------+
+|      |Cell                       |Count |
++------+---------------------------+------+
+|1     |bench_capture              |     1|
+|2     |bench_harness              |     1|
+|3     |bench_processing_system7_0 |     1|
++------+---------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1368.859 ; gain = 224.367
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:11 ; elapsed = 00:00:16 . Memory (MB): peak = 1368.859 ; gain = 197.852
+Synthesis Optimization Complete : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1368.859 ; gain = 224.367
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1368.859 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1386.770 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+27 Infos, 9 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:21 ; elapsed = 00:00:24 . Memory (MB): peak = 1390.816 ; gain = 246.324
+INFO: [Common 17-600] The following parameters have non-default value.
+general.maxThreads
+INFO: [Common 17-1381] The checkpoint 'D:/FHBpsk_20261126/fhbpsk.runs/synth_1/bench_wrapper.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file bench_wrapper_utilization_synth.rpt -pb bench_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Nov 26 09:49:41 2026...
+[Thu Nov 26 09:49:46 2026] synth_1 finished
+wait_on_run: Time (s): cpu = 00:00:01 ; elapsed = 00:04:42 . Memory (MB): peak = 1108.746 ; gain = 0.000
+[Thu Nov 26 09:49:51 2026] Launched impl_1...
+Run output will be captured here: D:/FHBpsk_20261126/fhbpsk.runs/impl_1/runme.log
+launch_runs: Time (s): cpu = 00:00:00 ; elapsed = 00:00:05 . Memory (MB): peak = 1108.746 ; gain = 0.000
+[Thu Nov 26 09:49:51 2026] Waiting for impl_1 to finish...
+
+*** Running vivado
+    with args -log bench_wrapper.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source bench_wrapper.tcl -notrace
+
+
+
+****** Vivado v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source bench_wrapper.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2020.2/data/ip'.
+Command: link_design -top bench_wrapper -part xc7z020clg484-1
+Design is defaulting to srcset: sources_1
+Design is defaulting to constrset: constrs_1
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+INFO: [Project 1-454] Reading design checkpoint 'd:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_capture_0/bench_capture_0.dcp' for cell 'bench_i/capture'
+INFO: [Project 1-454] Reading design checkpoint 'd:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_harness_0/bench_harness_0.dcp' for cell 'bench_i/harness'
+INFO: [Project 1-454] Reading design checkpoint 'd:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0.dcp' for cell 'bench_i/processing_system7_0'
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.133 . Memory (MB): peak = 1146.223 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 1259 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Chipscope 16-324] Core: bench_i/capture UUID: 800a6525-cc28-50c4-954c-2612b04b17c0 
+Parsing XDC File [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0.xdc] for cell 'bench_i/processing_system7_0/inst'
+Finished Parsing XDC File [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_processing_system7_0_0/bench_processing_system7_0_0.xdc] for cell 'bench_i/processing_system7_0/inst'
+Parsing XDC File [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_capture_0/ila_v6_2/constraints/ila_impl.xdc] for cell 'bench_i/capture/inst'
+Finished Parsing XDC File [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_capture_0/ila_v6_2/constraints/ila_impl.xdc] for cell 'bench_i/capture/inst'
+Parsing XDC File [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_capture_0/ila_v6_2/constraints/ila.xdc] for cell 'bench_i/capture/inst'
+Finished Parsing XDC File [d:/FHBpsk_20261126/fhbpsk.gen/sources_1/bd/bench/ip/bench_capture_0/ila_v6_2/constraints/ila.xdc] for cell 'bench_i/capture/inst'
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.008 . Memory (MB): peak = 1154.402 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 616 instances were transformed.
+  CFGLUT5 => CFGLUT5 (SRL16E, SRLC32E): 616 instances
+
+14 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+link_design completed successfully
+link_design: Time (s): cpu = 00:00:12 ; elapsed = 00:00:19 . Memory (MB): peak = 1154.402 ; gain = 8.180
+INFO: [Common 17-600] The following parameters have non-default value.
+general.maxThreads
+Command: opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.665 . Memory (MB): peak = 1160.480 ; gain = 6.078
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Cache Timing Information Task | Checksum: 1347fb34b
+
+Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1728.180 ; gain = 567.699
+
+Starting Logic Optimization Task
+
+Phase 1 Generate And Synthesize Debug Cores
+INFO: [Chipscope 16-329] Generating Script for core instance : dbg_hub 
+INFO: [IP_Flow 19-3806] Processing IP xilinx.com:ip:xsdbm:3.0 for cell dbg_hub_CV.
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.023 . Memory (MB): peak = 1994.629 ; gain = 0.000
+Phase 1 Generate And Synthesize Debug Cores | Checksum: 1352cd562
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:01:12 . Memory (MB): peak = 1994.629 ; gain = 44.184
+
+Phase 2 Retarget
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 2 Retarget | Checksum: 134780ca6
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:01:13 . Memory (MB): peak = 1994.629 ; gain = 44.184
+INFO: [Opt 31-389] Phase Retarget created 4 cells and removed 35 cells
+INFO: [Opt 31-1021] In phase Retarget, 63 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 3 Constant propagation
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Phase 3 Constant propagation | Checksum: 10324b692
+
+Time (s): cpu = 00:00:02 ; elapsed = 00:01:13 . Memory (MB): peak = 1994.629 ; gain = 44.184
+INFO: [Opt 31-389] Phase Constant propagation created 0 cells and removed 16 cells
+INFO: [Opt 31-1021] In phase Constant propagation, 47 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 4 Sweep
+Phase 4 Sweep | Checksum: 18a3293c1
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:01:13 . Memory (MB): peak = 1994.629 ; gain = 44.184
+INFO: [Opt 31-389] Phase Sweep created 0 cells and removed 43 cells
+INFO: [Opt 31-1021] In phase Sweep, 930 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+
+Phase 5 BUFG optimization
+Phase 5 BUFG optimization | Checksum: 18a3293c1
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:01:13 . Memory (MB): peak = 1994.629 ; gain = 44.184
+INFO: [Opt 31-662] Phase BUFG optimization created 0 cells of which 0 are BUFGs and removed 0 cells.
+
+Phase 6 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 6 Shift Register Optimization | Checksum: 18a3293c1
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:01:13 . Memory (MB): peak = 1994.629 ; gain = 44.184
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 7 Post Processing Netlist
+Phase 7 Post Processing Netlist | Checksum: 18a3293c1
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:01:14 . Memory (MB): peak = 1994.629 ; gain = 44.184
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+INFO: [Opt 31-1021] In phase Post Processing Netlist, 57 netlist objects are constrained preventing optimization. Please run opt_design with -debug_log to get more detail. 
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |               4  |              35  |                                             63  |
+|  Constant propagation         |               0  |              16  |                                             47  |
+|  Sweep                        |               0  |              43  |                                            930  |
+|  BUFG optimization            |               0  |               0  |                                              0  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               0  |                                             57  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+
+Starting Connectivity Check Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.022 . Memory (MB): peak = 1994.629 ; gain = 0.000
+Ending Logic Optimization Task | Checksum: 2010cf099
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:01:14 . Memory (MB): peak = 1994.629 ; gain = 44.184
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+INFO: [Pwropt 34-9] Applying IDT optimizations ...
+INFO: [Pwropt 34-10] Applying ODC optimizations ...
+
+
+Starting PowerOpt Patch Enables Task
+INFO: [Pwropt 34-162] WRITE_MODE attribute of 0 BRAM(s) out of a total of 32 has been updated to save power. Run report_power_opt to get a complete listing of the BRAMs updated.
+INFO: [Pwropt 34-201] Structural ODC has moved 0 WE to EN ports
+Number of BRAM Ports augmented: 31 newly gated: 0 Total Ports: 64
+Ending PowerOpt Patch Enables Task | Checksum: 10b82342c
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.130 . Memory (MB): peak = 2075.441 ; gain = 0.000
+Ending Power Optimization Task | Checksum: 10b82342c
+
+Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2075.441 ; gain = 80.812
+
+Starting Final Cleanup Task
+Ending Final Cleanup Task | Checksum: 10b82342c
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Starting Netlist Obfuscation Task
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 2075.441 ; gain = 0.000
+Ending Netlist Obfuscation Task | Checksum: 1944c3170
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.011 . Memory (MB): peak = 2075.441 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Implementation
+45 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+opt_design: Time (s): cpu = 00:00:17 ; elapsed = 00:01:29 . Memory (MB): peak = 2075.441 ; gain = 921.039
+INFO: [Common 17-600] The following parameters have non-default value.
+general.maxThreads
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Writing placer database...
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Write XDEF Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.113 . Memory (MB): peak = 2075.441 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/FHBpsk_20261126/fhbpsk.runs/impl_1/bench_wrapper_opt.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_drc -file bench_wrapper_drc_opted.rpt -pb bench_wrapper_drc_opted.pb -rpx bench_wrapper_drc_opted.rpx
+Command: report_drc -file bench_wrapper_drc_opted.rpt -pb bench_wrapper_drc_opted.pb -rpx bench_wrapper_drc_opted.rpx
+INFO: [IP_Flow 19-1839] IP Catalog is up to date.
+INFO: [Coretcl 2-168] The results of DRC are in file D:/FHBpsk_20261126/fhbpsk.runs/impl_1/bench_wrapper_drc_opted.rpt.
+report_drc completed successfully
+INFO: [Chipscope 16-240] Debug cores have already been implemented
+Command: place_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+Running DRC as a precondition to command place_design
+INFO: [Vivado_Tcl 4-198] DRC finished with 0 Errors
+INFO: [Vivado_Tcl 4-199] Please refer to the DRC report (report_drc) for more information.
+
+Starting Placer Task
+
+Phase 1 Placer Initialization
+
+Phase 1.1 Placer Initialization Netlist Sorting
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 2075.441 ; gain = 0.000
+Phase 1.1 Placer Initialization Netlist Sorting | Checksum: 10987be2e
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.014 . Memory (MB): peak = 2075.441 ; gain = 0.000
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
+Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device | Checksum: 44981ae7
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.862 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Phase 1.3 Build Placer Netlist Model
+Phase 1.3 Build Placer Netlist Model | Checksum: 113278e1d
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Phase 1.4 Constrain Clocks/Macros
+Phase 1.4 Constrain Clocks/Macros | Checksum: 113278e1d
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2075.441 ; gain = 0.000
+Phase 1 Placer Initialization | Checksum: 113278e1d
+
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Phase 2 Global Placement
+
+Phase 2.1 Floorplanning
+Phase 2.1 Floorplanning | Checksum: b827f577
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Phase 2.2 Update Timing before SLR Path Opt
+Phase 2.2 Update Timing before SLR Path Opt | Checksum: 1230cff55
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Phase 2.3 Global Placement Core
+
+Phase 2.3.1 Physical Synthesis In Placer
+INFO: [Physopt 32-1035] Found 8 LUTNM shape to break, 156 LUT instances to create LUTNM shape
+INFO: [Physopt 32-1044] Break lutnm for timing: one critical 6, two critical 2, total 8, new lutff created 0
+INFO: [Physopt 32-775] End 1 Pass. Optimized 72 nets or cells. Created 8 new cells, deleted 64 existing cells and moved 0 existing cell
+INFO: [Physopt 32-65] No nets found for high-fanout optimization.
+INFO: [Physopt 32-232] Optimized 0 net. Created 0 new instance.
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-456] No candidate cells for DSP register optimization found in the design.
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-1123] No candidate cells found for Shift Register to Pipeline optimization
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-677] No candidate cells for Shift Register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-526] No candidate cells for BRAM register optimization found in the design
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-846] No candidate cells for URAM register optimization found in the design
+INFO: [Physopt 32-775] End 2 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+INFO: [Physopt 32-949] No candidate nets found for dynamic/static region interface net replication
+INFO: [Physopt 32-775] End 1 Pass. Optimized 0 net or cell. Created 0 new cell, deleted 0 existing cell and moved 0 existing cell
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Summary of Physical Synthesis Optimizations
+============================================
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  Optimization                                     |  Added Cells  |  Removed Cells  |  Optimized Cells/Nets  |  Dont Touch  |  Iterations  |  Elapsed   |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|  LUT Combining                                    |            8  |             64  |                    72  |           0  |           1  |  00:00:00  |
+|  Very High Fanout                                 |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  DSP Register                                     |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Shift Register to Pipeline                       |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Shift Register                                   |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  BRAM Register                                    |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  URAM Register                                    |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Dynamic/Static Region Interface Net Replication  |            0  |              0  |                     0  |           0  |           1  |  00:00:00  |
+|  Total                                            |            8  |             64  |                    72  |           0  |           8  |  00:00:00  |
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Phase 2.3.1 Physical Synthesis In Placer | Checksum: 1f2682368
+
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2075.441 ; gain = 0.000
+Phase 2.3 Global Placement Core | Checksum: 12bc5d686
+
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2075.441 ; gain = 0.000
+Phase 2 Global Placement | Checksum: 12bc5d686
+
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Phase 3 Detail Placement
+
+Phase 3.1 Commit Multi Column Macros
+Phase 3.1 Commit Multi Column Macros | Checksum: 14bdfd887
+
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Phase 3.2 Commit Most Macros & LUTRAMs
+Phase 3.2 Commit Most Macros & LUTRAMs | Checksum: f443914f
+
+Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Phase 3.3 Area Swap Optimization
+Phase 3.3 Area Swap Optimization | Checksum: 7d666b1e
+
+Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Phase 3.4 Pipeline Register Optimization
+Phase 3.4 Pipeline Register Optimization | Checksum: c54f87c9
+
+Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Phase 3.5 Fast Optimization
+Phase 3.5 Fast Optimization | Checksum: 926a1371
+
+Time (s): cpu = 00:00:15 ; elapsed = 00:00:16 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Phase 3.6 Small Shape Detail Placement
+Phase 3.6 Small Shape Detail Placement | Checksum: 1b797b220
+
+Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Phase 3.7 Re-assign LUT pins
+Phase 3.7 Re-assign LUT pins | Checksum: 14586bffc
+
+Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Phase 3.8 Pipeline Register Optimization
+Phase 3.8 Pipeline Register Optimization | Checksum: c1c82a8a
+
+Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Phase 3.9 Fast Optimization
+Phase 3.9 Fast Optimization | Checksum: 1453d9f1c
+
+Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 2075.441 ; gain = 0.000
+Phase 3 Detail Placement | Checksum: 1453d9f1c
+
+Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Phase 4 Post Placement Optimization and Clean-Up
+
+Phase 4.1 Post Commit Optimization
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+
+Phase 4.1.1 Post Placement Optimization
+Post Placement Optimization Initialization | Checksum: 17c3e2a7e
+
+Phase 4.1.1.1 BUFG Insertion
+
+Starting Physical Synthesis Task
+
+Phase 1 Physical Synthesis Initialization
+INFO: [Physopt 32-721] Multithreading enabled for phys_opt_design using a maximum of 1 CPUs
+INFO: [Physopt 32-619] Estimated Timing Summary | WNS=-0.484 | TNS=-1.198 |
+Phase 1 Physical Synthesis Initialization | Checksum: 119167ebb
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.527 . Memory (MB): peak = 2075.441 ; gain = 0.000
+INFO: [Place 46-56] BUFG insertion identified 0 candidate nets. Inserted BUFG: 0, Replicated BUFG Driver: 0, Skipped due to Placement/Routing Conflicts: 0, Skipped due to Timing Degradation: 0, Skipped due to Illegal Netlist: 0.
+Ending Physical Synthesis Task | Checksum: 1b802c365
+
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.567 . Memory (MB): peak = 2075.441 ; gain = 0.000
+Phase 4.1.1.1 BUFG Insertion | Checksum: 17c3e2a7e
+
+Time (s): cpu = 00:00:23 ; elapsed = 00:00:25 . Memory (MB): peak = 2075.441 ; gain = 0.000
+INFO: [Place 30-746] Post Placement Timing Summary WNS=0.123. For the most accurate timing information please run report_timing.
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:37 . Memory (MB): peak = 2075.441 ; gain = 0.000
+Phase 4.1 Post Commit Optimization | Checksum: d3806d7f
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:37 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Phase 4.2 Post Placement Cleanup
+Phase 4.2 Post Placement Cleanup | Checksum: d3806d7f
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:37 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Phase 4.3 Placer Reporting
+
+Phase 4.3.1 Print Estimated Congestion
+INFO: [Place 30-612] Post-Placement Estimated Congestion 
+ ____________________________________________________
+|           | Global Congestion | Short Congestion  |
+| Direction | Region Size       | Region Size       |
+|___________|___________________|___________________|
+|      North|                1x1|                1x1|
+|___________|___________________|___________________|
+|      South|                1x1|                1x1|
+|___________|___________________|___________________|
+|       East|                1x1|                1x1|
+|___________|___________________|___________________|
+|       West|                1x1|                1x1|
+|___________|___________________|___________________|
+
+Phase 4.3.1 Print Estimated Congestion | Checksum: d3806d7f
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:37 . Memory (MB): peak = 2075.441 ; gain = 0.000
+Phase 4.3 Placer Reporting | Checksum: d3806d7f
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:37 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Phase 4.4 Final Placement Cleanup
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 2075.441 ; gain = 0.000
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:37 . Memory (MB): peak = 2075.441 ; gain = 0.000
+Phase 4 Post Placement Optimization and Clean-Up | Checksum: 13478a6ca
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:37 . Memory (MB): peak = 2075.441 ; gain = 0.000
+Ending Placer Task | Checksum: 119d9cbb8
+
+Time (s): cpu = 00:00:34 ; elapsed = 00:00:37 . Memory (MB): peak = 2075.441 ; gain = 0.000
+INFO: [Common 17-83] Releasing license: Implementation
+83 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+place_design completed successfully
+place_design: Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 2075.441 ; gain = 0.000
+INFO: [Common 17-600] The following parameters have non-default value.
+general.maxThreads
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Writing placer database...
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Write XDEF Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.678 . Memory (MB): peak = 2075.441 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/FHBpsk_20261126/fhbpsk.runs/impl_1/bench_wrapper_placed.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_io -file bench_wrapper_io_placed.rpt
+report_io: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.056 . Memory (MB): peak = 2075.441 ; gain = 0.000
+INFO: [runtcl-4] Executing : report_utilization -file bench_wrapper_utilization_placed.rpt -pb bench_wrapper_utilization_placed.pb
+INFO: [runtcl-4] Executing : report_control_sets -verbose -file bench_wrapper_control_sets_placed.rpt
+report_control_sets: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.037 . Memory (MB): peak = 2075.441 ; gain = 0.000
+Command: phys_opt_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Vivado_Tcl 4-383] Design worst setup slack (WNS) is greater than or equal to 0.000 ns. Skipping all physical synthesis optimizations.
+INFO: [Vivado_Tcl 4-232] No setup violation found. The netlist was not modified.
+INFO: [Common 17-83] Releasing license: Implementation
+93 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+phys_opt_design completed successfully
+INFO: [Common 17-600] The following parameters have non-default value.
+general.maxThreads
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Writing placer database...
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Write XDEF Complete: Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 2075.441 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'D:/FHBpsk_20261126/fhbpsk.runs/impl_1/bench_wrapper_physopt.dcp' has been generated.
+write_checkpoint: Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 2075.441 ; gain = 0.000
+Command: route_design
+Attempting to get a license for feature 'Implementation' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xc7z020'
+Running DRC as a precondition to command route_design

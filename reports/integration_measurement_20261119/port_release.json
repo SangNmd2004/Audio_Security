@@ -1,0 +1,8 @@
+{
+  "com3_released": true,
+  "check": "exclusive open/read/close succeeded",
+  "received_bytes": 0,
+  "timestamp": "2026-11-19T09:20:27.943320+07:00",
+  "baseline_restored": false,
+  "last_board_state": "mount failure before DMA; quiesced=1 files_closed=1"
+}

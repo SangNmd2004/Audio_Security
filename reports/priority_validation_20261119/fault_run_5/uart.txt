@@ -1,0 +1,21 @@
+
+SECURITY_V3 READY CLOCKS=20/200MHz UART=115200_8N1
+[BOARD] ZC702 internal loopback; DAC/PLL initialization skipped.
+[LAB] Nominal-condition PL TRNG only; operating range not assessed.
+[ASYNC] R=RAM baseline, A=3 rekeys while DMA active; one audio run per PL load.
+[SG] Requires SG bit/XSA/BSP. Use R/A; Simple DMA commands B/S disabled.
+[STREAM] P=SD probe; O=Restore input.wav; T=Stream baseline; K=Stream 3 rekeys; X=Negative control (skewed rekey)
+Select (6=session, S=SD rekey, B=SD baseline, D=status): 6
+[V3] SESSION_READY SINGLE_NODE KEM_CALLS=1 KEYGEN_US=1638 ENCAPS_US=1828 DECAPS_US=2066 KEM_US=5533 INIT_KDF_US=203 EPOCH=1
+Select (6=session, S=SD rekey, B=SD baseline, D=status): T
+[STREAM] BEGIN: Initializing pool N=8 (128KiB TX/RX), rekeys=0...
+[STREAM] File opened: 1248533 samples, rate=48000, 305 blocks expected.
+[STREAM] Streaming pipeline ACTIVE...
+[PV_FAULT] KIND=5 OP=dma_reap CALL=10
+[STREAM] STREAM_V1 FAIL phase=4 auth_err=0 quiesced=1 files_closed=1; no completed WAV published.
+[V3] KEM_CALLS=1 SW_EPOCH=0 TX_EPOCH=1 RX_EPOCH=1 TX_SLOT=47 RX_SEQ=17
+[V3] TX_STATUS=00000000 RX_STATUS=00000008 AUTH_OK=18 AUTH_ERR=0
+Select (6=session, S=SD rekey, B=SD baseline, D=status): D
+[V3] KEM_CALLS=1 SW_EPOCH=0 TX_EPOCH=1 RX_EPOCH=1 TX_SLOT=47 RX_SEQ=17
+[V3] TX_STATUS=00000000 RX_STATUS=00000008 AUTH_OK=18 AUTH_ERR=0
+Select (6=session, S=SD rekey, B=SD baseline, D=status): 

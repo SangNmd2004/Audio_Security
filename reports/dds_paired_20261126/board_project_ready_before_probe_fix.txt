@@ -1,0 +1,2 @@
+PAIRED_BOARD_PROJECT_READY: D:/FHPair_20261126/fhpair.xpr
+synth_1=Not started; impl_1=Not started; no build launched

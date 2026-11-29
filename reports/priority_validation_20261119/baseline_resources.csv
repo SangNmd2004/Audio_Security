@@ -1,0 +1,7 @@
+resource,used,available,percent
+Slice LUTs,18698.0,53200.0,35.15
+Slice Registers,23971.0,106400.0,22.53
+Block RAM Tile,9.5,140.0,6.79
+DSPs,31.0,220.0,14.09
+Bonded IOB,48.0,200.0,24.0
+BUFGCTRL,3.0,32.0,9.38

@@ -1,0 +1,28 @@
+{
+  "status": "RTL_MODEL_PASS",
+  "board": false,
+  "author_RTL": false,
+  "samples_checked": 70570,
+  "sample_mismatches": 0,
+  "rom_addresses_covered": 1024,
+  "tuning_words_covered": 1024,
+  "reference": "Direct offset-binary sine equation + independent FFT frequency bin",
+  "fft": {
+    "samples": 16384,
+    "tuning_word": 73,
+    "carrier_bin": 1168,
+    "nominal_frequency_at_200MHz_Hz": 14257812.5,
+    "digital_quantization_SFDR_dBc": 76.64192331863435,
+    "scope": "Simulation spectrum, not RF measurement"
+  },
+  "rtl_sha256": "8de7b0bc20640071fe5cfb99a358f9daddae462647ca0c42bed8e5bd0076c531",
+  "rom_sha256": "0c3ee3e5a2ff2024d8e40340c864a3102f81442163215e9450ee6b493f573c32",
+  "tests": [
+    "all_tuning_words_continuous_phase",
+    "coherent_fft",
+    "fft_reset",
+    "full_phase_sweep",
+    "random_reset_and_hopping",
+    "reset"
+  ]
+}

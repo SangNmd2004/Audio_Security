@@ -1,0 +1,16 @@
+{
+  "reports/paper_bpsk_reconstruction_20261125/paper.pdf": "e9711a5a50eec70030f4f299f8954d53d7cb14429b1dcdef31a6102f1dd563c2",
+  "reports/paper_bpsk_reconstruction_20261125/simulation_235522/results.json": "c702c50e2ac64acad41e786d39252f6774801a1629715428e65bd327ede8732b",
+  "reports/paper_bpsk_reconstruction_20261125/simulation_235522/reconstruction_contract.json": "fe29b9fce0d48a03e7e1d32368b0559caf9ab73100c772dcb6e541093e153380",
+  "reports/paper_bpsk_reconstruction_20261125/simulation_235522/sine10.mem": "0c3ee3e5a2ff2024d8e40340c864a3102f81442163215e9450ee6b493f573c32",
+  "research/paper_bpsk/reference.py": "7cb99205745f623ca4d4e7e3109d17971ac46560005a8ef30e760437c3e65791",
+  "research/paper_bpsk/test_reconstruction.py": "bcf81ef375961f6d40f89b4d2b57e8cf5c703ecffb720bb3cc60f539226ad798",
+  "research/paper_bpsk/beritelli_bpsk.v": "8de7b0bc20640071fe5cfb99a358f9daddae462647ca0c42bed8e5bd0076c531",
+  "research/paper_bpsk/build_component.tcl": "937262c77763741f1bf4a375643e0b8df907db7e72f04b5c81b0cb155ba05ace",
+  "reports/paper_bpsk_reconstruction_20261125/component_200/metrics.tsv": "d73950d8b7019b182799de133a8d0ec5506eab535bbb3e046a3df68eb2a3177c",
+  "reports/paper_bpsk_reconstruction_20261125/component_200/routed.dcp": "3addddd8d133c1c1d16b3a6265af98e6a902117e20f1cc41a1a057be4872a09d",
+  "reports/paper_bpsk_reconstruction_20261125/component_200/sine10.mem": "0c3ee3e5a2ff2024d8e40340c864a3102f81442163215e9450ee6b493f573c32",
+  "reports/paper_bpsk_reconstruction_20261125/component_3ns/metrics.tsv": "b542c5baaa8fe2096a436e2cc0c8d0bed38ce52f2e46d8528ca912a9c3730313",
+  "reports/paper_bpsk_reconstruction_20261125/component_3ns/routed.dcp": "d6d4b0094ac00daca62d2e31477a383a6e328541a8ecdcf84df67de11ee99a7d",
+  "reports/paper_bpsk_reconstruction_20261125/component_3ns/sine10.mem": "0c3ee3e5a2ff2024d8e40340c864a3102f81442163215e9450ee6b493f573c32"
+}

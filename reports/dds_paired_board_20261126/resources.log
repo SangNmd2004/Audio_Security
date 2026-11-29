@@ -1,0 +1,54 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Thu Nov 26 11:08:23 2026
+# Process ID: 5048
+# Current directory: D:/XilinxProjects/project_3
+# Command line: vivado.exe -mode batch -notrace -log reports/dds_paired_board_20261126/resources.log -journal reports/dds_paired_board_20261126/resources.jou -source reports/dds_paired_board_20261126/resources.tcl
+# Log file: D:/XilinxProjects/project_3/reports/dds_paired_board_20261126/resources.log
+# Journal file: D:/XilinxProjects/project_3\reports/dds_paired_board_20261126/resources.jou
+#-----------------------------------------------------------
+source reports/dds_paired_board_20261126/resources.tcl -notrace
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2020.2/data/ip'.
+WARNING: [BD 41-1663] The design 'paired.bd' cannot be modified due to following reason(s):
+* Project is read-only. Please run 'save_project_as' before making any change to the bd-design. 
+
+WARNING: [BD 41-1661] One or more IPs have been locked in the design 'paired.bd'. Please run report_ip_status for more details and recommendations on how to fix this issue.
+List of locked IPs:
+paired_ps7_0
+paired_production_dds_0
+paired_capture_0
+
+WARNING: [IP_Flow 19-2162] IP 'design_1_dds_compiler_0_0' is locked:
+* Project containing IP 'design_1_dds_compiler_0_0' is read-only.
+open_project: Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1125.227 ; gain = 0.000
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.077 . Memory (MB): peak = 1125.227 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 334 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.587 . Memory (MB): peak = 1695.281 ; gain = 2.973
+Restored from archive | CPU: 1.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.593 . Memory (MB): peak = 1695.281 ; gain = 2.973
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1695.281 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 174 instances were transformed.
+  CFGLUT5 => CFGLUT5 (SRL16E, SRLC32E): 168 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 6 instances
+
+open_run: Time (s): cpu = 00:00:14 ; elapsed = 00:00:26 . Memory (MB): peak = 1695.281 ; gain = 570.055
+RESOURCE_COUNTS_READY; no timing analysis or build launched
+INFO: [Common 17-206] Exiting Vivado at Thu Nov 26 11:08:59 2026...

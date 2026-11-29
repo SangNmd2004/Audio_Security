@@ -1,0 +1,5 @@
+board_part	xilinx.com:zc702:part0:1.4
+part	xc7z020clg484-1
+FCLK1_requested_MHz	200.000000
+PS_clock_input_MHz	33.333333
+preset	Installed Xilinx ZC702 board preset; no fabricated pin assignments

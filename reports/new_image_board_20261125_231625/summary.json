@@ -1,0 +1,91 @@
+{
+  "status": "NEW_IMAGE_BOARD_REGRESSION_PASS",
+  "bit_sha256": "046b2ea1632202718acf1f06eee7cac03d1f332323aeab10f9fb0cc2c06ff42d",
+  "rows": [
+    {
+      "role": "baseline",
+      "status": "BOARD_STREAMING_PASS",
+      "samples": 1248533,
+      "rekeys": 0,
+      "auth_ok": 39040,
+      "auth_err": 0,
+      "elapsed_us": 2841475,
+      "crc": "8c2eec53",
+      "file": "0:/AR0105.WAV"
+    },
+    {
+      "role": "rekey",
+      "status": "BOARD_STREAMING_PASS",
+      "samples": 1248533,
+      "rekeys": 3,
+      "auth_ok": 39040,
+      "auth_err": 0,
+      "elapsed_us": 2841607,
+      "crc": "8c2eec53",
+      "file": "0:/AR0106.WAV"
+    },
+    {
+      "role": "negative",
+      "status": "NEGATIVE_CONTROL_PASS",
+      "samples": "",
+      "rekeys": "",
+      "auth_ok": "",
+      "auth_err": 72,
+      "elapsed_us": "",
+      "crc": "",
+      "file": ""
+    },
+    {
+      "role": "baseline_restored",
+      "status": "BOARD_STREAMING_PASS",
+      "samples": 1248533,
+      "rekeys": 0,
+      "auth_ok": 39040,
+      "auth_err": 0,
+      "elapsed_us": 3685326,
+      "crc": "8c2eec53",
+      "file": "0:/AR0107.WAV"
+    }
+  ],
+  "receipts": [
+    {
+      "role": "baseline",
+      "result": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261125_231633_a50cd50c\\result.json",
+      "result_sha256": "345871075a035a7a533343685d3442f63709973b159aeb9b29b8b1c80e078723",
+      "uart": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261125_231633_a50cd50c\\uart.txt",
+      "uart_sha256": "e68e655618224d878f7cb6ba42e0c05158f3e0d1e0421768dec93ffc5f0c3a9b",
+      "programmer_sha256": "0f159ee2c6d33ed5523f2d80413cd7f8082e5a031f80374d4c7f0546eba87e0f"
+    },
+    {
+      "role": "rekey",
+      "result": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261125_231708_bff900cc\\result.json",
+      "result_sha256": "358ed427bb846755be8044cb1feb492203b0c66dccd39b590cecd5b93808a2d7",
+      "uart": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261125_231708_bff900cc\\uart.txt",
+      "uart_sha256": "526fad5bcd32cea5977d20c88f2b2366e9b16f896c3f62f6918895546c34460a",
+      "programmer_sha256": "0f159ee2c6d33ed5523f2d80413cd7f8082e5a031f80374d4c7f0546eba87e0f"
+    },
+    {
+      "role": "negative",
+      "result": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261125_231738_108a39a7\\result.json",
+      "result_sha256": "032e19c2be01334e6883f20d1712ba8baef22178314cf84441e337d4831d9054",
+      "uart": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261125_231738_108a39a7\\uart.txt",
+      "uart_sha256": "e8800a6ee11ecaa19705bc3ca9a7bc6c18f0d562430d65c8bf23f6025eec1f48",
+      "programmer_sha256": "0f159ee2c6d33ed5523f2d80413cd7f8082e5a031f80374d4c7f0546eba87e0f"
+    },
+    {
+      "role": "baseline_restored",
+      "result": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261125_231810_5d2b2240\\result.json",
+      "result_sha256": "8459db7dc61fcc7ab841019f4aab37fc2582b6f1a9ef52eecfbb37972cc0e184",
+      "uart": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261125_231810_5d2b2240\\uart.txt",
+      "uart_sha256": "33186f9f962df7276021d979fbf9585b8af12e0763dd2fe7f5e1e809242ba529",
+      "programmer_sha256": "0f159ee2c6d33ed5523f2d80413cd7f8082e5a031f80374d4c7f0546eba87e0f"
+    }
+  ],
+  "raw_uart_replay": "PASS",
+  "baseline_restored": "new image in baseline mode, idle/quiesced",
+  "com3_reopen_verified": true,
+  "export_timing_recheck": "SKIPPED_AT_USER_REQUEST",
+  "external_wav_sample_comparison": false,
+  "ila_capture_performed": false,
+  "scope": "Single-board digital SD replay, independent model CRC; not live audio or RF"
+}

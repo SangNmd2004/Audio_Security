@@ -1,0 +1,126 @@
+﻿group,metric,unit,n,value,evidence
+main_baseline,elapsed_us_min,us,30,2839722.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,elapsed_us_median,us,30,2839935.5,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,elapsed_us_p95,us,30,2876553.7,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,elapsed_us_max,us,30,2878272.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,elapsed_us_mean,us,30,2845617.3,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,max_gap_us_min,us,30,11297.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,max_gap_us_median,us,30,17233.5,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,max_gap_us_p95,us,30,45309.94999999999,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,max_gap_us_max,us,30,48195.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,max_gap_us_mean,us,30,21769.6,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,keygen_us_min,us,30,1634.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,keygen_us_median,us,30,1635.5,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,keygen_us_p95,us,30,1637.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,keygen_us_max,us,30,1639.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,keygen_us_mean,us,30,1635.5666666666666,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,encaps_us_min,us,30,1825.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,encaps_us_median,us,30,1827.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,encaps_us_p95,us,30,1828.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,encaps_us_max,us,30,1829.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,encaps_us_mean,us,30,1826.7,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,decaps_us_min,us,30,2063.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,decaps_us_median,us,30,2064.5,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,decaps_us_p95,us,30,2066.55,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,decaps_us_max,us,30,2067.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,decaps_us_mean,us,30,2064.6666666666665,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,kem_us_min,us,30,5525.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,kem_us_median,us,30,5527.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,kem_us_p95,us,30,5532.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,kem_us_max,us,30,5532.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,kem_us_mean,us,30,5527.933333333333,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,init_kdf_us_min,us,30,200.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,init_kdf_us_median,us,30,201.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,init_kdf_us_p95,us,30,201.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,init_kdf_us_max,us,30,201.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_baseline,init_kdf_us_mean,us,30,200.7,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,elapsed_us_min,us,30,2839693.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,elapsed_us_median,us,30,2839889.5,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,elapsed_us_p95,us,30,2872878.75,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,elapsed_us_max,us,30,3441428.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,elapsed_us_mean,us,30,2862674.5,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,max_gap_us_min,us,30,11481.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,max_gap_us_median,us,30,13578.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,max_gap_us_p95,us,30,42805.04999999999,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,max_gap_us_max,us,30,138085.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,max_gap_us_mean,us,30,23950.166666666668,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,keygen_us_min,us,30,1634.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,keygen_us_median,us,30,1636.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,keygen_us_p95,us,30,1659.55,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,keygen_us_max,us,30,1660.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,keygen_us_mean,us,30,1639.4333333333334,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,encaps_us_min,us,30,1826.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,encaps_us_median,us,30,1827.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,encaps_us_p95,us,30,1849.55,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,encaps_us_max,us,30,1850.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,encaps_us_mean,us,30,1830.4,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,decaps_us_min,us,30,2063.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,decaps_us_median,us,30,2065.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,decaps_us_p95,us,30,2088.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,decaps_us_max,us,30,2088.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,decaps_us_mean,us,30,2068.3,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,kem_us_min,us,30,5525.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,kem_us_median,us,30,5527.5,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,kem_us_p95,us,30,5596.55,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,kem_us_max,us,30,5598.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,kem_us_mean,us,30,5539.066666666667,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,init_kdf_us_min,us,30,200.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,init_kdf_us_median,us,30,201.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,init_kdf_us_p95,us,30,201.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,init_kdf_us_max,us,30,201.0,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+main_rekey,init_kdf_us_mean,us,30,200.73333333333332,D:\XilinxProjects\project_3\reports\integration_measurement_20261119_resume\analysis_all.json
+baseline_implementation,Slice LUTs_used,resource,1,18698.0,D:\XilinxProjects\project_3\reports\priority_validation_20261119\baseline_resources.json
+baseline_implementation,Slice LUTs_available,resource,1,53200.0,D:\XilinxProjects\project_3\reports\priority_validation_20261119\baseline_resources.json
+baseline_implementation,Slice LUTs_percent,percent,1,35.15,D:\XilinxProjects\project_3\reports\priority_validation_20261119\baseline_resources.json
+baseline_implementation,Slice Registers_used,resource,1,23971.0,D:\XilinxProjects\project_3\reports\priority_validation_20261119\baseline_resources.json
+baseline_implementation,Slice Registers_available,resource,1,106400.0,D:\XilinxProjects\project_3\reports\priority_validation_20261119\baseline_resources.json
+baseline_implementation,Slice Registers_percent,percent,1,22.53,D:\XilinxProjects\project_3\reports\priority_validation_20261119\baseline_resources.json
+baseline_implementation,Block RAM Tile_used,resource,1,9.5,D:\XilinxProjects\project_3\reports\priority_validation_20261119\baseline_resources.json
+baseline_implementation,Block RAM Tile_available,resource,1,140.0,D:\XilinxProjects\project_3\reports\priority_validation_20261119\baseline_resources.json
+baseline_implementation,Block RAM Tile_percent,percent,1,6.79,D:\XilinxProjects\project_3\reports\priority_validation_20261119\baseline_resources.json
+baseline_implementation,DSPs_used,resource,1,31.0,D:\XilinxProjects\project_3\reports\priority_validation_20261119\baseline_resources.json
+baseline_implementation,DSPs_available,resource,1,220.0,D:\XilinxProjects\project_3\reports\priority_validation_20261119\baseline_resources.json
+baseline_implementation,DSPs_percent,percent,1,14.09,D:\XilinxProjects\project_3\reports\priority_validation_20261119\baseline_resources.json
+baseline_implementation,Bonded IOB_used,resource,1,48.0,D:\XilinxProjects\project_3\reports\priority_validation_20261119\baseline_resources.json
+baseline_implementation,Bonded IOB_available,resource,1,200.0,D:\XilinxProjects\project_3\reports\priority_validation_20261119\baseline_resources.json
+baseline_implementation,Bonded IOB_percent,percent,1,24.0,D:\XilinxProjects\project_3\reports\priority_validation_20261119\baseline_resources.json
+baseline_implementation,BUFGCTRL_used,resource,1,3.0,D:\XilinxProjects\project_3\reports\priority_validation_20261119\baseline_resources.json
+baseline_implementation,BUFGCTRL_available,resource,1,32.0,D:\XilinxProjects\project_3\reports\priority_validation_20261119\baseline_resources.json
+baseline_implementation,BUFGCTRL_percent,percent,1,9.38,D:\XilinxProjects\project_3\reports\priority_validation_20261119\baseline_resources.json
+aggregate,new_physical_receipts,count,,82,summary.json + receipt_hashes.json
+aggregate,successful_new_runs,count,,74,summary.json + receipt_hashes.json
+aggregate,controlled_negative_tests,count,,7,summary.json + receipt_hashes.json
+aggregate,unplanned_mount_failures,count,,1,summary.json + receipt_hashes.json
+aggregate,unique_verified_wavs,count,,76,summary.json + receipt_hashes.json
+aggregate,sample_comparisons,count,,88682487,summary.json + receipt_hashes.json
+aggregate,successful_rekey_events_today,count,,93,summary.json + receipt_hashes.json
+observer_corrected_implementation,Slice LUTs_used,resource,1,27670.0,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_implementation,Slice LUTs_available,resource,1,53200.0,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_implementation,Slice LUTs_percent,percent,1,52.01,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_implementation,Slice Registers_used,resource,1,37319.0,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_implementation,Slice Registers_available,resource,1,106400.0,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_implementation,Slice Registers_percent,percent,1,35.07,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_implementation,Block RAM Tile_used,resource,1,29.5,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_implementation,Block RAM Tile_available,resource,1,140.0,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_implementation,Block RAM Tile_percent,percent,1,21.07,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_implementation,DSPs_used,resource,1,31.0,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_implementation,DSPs_available,resource,1,220.0,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_implementation,DSPs_percent,percent,1,14.09,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_implementation,BUFGCTRL_used,resource,1,4.0,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_implementation,BUFGCTRL_available,resource,1,32.0,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_implementation,BUFGCTRL_percent,percent,1,12.5,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_implementation,MMCME2_ADV_used,resource,1,1.0,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_implementation,MMCME2_ADV_available,resource,1,4.0,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_implementation,MMCME2_ADV_percent,percent,1,25.0,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_timing,wns_ns,ns,1,0.048,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_timing,tns_ns,ns,1,0.0,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_timing,setup_failing_endpoints,endpoint,1,0,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_timing,setup_total_endpoints,endpoint,1,85926,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_timing,whs_ns,ns,1,0.012,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_timing,ths_ns,ns,1,0.0,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_timing,hold_failing_endpoints,endpoint,1,0,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_timing,hold_total_endpoints,endpoint,1,85804,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_timing,wpws_ns,ns,1,1.1,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_timing,tpws_ns,ns,1,0.0,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_timing,pulse_failing_endpoints,endpoint,1,0,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json
+observer_corrected_timing,pulse_total_endpoints,endpoint,1,42647,D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\observer_result.json

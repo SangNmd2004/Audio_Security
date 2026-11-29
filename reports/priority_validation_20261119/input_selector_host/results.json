@@ -1,0 +1,1 @@
+{"status": "HOST_SELECTOR_PASS", "cases": ["read input redirected", "write input unchanged", "other path unchanged"], "scope": "path selection only"}

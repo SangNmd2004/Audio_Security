@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "mode": 7,
+  "events": 128,
+  "channels_seen": 57,
+  "PRF_reference": "AES-128 ECB, public diagnostic key, epoch1, session0123456789abcdef",
+  "ftw_start": 13421772,
+  "ftw_step": 1704352,
+  "ftw_last_channel": 120795948,
+  "nominal_IF_Hz": [
+    10000000,
+    90000000
+  ],
+  "source_period_cycles": 261,
+  "measured_DDS_period_cycles_range": [
+    2610,
+    2610
+  ],
+  "cycle_derived_hops_per_second": 76628.35249042146,
+  "max_relative_CDC_skew_cycles": 0,
+  "scope": "Behavioral RTL, not board measurement"
+}

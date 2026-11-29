@@ -1,0 +1,17 @@
+{
+  "status": "USER_MANUAL_BUILD",
+  "project": "D:/FHBpsk_20261126/fhbpsk.xpr",
+  "synthesis": "completed before implementation launch",
+  "implementation": "interrupted by agent at explicit user request",
+  "board_programmed": false,
+  "SD_modified": false,
+  "capture_run": false,
+  "production_restoration_run": false,
+  "next": [
+    "Open project in Vivado GUI",
+    "set_param general.maxThreads 1",
+    "reset_run impl_1",
+    "launch_runs impl_1 -to_step write_bitstream -jobs 1"
+  ],
+  "note": "Original automatic build script guards against an existing directory; do not rerun it against this project. Post-build timing check and bit/LTX/XSA export still pending."
+}

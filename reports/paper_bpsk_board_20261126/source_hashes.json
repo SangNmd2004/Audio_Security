@@ -1,0 +1,10 @@
+{
+  "beritelli_bpsk.v": "8de7b0bc20640071fe5cfb99a358f9daddae462647ca0c42bed8e5bd0076c531",
+  "paper_bpsk_harness.v": "4f7911817f20fb42adb980a674d660d269bae5a8e0d06604b0db3171b942bbdc",
+  "build_board.tcl": "a3bfd961ac9118e509f16b374b7b6cf0d7cda806773f2f082819ce1560528d81",
+  "test_board_harness.py": "9a7d1afa65082383374fd50a11c07df2fd01d62dc7361eb6a95be62b549afc98",
+  "capture_checker.py": "02e59409daab24b313a4bdf1faa2ecbfdfadd56953e55ac64a33dce3a7171e94",
+  "test_capture_checker.py": "27f32e3441b3e9efd48e563126d81db3ce1548ccee6e552eb96dd74a0c18a465",
+  "capture_board.tcl": "647a925cecaf451e6f667b2fef8a6615a4ee97fb56c53101755d6de6d0136b2e",
+  "run_board.py": "34384fab1c7022a1f25554053c28004e19b0d170df383def5515aed49140c718"
+}

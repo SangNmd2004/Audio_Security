@@ -1,12 +1,15 @@
 # TASK-015: SD multi-buffer streaming48kHz
 
-Ngày2026-10-20. User yêu cầu kế hoạch và chuẩn bị; chưa yêu cầu triển khai backend/BSP/bit mới.
+Trạng thái18/11/2026:GIỮ MỞ hardening/validation;triển khai cơ bản đã PASS20/10.
+Backlog:docs/status/NEXT_ACTIONS.md;48kHz là sample rate file,chưa có pacing live.
+
+Khởi tạo20/10;đã triển khai cooperative worker và kiểm thử board theo receipt.
 Feature: docs/features/sd-multibuffer.md. Giữ nguyên SG deploy_v2 và checkpoint đã PASS.
 
 ## Đầu vào và quyết định cần chốt
 - PCM16 mono48kHz; finite file trên SD, mục tiêu bỏ giới hạn preload toàn bộ file vào DDR.
-- Chưa có latency histogram xilffs, pacing48kHz hoặc bằng chứng backpressure xuyên codec/FIR.
-- Cần chọn SD nonblocking standalone hoặc RTOS worker trước sửa logic; không tự đoán phần cứng.
+- Đã đo xilffs10,313ops,max26.543ms;chưa xác nhận pacing48kHz hoặc stall dài.
+- Giữ cooperative worker;chỉ xét RTOS/nonblocking nếu đo chứng minh cần thiết.
 - Không dùng lại payload RX khi SD đang giữ, không publish khi lỗi hoặc DMA chưa quiesce sạch.
 
 ## Các đơn vị triển khai đề xuất
@@ -21,6 +24,9 @@ Feature: docs/features/sd-multibuffer.md. Giữ nguyên SG deploy_v2 và checkpo
 | App/build/board | build_rekey_v3.py, run_streaming_board.py | DONE: Board PASS, AR0023.WAV published, model_crc_match=true (STREAMING_REKEY_BOARD_20261020.json) |
 
 ## Tiêu chí đạt
+- P0 còn mở:failed cleanup sau DMA quiesce;kiểm f_sync/f_close và lỗi rename.
+- Regression EOF4096k và±1/27/28/29:đủ tail28,frame/seq/byte/epoch đúng.
+- Test lỗi phải gọi mã C thật;helper HOST không thay đường worker board.
 - Ngân sách pool có số đo max stall/jitter; không coi trung bình hoặc PC I/O là số đo xilffs.
 - Test trước logic: biên block/tail, ring wrap, stale ID, cache ownership, SD slow/error, fail quiesce.
 - Fixture lớn hơn2,097,152 mẫu, peak DDR không tăng theo độ dài file.

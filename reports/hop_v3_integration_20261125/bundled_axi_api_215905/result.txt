@@ -1,0 +1,2 @@
+FAIL: ERROR: [Common 17-39] 'connect_bd_intf_net' failed due to earlier errors.
+

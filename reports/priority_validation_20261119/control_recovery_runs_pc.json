@@ -1,0 +1,21 @@
+{
+  "status": "EXACT_PCM_PASS",
+  "files": [
+    {
+      "file": "AR0100.WAV",
+      "samples": 1248533,
+      "mismatches": 0,
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc",
+      "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_100500_8dbd91eb\\result.json",
+      "fixture": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\original_input.wav"
+    },
+    {
+      "file": "AR0101.WAV",
+      "samples": 1248533,
+      "mismatches": 0,
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc",
+      "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_100835_89984232\\result.json",
+      "fixture": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\original_input.wav"
+    }
+  ]
+}

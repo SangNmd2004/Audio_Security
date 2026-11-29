@@ -23,6 +23,7 @@ typedef struct {
     uint32_t input_crc;
     int is_open;
     int eof_reached;
+    int close_error;
 } ar_stream_reader;
 
 /* Streaming WAV chunk writer (TASK-015 for FreeRTOS worker) */
@@ -37,11 +38,12 @@ typedef struct {
     char temp_name[24];
     char final_name[24];
     int is_open;
+    int close_error;
 } ar_stream_writer;
 
 int ar_stream_reader_open(ar_stream_reader *r, const char *path, uint32_t *rate, uint32_t *samples);
 int ar_stream_reader_read_block(ar_stream_reader *r, uint32_t *tx_buf, uint32_t buf_words, uint32_t *samples_in_block);
-void ar_stream_reader_close(ar_stream_reader *r);
+int ar_stream_reader_close(ar_stream_reader *r);
 
 int ar_stream_writer_open(ar_stream_writer *w, uint32_t sample_rate, uint32_t expected_samples);
 int ar_stream_writer_write_block(ar_stream_writer *w, const uint32_t *rx_buf, uint32_t buf_words);

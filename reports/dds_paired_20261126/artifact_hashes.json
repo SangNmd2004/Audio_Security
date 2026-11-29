@@ -1,0 +1,22 @@
+{
+  "research/paper_bpsk/paired_harness.v": "a768f09beeec86fa73995fa0dc9bbbd85db1d1b97259ecb66cd0c5366236f460",
+  "research/paper_bpsk/test_paired.py": "3085c13c7cee183c8e3452b3651597d45212a86e90a01002d1098e31ec4e9781",
+  "research/paper_bpsk/prepare_paired_sim.tcl": "999b02d561ec6bfad860470882ac760b63d50ac7b274920c818bb35281d4b1fe",
+  "research/paper_bpsk/prepare_paired_board.tcl": "59cfcc7fd312f48863c1aef95ca2592cddc7d820f33a8693c3305b0d4b6957e6",
+  "research/paper_bpsk/fix_paired_probes.tcl": "16cd7e18c3b68132d5c5b932b65e2bdbd411696d5f02652ec9890746b17417b9",
+  "research/paper_bpsk/build_paired_manually.tcl": "90c6a321a59a67e36d5fa790d16f43fb660f6555cf590ff7893220144492411b",
+  "research/paper_bpsk/beritelli_bpsk.v": "8de7b0bc20640071fe5cfb99a358f9daddae462647ca0c42bed8e5bd0076c531",
+  "reports/dds_paired_20261126/REPORT.md": "da22fa295311a0db186c77150ce20f7c6680eb5afb71de2d9910ec82a20dff3e",
+  "reports/dds_paired_20261126/simulation_result.json": "1a39b3913e269f4902a82af5dbb2ce0d5c2064a9f1c9ef77ebd4e77e22bc7acb",
+  "reports/dds_paired_20261126/production_dds_configuration.tsv": "698413c9e7d77f83adf63bef14328465d19b08595a1d5d7d1e608fb8ae72fa3f",
+  "reports/dds_paired_20261126/cloned_dds_configuration.tsv": "6fac413d029fa52682b5e3d72d932f6f401611eb6bdab076a6fcad0e143cd8d3",
+  "reports/dds_paired_20261126/paired_board_dds_configuration.tsv": "6fac413d029fa52682b5e3d72d932f6f401611eb6bdab076a6fcad0e143cd8d3",
+  "reports/dds_paired_20261126/board_project_ready.txt": "1ede3e39c35e49bd1cf60981191f443875d2a636e74f559e28c2edda47198760",
+  "reports/dds_paired_20261126/ila_widths.tsv": "dc5e14494de6f832b977c2e370f5de8500e040d71a095cf1c4143e511a17de15",
+  "reports/dds_paired_20261126/simulation_samples.hex": "8010be792bb2e9a069cbaf420baea46974ebbc6c200e18cd96bb1c6760e953d9",
+  "reports/dds_paired_20261126/sine10.mem": "0c3ee3e5a2ff2024d8e40340c864a3102f81442163215e9450ee6b493f573c32",
+  "reports/dds_paired_20261126/frequency_grid.json": "7c91eec5c61d52bb7b770d61ac3cc864a9632a7c50662d3f7ab1e3512c3f9ae5",
+  "reports/dds_paired_20261126/production_dds_recreate.tcl": "cd763ed1f2e661deb56904c5f579eda7640f5af2ca6aa34a39f0d604d9caf61d",
+  "reports/dds_paired_20261126/simulation_spectrum.png": "00f235a8e12cc156ed5db44006dbde9fcc22a5382bbe0ff89b1ebc71d4beb351",
+  "reports/dds_paired_20261126/simulation_spectrum.pdf": "4ae15cf6782a25ed149ab84e07b5df6eaa167b4b90f297505d810a44f1ffa229"
+}

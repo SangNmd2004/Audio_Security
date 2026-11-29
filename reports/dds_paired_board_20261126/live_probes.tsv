@@ -1,0 +1,4 @@
+name	port	bits	width
+paired_i/stimulus_record_a	0	0	64
+paired_i/stimulus_record_b	1	0	64
+paired_i/stimulus_tick	2	0	1

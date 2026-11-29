@@ -1,0 +1,108 @@
+PROJECT=D:/PVHop
+synth_1.STATUS=synth_design Complete!
+synth_1.NEEDS_REFRESH=0
+synth_1.STATS.WNS=
+synth_1.STATS.WHS=
+synth_1.STATS.TNS=
+synth_1.STATS.THS=
+synth_1.STATS.TPWS=
+impl_1.STATUS=write_bitstream Complete!
+impl_1.NEEDS_REFRESH=0
+impl_1.STATS.WNS=0.059977
+impl_1.STATS.WHS=0.014443
+impl_1.STATS.TNS=0.000000
+impl_1.STATS.THS=0.000000
+impl_1.STATS.TPWS=0.000000
+CORE=design_1_i/hop_ila_dst
+PORT=design_1_i/hop_ila_dst/probe0 WIDTH=128
+PORT=design_1_i/hop_ila_dst/probe1 WIDTH=32
+PORT=design_1_i/hop_ila_dst/probe2 WIDTH=2
+PORT=design_1_i/hop_ila_dst/probe3 WIDTH=1
+PORT=design_1_i/hop_ila_dst/probe4 WIDTH=1
+PORT=design_1_i/hop_ila_dst/probe5 WIDTH=32
+PORT=design_1_i/hop_ila_dst/probe6 WIDTH=1
+PORT=design_1_i/hop_ila_dst/probe7 WIDTH=1
+PORT=design_1_i/hop_ila_dst/probe8 WIDTH=1
+PORT=design_1_i/hop_ila_dst/probe9 WIDTH=1
+PORT=design_1_i/hop_ila_dst/probe10 WIDTH=32
+PORT=design_1_i/hop_ila_dst/probe11 WIDTH=1
+PORT=design_1_i/hop_ila_dst/probe12 WIDTH=1
+PORT=design_1_i/hop_ila_dst/probe13 WIDTH=2
+PORT=design_1_i/hop_ila_dst/probe14 WIDTH=32
+PORT=design_1_i/hop_ila_dst/probe15 WIDTH=4
+PORT=design_1_i/hop_ila_dst/probe16 WIDTH=1
+PORT=design_1_i/hop_ila_dst/probe17 WIDTH=3
+PORT=design_1_i/hop_ila_dst/probe18 WIDTH=3
+PORT=design_1_i/hop_ila_dst/probe19 WIDTH=1
+PORT=design_1_i/hop_ila_dst/probe20 WIDTH=1
+PORT=design_1_i/hop_ila_dst/probe21 WIDTH=8
+PORT=design_1_i/hop_ila_dst/probe22 WIDTH=1
+PORT=design_1_i/hop_ila_dst/probe23 WIDTH=3
+PORT=design_1_i/hop_ila_dst/probe24 WIDTH=2
+PORT=design_1_i/hop_ila_dst/probe25 WIDTH=1
+PORT=design_1_i/hop_ila_dst/probe26 WIDTH=1
+PORT=design_1_i/hop_ila_dst/probe27 WIDTH=8
+PORT=design_1_i/hop_ila_dst/probe28 WIDTH=3
+PORT=design_1_i/hop_ila_dst/probe29 WIDTH=2
+PORT=design_1_i/hop_ila_dst/probe30 WIDTH=1
+PORT=design_1_i/hop_ila_dst/probe31 WIDTH=4
+PORT=design_1_i/hop_ila_dst/probe32 WIDTH=4
+PORT=design_1_i/hop_ila_dst/probe33 WIDTH=4
+PORT=design_1_i/hop_ila_dst/probe34 WIDTH=4
+PORT=design_1_i/hop_ila_dst/probe35 WIDTH=1
+PORT=design_1_i/hop_ila_dst/probe36 WIDTH=4
+PORT=design_1_i/hop_ila_dst/probe37 WIDTH=4
+PORT=design_1_i/hop_ila_dst/probe38 WIDTH=1
+PORT=design_1_i/hop_ila_dst/probe39 WIDTH=1
+PORT=design_1_i/hop_ila_dst/probe40 WIDTH=1
+PORT=design_1_i/hop_ila_dst/probe41 WIDTH=1
+PORT=design_1_i/hop_ila_dst/probe42 WIDTH=1
+PORT=design_1_i/hop_ila_dst/probe43 WIDTH=1
+CORE=design_1_i/hop_ila_src
+PORT=design_1_i/hop_ila_src/probe0 WIDTH=128
+PORT=design_1_i/hop_ila_src/probe1 WIDTH=32
+PORT=design_1_i/hop_ila_src/probe2 WIDTH=2
+PORT=design_1_i/hop_ila_src/probe3 WIDTH=1
+PORT=design_1_i/hop_ila_src/probe4 WIDTH=1
+PORT=design_1_i/hop_ila_src/probe5 WIDTH=32
+PORT=design_1_i/hop_ila_src/probe6 WIDTH=1
+PORT=design_1_i/hop_ila_src/probe7 WIDTH=1
+PORT=design_1_i/hop_ila_src/probe8 WIDTH=1
+PORT=design_1_i/hop_ila_src/probe9 WIDTH=1
+PORT=design_1_i/hop_ila_src/probe10 WIDTH=32
+PORT=design_1_i/hop_ila_src/probe11 WIDTH=1
+PORT=design_1_i/hop_ila_src/probe12 WIDTH=1
+PORT=design_1_i/hop_ila_src/probe13 WIDTH=2
+PORT=design_1_i/hop_ila_src/probe14 WIDTH=32
+PORT=design_1_i/hop_ila_src/probe15 WIDTH=4
+PORT=design_1_i/hop_ila_src/probe16 WIDTH=1
+PORT=design_1_i/hop_ila_src/probe17 WIDTH=3
+PORT=design_1_i/hop_ila_src/probe18 WIDTH=3
+PORT=design_1_i/hop_ila_src/probe19 WIDTH=1
+PORT=design_1_i/hop_ila_src/probe20 WIDTH=1
+PORT=design_1_i/hop_ila_src/probe21 WIDTH=8
+PORT=design_1_i/hop_ila_src/probe22 WIDTH=1
+PORT=design_1_i/hop_ila_src/probe23 WIDTH=3
+PORT=design_1_i/hop_ila_src/probe24 WIDTH=2
+PORT=design_1_i/hop_ila_src/probe25 WIDTH=1
+PORT=design_1_i/hop_ila_src/probe26 WIDTH=1
+PORT=design_1_i/hop_ila_src/probe27 WIDTH=8
+PORT=design_1_i/hop_ila_src/probe28 WIDTH=3
+PORT=design_1_i/hop_ila_src/probe29 WIDTH=2
+PORT=design_1_i/hop_ila_src/probe30 WIDTH=1
+PORT=design_1_i/hop_ila_src/probe31 WIDTH=4
+PORT=design_1_i/hop_ila_src/probe32 WIDTH=4
+PORT=design_1_i/hop_ila_src/probe33 WIDTH=4
+PORT=design_1_i/hop_ila_src/probe34 WIDTH=4
+PORT=design_1_i/hop_ila_src/probe35 WIDTH=1
+PORT=design_1_i/hop_ila_src/probe36 WIDTH=4
+PORT=design_1_i/hop_ila_src/probe37 WIDTH=4
+PORT=design_1_i/hop_ila_src/probe38 WIDTH=1
+PORT=design_1_i/hop_ila_src/probe39 WIDTH=1
+PORT=design_1_i/hop_ila_src/probe40 WIDTH=1
+PORT=design_1_i/hop_ila_src/probe41 WIDTH=1
+PORT=design_1_i/hop_ila_src/probe42 WIDTH=1
+PORT=design_1_i/hop_ila_src/probe43 WIDTH=1
+SETUP.SLACK_NS=0.060
+HOLD.SLACK_NS=0.014
+STATUS=INSPECTION_COMPLETE

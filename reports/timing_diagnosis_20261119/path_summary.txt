@@ -1,0 +1,19 @@
+PV_RUN_STATUS synth_1 synth_design Complete!
+PV_RUN_STATUS impl_1 write_bitstream Complete!
+PV_RUN_PROPERTY STATUS=write_bitstream Complete!
+PV_RUN_PROPERTY NEEDS_REFRESH=0
+PV_RUN_PROPERTY STATS.WNS=-0.337313
+PV_RUN_PROPERTY STATS.TNS=-1.803357
+PV_RUN_PROPERTY STATS.WHS=0.048598
+PV_RUN_PROPERTY STATS.THS=0.000000
+PV_PATH 1 SLACK=-0.337 START=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C END=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[5]/D DELAY=4.984 LEVELS=6
+PV_PATH 2 SLACK=-0.213 START=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C END=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[3]/D DELAY=4.856 LEVELS=6
+PV_PATH 3 SLACK=-0.173 START=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[2]/C END=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[7]/D DELAY=5.147 LEVELS=5
+PV_PATH 4 SLACK=-0.163 START=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C END=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[3]/D DELAY=5.140 LEVELS=6
+PV_PATH 5 SLACK=-0.154 START=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C END=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[7]/D DELAY=5.082 LEVELS=6
+PV_PATH 6 SLACK=-0.124 START=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[2]/C END=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[0]/D DELAY=5.015 LEVELS=5
+PV_PATH 7 SLACK=-0.115 START=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[5]/C END=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0_reg[3]/D DELAY=5.042 LEVELS=5
+PV_PATH 8 SLACK=-0.097 START=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C END=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0_reg[5]/D DELAY=4.992 LEVELS=6
+PV_PATH 9 SLACK=-0.091 START=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C END=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[5]/D DELAY=4.987 LEVELS=6
+PV_PATH 10 SLACK=-0.062 START=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C END=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[0]/D DELAY=4.956 LEVELS=6
+PV_TIMING_READ_ONLY_DIAGNOSIS_COMPLETE

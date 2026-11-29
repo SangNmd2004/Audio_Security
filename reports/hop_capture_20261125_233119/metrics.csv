@@ -1,0 +1,3 @@
+﻿mode,events,channels,epochs,targets,source_period_cycles,max_relative_cdc_skew_cycles,nominal_capture_span_s,worker_elapsed_us,auth_ok,auth_errors,output_crc32,wav
+public_fixture,1024,64,1/2/3/4,54/70/86,200000,0,10.23,2862665,39040,0,8c2eec53,0:/AR0108.WAV
+operational_KEM,1024,64,1/2/3/4,65/81/97,200000,0,10.23,2839723,39040,0,8c2eec53,0:/AR0110.WAV

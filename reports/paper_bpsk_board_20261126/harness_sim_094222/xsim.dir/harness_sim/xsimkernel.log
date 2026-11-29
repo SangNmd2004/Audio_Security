@@ -1,0 +1,7 @@
+Running: xsim.dir/harness_sim/xsimk.exe -runall -simmode gui -wdb harness_sim.wdb -simrunnum 0 -socket 50909
+Design successfully loaded
+Design Loading Memory Usage: 8244 KB (Peak: 8244 KB)
+Design Loading CPU Usage: 46 ms
+Simulation completed
+Simulation Memory Usage: 8808 KB (Peak: 8808 KB)
+Simulation CPU Usage: 311 ms

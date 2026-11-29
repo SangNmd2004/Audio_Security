@@ -15,7 +15,9 @@ module aes_ccm_stream_wrapper_v3 #(
  input wire [DMA_DATA_WIDTH-1:0] s_axis_tdata,input wire s_axis_tvalid,output wire s_axis_tready,
  output wire [DMA_DATA_WIDTH-1:0] m_axis_tdata,output wire m_axis_tvalid,
  input wire m_axis_tready,output wire m_axis_tlast,
- output reg [5:0] hop_index,output reg hop_valid
+ output reg [5:0] hop_index,output reg hop_valid,
+ // Passive metadata: the epoch/slot latched for this completed PRF request.
+ output reg [31:0] hop_epoch_observed,hop_slot_observed
 );
  localparam IDLE=0,PACK=1,PREP=2,START=3,WAIT_AES=4,SEND=5;
  reg [2:0] state,operation;
@@ -95,6 +97,7 @@ module aes_ccm_stream_wrapper_v3 #(
    frame_epoch<=0;frame_seq<=0;frame_slot<=0;payload<=0;ciphertext<=0;tag<=0;
    aes_input<=0;aes_start<=0;hop_state<=0;hop_delay<=0;hop_key<=0;hop_input<=0;
    hop_start<=0;hop_index<=0;hop_valid<=0;
+   hop_epoch_observed<=0;hop_slot_observed<=0;
   end else begin
    aes_start<=0;hop_start<=0;hop_valid<=0;
    if(wr_fire && !wr_error)begin
@@ -133,7 +136,10 @@ module aes_ccm_stream_wrapper_v3 #(
    end
    case(hop_state)
     1:if(hop_delay==15)begin hop_state<=2;hop_start<=1;end else hop_delay<=hop_delay+1;
-    2:if(hop_done)begin hop_index<=hop_output[5:0];hop_valid<=1;hop_state<=0;end
+    2:if(hop_done)begin
+     hop_index<=hop_output[5:0];hop_valid<=1;hop_state<=0;
+     hop_epoch_observed<=hop_input[95:64];hop_slot_observed<=hop_input[63:32];
+    end
    endcase
    case(state)
     IDLE:if(keys_valid && !fatal && !exhausted && s_axis_tvalid && !(wr_fire && wa==4))begin
@@ -179,6 +185,7 @@ module aes_ccm_stream_wrapper_v3 #(
     pending_enc<=0;pending_hop<=0;pending_session<=0;written<=0;
     payload<=0;ciphertext<=0;tag<=0;aes_input<=0;hop_input<=0;
     state<=IDLE;hop_state<=0;aes_start<=0;hop_start<=0;hop_valid<=0;hop_index<=0;
+    hop_epoch_observed<=0;hop_slot_observed<=0;
    end
   end
  end

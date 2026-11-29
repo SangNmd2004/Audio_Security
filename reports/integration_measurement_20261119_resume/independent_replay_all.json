@@ -1,0 +1,317 @@
+[
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_090657_5d5fb3b0\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_090717_41f372e3\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_090732_9bfd2df4\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_090747_92407fa8\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_090804_8cda235f\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_090819_849d27ce\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_090835_8040af78\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_090850_f39fe128\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_090905_65135099\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_090920_31df03b9\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_090936_633caae8\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_090953_e0d45360\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_091009_86d101a7\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_091024_b29880c2\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_091040_881c61b6\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_091056_53e3646d\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_091114_024c3d96\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_091135_29b2ebc9\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_091150_becd2a4f\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_091205_1deb0b08\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_091220_6952405b\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_091235_b0fc0d7d\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_091251_4993a03b\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_091306_e74804c4\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_091321_1518c019\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_091336_58912658\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_091352_91fa2fe8\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_091407_665b5d0a\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_091422_4c79f9ea\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_091437_b700f59d\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "A_before_mount_failure"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092121_147ddd9b\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092141_8650d062\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092156_a98a955d\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092211_c9d9bbc0\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092226_112dcb0b\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092243_983597b5\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092305_89297ccc\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092320_abb46488\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092335_ba22bc35\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092351_ab6446f3\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092406_f02656b3\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092421_2fb1dde0\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092436_734bba7d\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092452_3a761932\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092507_13950c5d\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092523_c96060dc\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092539_9d45f453\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092555_52002c74\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092614_77372501\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092637_f0f1e9a1\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092701_6d77185d\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092719_084821c8\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092743_a61e2593\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092805_e72209ac\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092823_488dd5bc\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092841_fbf2bdee\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092859_c3140375\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092916_1e93c11a\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092934_4487c073\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_092951_0587878c\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_093009_7a932b93\\result.json",
+    "status": "RAW_MODEL_REPLAY_PASS",
+    "cohort": "B_after_card_reinsertion"
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_090519_22c4b877\\result.json",
+    "status": "NEGATIVE_RAW_REPLAY_PASS",
+    "auth_err": 29
+  },
+  {
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_091451_78039a92\\result.json",
+    "status": "MOUNT_FAILURE_REPLAY",
+    "auth_err": 0
+  }
+]

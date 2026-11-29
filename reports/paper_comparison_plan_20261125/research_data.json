@@ -1,0 +1,973 @@
+{
+  "title": "Kế hoạch nghiên cứu đối chứng và làm rõ đóng góp trên ZC702",
+  "date": "25/11/2026",
+  "decision": "Chọn Beritelli và cộng sự, FPGA Implementation of a BPSK Modulator with Frequency Hopping (ICYRIME 2021; proceedings phát hành 2022), làm bài neo đối chứng phần điều chế/DDS. Tái dựng trên ZC702 trước khi so sánh; dùng Song và cộng sự (2024) làm nguồn bổ trợ về hopping có khóa. Không thay thuật toán mật mã hiện tại trong giai đoạn đầu.",
+  "research_status": "Nghiên cứu và lập kế hoạch; chưa tái dựng RTL, chưa build hay nạp board, chưa có số đo đối chứng mới. Số liệu hệ thống đang có thuộc hồ sơ 19/11/2026.",
+  "references": [
+    {
+      "id": 1,
+      "label": "Beritelli và cs., ICYRIME 2021; xuất bản 2022",
+      "title": "FPGA Implementation of a BPSK Modulator with Frequency Hopping",
+      "venue": "ICYRIME 2021, CEUR-WS 3118, 40–44; proceedings xuất bản 11/04/2022",
+      "url": "https://ceur-ws.org/Vol-3118/p06.pdf",
+      "access": "Đã đọc toàn bộ PDF 5 trang; xem trực tiếp Hình 4 và 6–9 từ bản PDF tải về.",
+      "role": "Đối chứng chính",
+      "conference_date": "2021-07-09",
+      "publication_date": "2022-04-11",
+      "metadata_url": "https://ceur-ws.org/Vol-3118/"
+    },
+    {
+      "id": 2,
+      "label": "Song và cs., 2024",
+      "title": "Construction of secure adaptive frequency hopping sequence sets based on AES algorithm",
+      "venue": "IET Communications 18(8), 490–502",
+      "url": "https://doi.org/10.1049/cmu2.12756",
+      "access": "Đọc nội dung publisher được lập chỉ mục về mô hình, Group-XOR, remapping và kết luận; truy cập trực tiếp có lúc 403. Chưa xác nhận đủ hình/công thức và vector để tái dựng toàn bộ remapping.",
+      "role": "Hopping có khóa, hướng mở rộng có điều kiện"
+    },
+    {
+      "id": 3,
+      "label": "Khodeir, Morsi và Metkees, 2014",
+      "title": "Optimal Selection of PN Code Sequence for a DDS Frequency Hopping Transmitter",
+      "venue": "ICEENG 2014",
+      "url": "https://doi.org/10.21608/ICEENG.2014.30356",
+      "access": "Abstract và metadata của publisher; PDF trực tiếp bị timeout. Không dùng số đồ thị BER như dữ liệu đã trích xuất.",
+      "role": "Đối chiếu PN/DDS, không chọn làm baseline chính"
+    },
+    {
+      "id": 4,
+      "label": "Wang và cs., 2022",
+      "title": "An Innovative FPGA Implementations of the Secure Frequency Hopping Communication System Based on the Improved ZUC Algorithm",
+      "venue": "IEEE Access 10, 54634–54648",
+      "url": "https://doi.org/10.1109/ACCESS.2022.3176609",
+      "primary_url": "https://research-repository.uwa.edu.au/en/publications/an-innovative-fpga-implementations-of-the-secure-frequency-hoppin/",
+      "access": "Abstract và metadata từ kho nghiên cứu của tác giả; chưa trích bảng từ full text.",
+      "role": "Ứng viên thay thuật toán, không chọn do chi phí và khác nền tảng"
+    },
+    {
+      "id": 5,
+      "label": "Shumran, Al-Hussein và Pham, 2026",
+      "title": "FPGA Implementation of a Secure Audio Encryption System Based on Chameleon Chaotic Algorithm",
+      "venue": "Dynamics 6(1), 9",
+      "url": "https://doi.org/10.3390/dynamics6010009",
+      "primary_url": "https://www.mdpi.com/2673-8716/6/1/9",
+      "access": "Nội dung publisher được lập chỉ mục, đặc biệt mục 4 và 6: XOR audio, Q32.24, điều khiển đồng bộ và hardware co-simulation. Không trích số LUT từ ảnh/bảng chưa xem.",
+      "role": "Ứng viên audio, không tương đương chức năng AEAD"
+    },
+    {
+      "id": 6,
+      "label": "H. Wang, Dai, K. Li và X. Li, 2026",
+      "title": "An audio encryption method based on quaternary logic operations",
+      "venue": "Scientific Reports 16, 20664",
+      "url": "https://doi.org/10.1038/s41598-026-51223-5",
+      "primary_url": "https://www.nature.com/articles/s41598-026-51223-5",
+      "access": "Đọc publisher HTML phần thuật toán/FPGA; không dùng bảng Fmax/resource chưa kiểm hình làm chuẩn định lượng.",
+      "role": "Tham khảo cách so cùng chip; không thay AEAD bằng cipher riêng"
+    },
+    {
+      "id": 7,
+      "label": "Algredo-Badillo và cs., 2008",
+      "title": "FPGA Implementation and Performance Evaluation of AES-CCM Cores for Wireless Networks",
+      "venue": "ReConFig 2008, từ trang 421",
+      "url": "https://doi.org/10.1109/ReConFig.2008.54",
+      "primary_url": "https://citeseerx.ist.psu.edu/document?doi=9f73daaa58e1f39b2217c560ae5b2acae77d194b&repid=rep1&type=pdf",
+      "access": "Đọc văn bản bài báo/abstract được lập chỉ mục; chưa xác minh đầy đủ bảng kết quả và RTL tác giả.",
+      "role": "Phương án dự phòng nếu chọn nghiên cứu kiến trúc CCM riêng"
+    },
+    {
+      "id": 8,
+      "label": "B. Zhang và cs., 2025",
+      "title": "HySecure: FPGA-Based Hybrid Post-Quantum and Classical Cryptography Platform for End-to-End IoT Security",
+      "venue": "Electronics 14(19), 3908",
+      "url": "https://doi.org/10.3390/electronics14193908",
+      "primary_url": "https://www.mdpi.com/2079-9292/14/19/3908",
+      "access": "Publisher HTML: kiến trúc PQC/ECC/HKDF, kiểm FPGA và mô phỏng NB-IoT NS-3.",
+      "role": "Tiền lệ tích hợp; không lấy speedup khác nền tảng làm đối chứng trực tiếp"
+    },
+    {
+      "id": 9,
+      "label": "Sattel và cs., 2023, preprint",
+      "title": "PQC-HA: A Framework for Prototyping and In-Hardware Evaluation of Post-Quantum Cryptography Hardware Accelerators",
+      "venue": "arXiv:2308.06621",
+      "url": "https://doi.org/10.48550/arXiv.2308.06621",
+      "primary_url": "https://arxiv.org/abs/2308.06621",
+      "access": "Abstract bản tác giả trên arXiv; thông tin framework/kiểm KAT/chi phí PCIe. Chưa tái lập accelerator.",
+      "role": "Tham khảo đo chi phí giao tiếp và ranh giới benchmark"
+    },
+    {
+      "id": 10,
+      "label": "Cada, Javier, Te và Yu, 2007, luận văn",
+      "title": "Voice box supreme: FPGA-based hardware implementation of an ADPCM codec",
+      "venue": "De La Salle University, bachelor's thesis",
+      "url": "https://animorepository.dlsu.edu.ph/etd_bachelors/14308/",
+      "access": "Abstract từ kho trường; toàn văn hiện không có trên trang. Đây là luận văn, không ghi thành bài journal.",
+      "role": "Sàng lọc hướng ADPCM/G.726; không chọn khi chưa khớp codec"
+    },
+    {
+      "id": 11,
+      "label": "AMD, PG141",
+      "title": "DDS Compiler — Standard Mode of Operation và System Parameters",
+      "venue": "Tài liệu IP DDS, không phải bài báo",
+      "url": "https://docs.amd.com/r/en-US/pg141-dds-compiler/Standard-Mode-of-Operation",
+      "access": "Tài liệu chính thức về phase accumulator, LUT và lượng tử hóa.",
+      "role": "Chuẩn hóa độ rộng, giải thích độ phân giải/SFDR"
+    },
+    {
+      "id": 12,
+      "label": "NIST, SP 800-22 Rev.1a",
+      "title": "A Statistical Test Suite for Random and Pseudorandom Number Generators for Cryptographic Applications",
+      "venue": "Tài liệu phương pháp",
+      "url": "https://csrc.nist.gov/pubs/sp/800/22/r1/upd1/final",
+      "access": "Tài liệu chính thức: kiểm thống kê không thay thế phân tích mật mã.",
+      "role": "Giới hạn các kết luận về an toàn từ entropy/thống kê"
+    }
+  ],
+  "paper1_metrics": [
+    [
+      "phase_address_width",
+      10,
+      "bit",
+      "p.41, mục 2.1",
+      "Bài dùng ký hiệu N cho nhiều đại lượng; mô hình tái dựng sẽ tách P/A/W."
+    ],
+    [
+      "sine_rom_depth",
+      1024,
+      "word",
+      "p.41, mục 2.1",
+      "Không nhân bản lên ROM 2^28 khi mở rộng pha."
+    ],
+    [
+      "sine_output_width",
+      10,
+      "bit",
+      "p.41, mục 2.1",
+      "Signedness/quy tắc lượng tử hóa chưa được nêu rõ."
+    ],
+    [
+      "clock_constraint_period",
+      3,
+      "ns",
+      "p.41, mục 3",
+      "Clock đạt timing được báo cáo; không phải Fmax đo bằng quét tần số."
+    ],
+    [
+      "reported_clock",
+      333,
+      "MHz",
+      "p.41–42, mục 3–4",
+      "Giữ cách làm tròn của tác giả; không phải bit rate hoặc hop rate."
+    ],
+    [
+      "LUT",
+      13,
+      "LUT",
+      "p.43, Hình 9",
+      "Bảng post-implementation của lõi; không so thẳng với toàn hệ thống."
+    ],
+    [
+      "FF",
+      31,
+      "FF",
+      "p.43, Hình 9",
+      "Ranh giới lõi nhỏ."
+    ],
+    [
+      "BRAM",
+      0.5,
+      "tile",
+      "p.43, Hình 9",
+      "Giữ đơn vị BRAM tile; không viết thành số BRAM18 chưa quy đổi."
+    ],
+    [
+      "IO",
+      24,
+      "port",
+      "p.43, Hình 9",
+      "Pinout/IO load cần chuẩn hóa khi tái dựng."
+    ],
+    [
+      "BUFG",
+      1,
+      "buffer",
+      "p.43, Hình 9",
+      "Clock toàn thiết kế báo cáo."
+    ],
+    [
+      "WNS",
+      0.426,
+      "ns",
+      "p.43, Hình 6",
+      "Không tính thành Fmax thực nghiệm bằng 1/(T−WNS)."
+    ],
+    [
+      "WHS",
+      0.079,
+      "ns",
+      "p.43, Hình 6",
+      "Theo các ràng buộc đã đặt của bài báo."
+    ],
+    [
+      "WPWS",
+      0.407,
+      "ns",
+      "p.43, Hình 6",
+      "Phạm vi coverage đầy đủ không có trong ảnh."
+    ],
+    [
+      "power_vectorless_total",
+      147,
+      "mW",
+      "p.42–43, Hình 7",
+      "Ước lượng on-chip bằng Vivado, không đo tại nguồn board."
+    ],
+    [
+      "power_vectorbased_total",
+      120,
+      "mW",
+      "p.42–43, Hình 8",
+      "Ước lượng theo switching activity từ simulation."
+    ],
+    [
+      "power_vectorbased_static",
+      109,
+      "mW",
+      "p.43, Hình 8",
+      "Thành phần device static trong tổng 120mW."
+    ],
+    [
+      "power_vectorbased_dynamic",
+      11,
+      "mW",
+      "p.43, Hình 8",
+      "Dynamic ước lượng, phụ thuộc vector và điều kiện thiết bị."
+    ],
+    [
+      "speed_grade",
+      null,
+      "NR",
+      "Không nêu trong phần đã đọc",
+      "Không mặc định giống XC7Z020CLG484-1."
+    ],
+    [
+      "tool_version",
+      null,
+      "NR",
+      "Không nêu rõ",
+      "Chạy lại bằng tool hiện có, ghi phiên bản thật."
+    ],
+    [
+      "DSP",
+      null,
+      "NR",
+      "Hình 9 không có hàng DSP",
+      "Không điền 0 chỉ vì thiếu hàng."
+    ],
+    [
+      "keyed_hop_generator",
+      null,
+      "NR",
+      "Hình 4 chỉ có tuning-word input",
+      "Không gán bộ LFSR/PRF không có trong mô tả."
+    ],
+    [
+      "BER_RF",
+      null,
+      "NR",
+      "Không có phép đo BER RF được công bố trong bài",
+      "Không suy từ mô phỏng dạng sóng thành hiệu năng chống nhiễu."
+    ],
+    [
+      "author_RTL_repository",
+      null,
+      "NR",
+      "Không thấy liên kết RTL trong PDF/metadata đã kiểm",
+      "Chưa kết luận không tồn tại mã; cần hỏi tác giả hoặc ghi tái dựng theo mô tả."
+    ]
+  ],
+  "pages": [
+    {
+      "title": "1. Quyết định nghiên cứu và câu hỏi cần trả lời",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Hướng hiện tại là tích hợp. Có thể chuyển thành nghiên cứu có đối chứng bằng cách tái dựng một lõi từ bài báo trên cùng ZC702, đo cùng điều kiện, rồi thêm từng chức năng của hệ thống để định lượng phần giá trị và chi phí. Không đặt trước kết luận rằng thiết kế của mình phải thắng mọi chỉ tiêu."
+        },
+        {
+          "type": "callout",
+          "text": "Đề xuất chọn [1] làm bài neo chính: cùng họ Zynq-7020, khối BPSK/DDS liên quan trực tiếp, kiến trúc nhỏ và có thông số triển khai. Chọn [2] làm nguồn bổ trợ về sinh hop có khóa; chưa tái dựng remapping khi còn thiếu mô tả/vector rõ ràng."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Câu hỏi nghiên cứu",
+            "Bằng chứng cần tạo"
+          ],
+          "widths": [
+            8.5,
+            9.2
+          ],
+          "rows": [
+            [
+              "RQ1. Với cùng chip, clock, độ rộng và vector, hai cách hiện thực BPSK/DDS tốn bao nhiêu tài nguyên và độ trễ?",
+              "Lõi tái dựng [1] và lõi chuẩn hóa từ hệ thống; báo cáo cùng ranh giới."
+            ],
+            [
+              "RQ2. Giữ độ sâu ROM, mở rộng độ rộng tích lũy pha đem lại độ phân giải danh định và chi phí gì?",
+              "Biến thể có khai báo rõ phần mở rộng; đo số, resource và phổ số; không gọi là bản tác giả."
+            ],
+            [
+              "RQ3. Khi ghép hopping có khóa, AEAD và rekey vào luồng audio, chi phí thêm và ảnh hưởng tính đúng/độ trễ là gì?",
+              "Các cấu hình hệ thống có kiểm soát; capture sự kiện thật và đối soát WAV."
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Đóng góp dự kiến"
+        },
+        {
+          "type": "p",
+          "text": "C1. Bộ tái dựng/đối chứng cùng phần cứng, có công bố giả thiết và khả năng tái lập. C2. Định lượng đánh đổi độ phân giải–tài nguyên–phổ số của lựa chọn DDS. C3. Cơ chế và số đo phối hợp khóa phiên/rekey với hopping và audio xác thực. Đây là đóng góp triển khai và thực nghiệm; chưa phải thuật toán mật mã mới."
+        },
+        {
+          "type": "p",
+          "text": "Đầu ra tối thiểu: lõi tham chiếu đúng mô hình; bảng so các lõi cùng chức năng; bảng chi phí tích hợp; dữ liệu và kết luận ưu/nhược có thể kiểm lại. RF hai nút, ADC/DAC audio trực tiếp và chứng nhận entropy không phải điều kiện tiên quyết của phép so số này."
+        },
+        {
+          "type": "note",
+          "text": "Lựa chọn hiện là kết luận nghiên cứu khả thi, chưa phải xác nhận tái dựng thành công. Gate G0–G2 bên dưới sẽ quyết định có triển khai tiếp hay thu hẹp đối chứng. Không sửa hoặc ghi đè baseline đã đo."
+        }
+      ]
+    },
+    {
+      "title": "2. Sàng lọc công trình trong các hướng liên quan",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Nguồn",
+            "Mức phù hợp",
+            "Quyết định và lý do"
+          ],
+          "widths": [
+            4.2,
+            4.6,
+            8.9
+          ],
+          "rows": [
+            [
+              "[1] Beritelli\nHội nghị 2021; xuất bản 2022\nBPSK/FH/DDS",
+              "Cao; Zynq-7020; full PDF và hình đã đọc",
+              "Chọn chính. Nhỏ, liên quan trực tiếp. Thiếu RTL/golden vectors; phải công bố giả thiết khi tái dựng."
+            ],
+            [
+              "[2] Song 2024\nAES-based FHS",
+              "Cao về thuật toán hop; chưa có benchmark FPGA được dùng ở đây",
+              "Bổ trợ. Group-XOR/remapping khác cách lấy 6 bit hiện tại. Không tự coi hai phương pháp là cùng một thuật toán."
+            ],
+            [
+              "[3] Khodeir 2014\nPN + DDS",
+              "Khá; Cyclone-III và AD9910 bên ngoài",
+              "Không chọn chính: phần cứng, kiểu điều chế và điều kiện BER khác; PDF chưa tải đầy đủ."
+            ],
+            [
+              "[4] Wang 2022\nImproved ZUC FH",
+              "Liên quan FH bảo mật; Virtex-5",
+              "Không chọn trước: phải thêm cipher/cấu trúc khác và chuẩn hóa nhiều điều kiện. Metadata/abstract chưa đủ để tái dựng."
+            ],
+            [
+              "[5] Shumran 2026\nChameleon audio",
+              "Cùng họ Zynq; XOR chaos và đồng bộ Q32.24",
+              "Không chọn chính: cần thêm mô hình/điều khiển mới; không tương đương tính năng xác thực CCM. PSNR/entropy không đủ để so độ an toàn."
+            ],
+            [
+              "[6] Wang 2026\nQuaternary audio",
+              "FPGA Zynq-7010; có so các lõi trên cùng thiết bị",
+              "Học cách kiểm soát nền tảng; không đổi AEAD sang cipher riêng chỉ để lấy speedup. Chưa đối chiếu đầy đủ cấu hình AES/Ascon và bảng FPGA."
+            ],
+            [
+              "[7] Algredo-Badillo 2008\nAES-CCM",
+              "Cùng họ thuật toán; FPGA đời cũ",
+              "Dự phòng nếu đổi câu hỏi sang kiến trúc CCM. Phải khớp payload/AAD/tag/key schedule và đủ đường giải mã/xác thực."
+            ],
+            [
+              "[8] HySecure 2025",
+              "Tích hợp PQC/ECC/HKDF và FPGA",
+              "Tiền lệ tích hợp; mạng NB-IoT có mô phỏng NS-3. Không dùng speedup khác kiến trúc để xếp hạng ZC702."
+            ],
+            [
+              "[9] PQC-HA 2023\nPreprint",
+              "PQC HLS/TaPaSCo, chi phí PCIe",
+              "Tham khảo phương pháp đo lõi/giao tiếp. Dự án đang chạy KEM trên ARM, không có cùng accelerator/PCIe."
+            ],
+            [
+              "[10] Voice box supreme 2007\nLuận văn ADPCM",
+              "Audio G.726 trên Virtex-II; abstract từ trường",
+              "Không chọn chính: thiếu full text/mã; codec và sample rate chưa tương đương ADPCM dự án. Không coi cùng 4-bit là cùng codec."
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Đây là sàng lọc có ghi mức truy cập, không phải tuyên bố đã đọc toàn bộ mọi bài. [1] được kiểm full PDF và các hình số liệu; các nguồn còn lại chỉ hỗ trợ đúng phần đã tiếp cận. Một kết quả tìm kiếm ADPCM cho HDR [ngoài danh sách] thuộc nén ảnh, không được dùng làm đối chứng audio."
+        }
+      ]
+    },
+    {
+      "title": "3. Số liệu bài được chọn và giới hạn tái dựng",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "[1] mô tả tích lũy pha, ROM sin 1.024 vị trí, đầu ra 10-bit và điều chế bằng cộng lệch pha 0/π. Mốc Zynq-7020 và clock 3 ns/333 MHz được nêu tại tr.41–42; bảng triển khai ở Hình 6–9, tr.43."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Thông số công bố [1]",
+            "Giá trị",
+            "Cách sử dụng"
+          ],
+          "widths": [
+            5.3,
+            3.0,
+            9.4
+          ],
+          "rows": [
+            [
+              "LUT / FF / BRAM tile",
+              "13 / 31 / 0,5",
+              "Số của lõi nhỏ; đối chiếu với lõi đã tái dựng, không với toàn bộ hệ thống."
+            ],
+            [
+              "IO / BUFG",
+              "24 / 1",
+              "Ghi riêng lớp top-level và điều kiện IO."
+            ],
+            [
+              "Clock constraint",
+              "3 ns ≈ 333 MHz",
+              "Clock được báo cáo đạt timing; không phải symbol rate, hop rate hay Fmax quét thực nghiệm."
+            ],
+            [
+              "WNS / WHS / WPWS",
+              "+0,426 / +0,079 / +0,407 ns",
+              "Số theo ràng buộc của bài; coverage đầy đủ chưa được báo cáo."
+            ],
+            [
+              "Power vectorless / vector-based",
+              "147 / 120 mW",
+              "Ước lượng on-chip của Vivado; không phải đo điện tại nguồn board."
+            ],
+            [
+              "Static / dynamic, vector-based",
+              "109 / 11 mW",
+              "Tổng công suất bị chi phối bởi static; không gán 120 mW thành công suất riêng khối logic."
+            ],
+            [
+              "Speed grade, tool, DSP, RTL URL",
+              "NR",
+              "NR là chưa được báo cáo/xác minh; không điền 0 hay đoán giá trị."
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Những điểm phải khóa trước khi tái dựng"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Quy tắc lượng tử ROM, signed/unsigned, reset/pha ban đầu, thứ tự cập nhật thanh ghi và latency: tác giả chưa cung cấp đủ vector để khẳng định bit-exact với RTL gốc.",
+            "Không có bộ sinh LFSR/PRF được đặc tả trong Hình 4: tuning word là đầu vào. Không tự gán một chuỗi PN vào bài rồi gọi đó là thuật toán của tác giả.",
+            "Nếu chưa xin được RTL/golden vectors, đặt tên bản làm lại là tái dựng theo mô tả với các lựa chọn công bố; so tài nguyên có điều kiện và không tuyên bố sao chép nguyên bản.",
+            "Không dùng LUT13, clock333 hay power120 để tính phần trăm hơn/kém so với hệ thống có DMA, codec, CCM, PRF, TRNG và ILA."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Bảng reported_metrics.csv giữ nguyên số, đơn vị và vị trí nguồn. Các hàng thiếu thông tin vẫn để NR. Số liệu mới chỉ được điền sau khi có artifact và báo cáo công cụ/board tương ứng."
+        }
+      ]
+    },
+    {
+      "title": "4. Các cấu hình đối chứng và điều kiện công bằng",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Mức / cấu hình",
+            "Nội dung",
+            "So với cái gì?"
+          ],
+          "widths": [
+            4.0,
+            7.0,
+            6.7
+          ],
+          "rows": [
+            [
+              "P0 — số công bố",
+              "Bảng trong bài [1] ở đúng điều kiện họ báo cáo.",
+              "Chỉ làm mốc tài liệu; ghi khác speed grade/tool/IO/coverage."
+            ],
+            [
+              "B0 — lõi tái dựng",
+              "Tích lũy pha 10-bit, ROM 1.024×10, BPSK lệch pha.",
+              "Đối chiếu công bố có điều kiện; model do mình khóa và kiểm độc lập."
+            ],
+            [
+              "B1 — lõi chuẩn hóa từ thiết kế",
+              "Cùng pha/biên độ/ROM, cách điều chế dấu theo nhánh hiện tại; cùng driver vector và pipeline đo.",
+              "So B0–B1 để đo lựa chọn kiến trúc. Chưa gồm serializer, RRC/CIC, mật mã hay toàn đường RF."
+            ],
+            [
+              "B0x/B1x — mở rộng tùy chọn",
+              "Pha 28-bit; ROM-address 10-bit và đầu ra 10-bit giữ như B0/B1.",
+              "So cùng độ rộng với nhau. Đây là biến thể do mình dựng, không gán cho tác giả."
+            ],
+            [
+              "S0/S1/S2 — hệ thống",
+              "Luồng audio xác thực; lần lượt đối chứng trace nạp sẵn, PRF trực tiếp, PRF + rekey.",
+              "Chỉ so cùng hệ thống; không so LUT/tốc độ tổng với B0."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Microbench so chi phí hai cách hiện thực tương đương: sin(phi+pi)=-sin(phi). Với quantizer signed đối xứng đã chọn, kiểm số học 1.024 pha cho sai khác 0 giữa lệch nửa chu kỳ và đổi dấu; đây là kiểm giả thiết mô hình, không phải kiểm RTL tác giả hay board. Cực tính bit/pha và lượng tử hóa phải thống nhất trước khi đo."
+        },
+        {
+          "type": "h",
+          "text": "Điều kiện phải giống nhau"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Cùng XC7Z020CLG484-1 của kit đang dùng, tool/strategy/XDC, clock chính 200 MHz, thông số ROM, amplitude và vector đầu vào. Không mặc định speed grade của bài là -1.",
+            "Chốt quy ước bit: bài [1] dùng SEL=0/1 tương ứng 0/π; mapper hiện tại dùng bit1→+32767, bit0→−32767. Adapter phải chuẩn hóa cực tính/pha trước khi tính lỗi mẫu.",
+            "Chốt pha ban đầu, reset, clock enable, số chu kỳ trễ và thời điểm FTW được nhận. Đếm sample hợp lệ thực sự, không đếm TVALID hoặc clock đơn lẻ.",
+            "Lõi B0/B1 dùng symbol nối tiếp trực tiếp để loại chi phí word serializer. Bài riêng về stream mới thêm serializer/AXI và khoảng idle; kiểm trường hợp mapper hiện tại xuất zero khi rỗng.",
+            "Tắt RRC/CIC khi so lõi thuần; đánh giá nhánh có pulse shaping ở bảng hệ thống riêng. Cùng wrapper/ILA cho cả hai khi capture; báo cáo riêng tổng và core, không trừ số LUT một cách cơ học.",
+            "Không tự đóng reset/giảm tốc clock để làm đẹp số. Mọi biến thể khác interface/độ rộng phải ghi tên mới và nằm ở bảng khác."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Tại G0 phải lấy đúng thông số DDS của build dùng đo qua API/metadata hợp lệ: phase/output width, noise shaping, latency và pipeline. Không lấy cấu hình V2 áp cho V3; không suy từ cổng FTW 32-bit rằng phase accumulator là 32-bit."
+        }
+      ]
+    },
+    {
+      "title": "5. Mô hình tham chiếu và ma trận thí nghiệm tối thiểu",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Mô hình chuẩn hóa B0: pha cộng dồn tuning word theo modulo 2^P; bit thông tin thêm lệch pha 0 hoặc nửa chu kỳ; ROM sinh sin với quantizer đã công bố. Đây là mô hình tái dựng của thí nghiệm; chi tiết chưa có trong [1] được ghi thành giả thiết."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Nhóm kiểm",
+            "Cấu hình / dữ liệu",
+            "Điều kiện đạt"
+          ],
+          "widths": [
+            4.0,
+            8.1,
+            5.6
+          ],
+          "rows": [
+            [
+              "F1. Đúng logic cơ bản",
+              "Toàn bộ 1.024 giá trị pha, hai trạng thái bit, reset; FTW thấp/cao và thay đổi tại biên symbol.",
+              "Đầu ra từng mẫu khớp model sau khi bù latency đã định; không bỏ đoạn lỗi."
+            ],
+            [
+              "F2. Dòng dữ liệu",
+              "Bit hằng, 0101, chuỗi public cố định; burst/idle; backpressure ở các interface có hỗ trợ.",
+              "Không mất/lặp/đảo mẫu; trạng thái và pha tuân theo quy tắc đã khóa."
+            ],
+            [
+              "F3. Chuỗi 64 kênh chung",
+              "FTW10(h)=64+6h, h=0…63; FTW28=FTW10<<18. Ở 200MHz tương ứng 12,5–86,328125MHz.",
+              "Cả hai thấy cùng tần số vật lý và lịch hop. Đây là dải benchmark, không sửa dải IF production."
+            ],
+            [
+              "F4. Cửa sổ hopping",
+              "Dwell đề xuất 10ms cho liên hệ cấu hình V3; các mốc nhanh hơn chỉ stress thêm sau khi model chấp nhận.",
+              "Ghi requested/applied channel và timestamp; tính delay/jitter, số sự kiện thiếu/thừa."
+            ],
+            [
+              "F5. Phổ số",
+              "Carrier liên tục trước; FFT coherent 65.536 mẫu ở 200MHz với FTW10 nguyên; BPSK 1Mb/s giữ 200 clock/symbol là bài riêng.",
+              "FFT 65.536 mẫu dùng cho mô phỏng. Board dùng cửa sổ coherent nhỏ hoặc DMA có ngân sách bộ nhớ/test riêng; không mặc định cần ILA 65.536 sâu. Không gọi phổ số là đo RF."
+            ],
+            [
+              "F6. Giá trị mở rộng",
+              "P=28, A_ROM=10, W_out=10; không tạo ROM 2^28. Chọn cặp FTW lệch 1 cho phép kiểm số.",
+              "Xác nhận pha tăng đúng. 0,745058Hz chỉ là bước danh định; capture FFT ngắn không chứng minh đo được độ chính xác đó."
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Các tham số phải đóng băng trong manifest"
+        },
+        {
+          "type": "p",
+          "text": "P, A_ROM, W_out; Q và kiểu số; bit polarity/serial order; reset/latency; clock/baud/dwell; bảng FTW; seed của bộ sinh vector công khai; độ dài capture; vị trí marker; SHA256 nguồn/model/vector; board/part/tool; điều kiện công suất và thời điểm đo."
+        },
+        {
+          "type": "note",
+          "text": "Số thông lượng phải ghi rõ mẫu/giây, bit/giây ở đâu, hoặc hop/giây. Clock 333MHz trong [1] không tự biến thành 333Mb/s; phép đo này chưa phải kiểm liên kết vô tuyến."
+        }
+      ]
+    },
+    {
+      "title": "6. Thí nghiệm tích hợp trên hệ thống hiện tại",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Cấu hình",
+            "Giữ nguyên",
+            "Mục đích"
+          ],
+          "widths": [
+            4.5,
+            7.0,
+            6.2
+          ],
+          "rows": [
+            [
+              "S0 — trace hop nạp sẵn\nTùy chọn chẩn đoán",
+              "CCM, codec, DMA, tệp và lịch FTW; dùng fixture công khai chỉ trong nhánh thí nghiệm.",
+              "Ước lượng phần chi phí tính PRF thời gian chạy; trace phải được tạo để trùng S1 cho cùng phiên test."
+            ],
+            [
+              "S1 — PRF, không rekey",
+              "Cấu hình SG/SD xác thực; phiên và khóa mới mỗi lượt.",
+              "Đối chứng hệ thống cho S2."
+            ],
+            [
+              "S2 — PRF + 3 rekey",
+              "Cùng phần cứng và tệp như S1, đổi epoch theo slot.",
+              "Chi phí rekey và tính đúng đầu ra/capture hop quanh mốc."
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Thực hiện lại gate baseline với bit/XSA/BSP/ELF khớp nhau. Bản observer 19/11 đã đạt timing công cụ nhưng chưa có XSA mới và chưa retest board; đây là điều kiện trước capture V3.",
+            "Microbench dùng khóa/vector công khai để tái lập. Thử tích hợp bảo mật dùng phiên mới, nguồn khóa phù hợp và không tái dùng cặp key–nonce. Không đổi hopping production sang LFSR/trace công khai.",
+            "Bắt đầu 5 cặp pilot để tìm lỗi đo; tách pilot khỏi bộ kết luận. Sau khi đóng băng cấu hình, chạy 30 cặp S1/S2, cân bằng thứ tự và phân bố trên ít nhất hai phiên đo.",
+            "Capture trước/tại/sau rekey phải chứa epoch/slot/channel và thời gian FTW áp dụng. Đo giai đoạn nạp khóa và steady-state riêng; không loại đoạn rekey chậm chỉ vì chưa ổn định.",
+            "Độ lệch slot đọc từ ARM chỉ là quan sát khi poll; muốn độ trễ phần cứng cần marker/timestamp ở các miền 20/200MHz. Ngưỡng delay/jitter phải rút từ model chu kỳ và khóa trước khi chạy tập kết luận.",
+            "Số đo 19/11 (74 lượt thành công, 93 rekey, 76 WAV/88.682.487 phép so mẫu) là nền tảng kiểm tính đúng đã có; không đổi nhãn thành kết quả so với bài báo. WAV có dữ liệu lặp không thành mẫu độc lập.",
+            "Audio 48kHz tạo tải định dạng 528kb/s trước overhead OTA. Worker xử lý một tệp trong khoảng 2,84s không chứng minh pacing 48kHz, deadline RF hoặc thông lượng lõi BPSK."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Ngân sách capture: 1.024 hop × 10ms = 10,24s, dài hơn worker khoảng 2,84s của fixture chính. Phải chọn cửa sổ quanh rekey đã kiểm được hoặc kéo dài luồng với dự phòng watchdog; các hop sau khi DMA dừng không được tính là in-flight. Chốt cách capture ở pilot trước cohort chính."
+        },
+        {
+          "type": "note",
+          "text": "Hợp đồng đo hiện tại: hop_test_observer.v chỉ ghi event_count/cycle32/index hoặc FTW và cờ DDS accept; không có epoch/slot thực. Hai cycle counter không được coi chung gốc thời gian. Nếu giữ nguyên, chỉ báo nhịp/thứ tự và jitter tương đối; slot suy từ event_count phải có điều kiện đã kiểm. Độ trễ tuyệt đối cần marker/timebase chung hoặc hiệu chuẩn có sai số công bố; capture epoch/slot cần probe thụ động không chứa khóa. Counter đích 200MHz tràn sau khoảng 21,47s, nên phép trừ phải xử lý modulo/unwrap."
+        }
+      ]
+    },
+    {
+      "title": "7. Đại lượng đo, xử lý thống kê và bảng kết luận",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Đại lượng",
+            "Cách đo / cách đọc"
+          ],
+          "widths": [
+            5.0,
+            12.7
+          ],
+          "rows": [
+            [
+              "Resource",
+              "LUT, FF, BRAM tile/BRAM18, DSP, BUFG; core và tổng wrapper/ILA riêng. Cùng trạng thái sau route; không cộng/trừ các báo cáo không cùng ranh giới."
+            ],
+            [
+              "Timing / clock",
+              "WNS, WHS, WPWS, số đường vi phạm và coverage. Trước hết so ở 200MHz. Nếu tìm trần clock, quét cùng lưới period cho cả hai và gọi là trần đạt trong lưới thử; không dùng 1/(T−WNS) làm Fmax đo."
+            ],
+            [
+              "Latency / throughput",
+              "Đếm từ accepted input đến valid output, tách khởi động/steady-state và rekey. Ghi đơn vị chu kỳ/ns, sample/s, bit/s hoặc hop/s với vị trí đo."
+            ],
+            [
+              "Hopping",
+              "Sai kênh/epoch, mất/thừa event, delay/jitter requested→applied; không lấy thời gian worker thay cho latency chuyển kênh."
+            ],
+            [
+              "Độ đúng dạng sóng",
+              "Số mẫu khác model, max error/RMSE sau cân chỉnh đúng pipeline. Chuẩn hóa signedness, DC offset, gain và cực tính; không căn chỉnh tùy ý để che lỗi pha/hop."
+            ],
+            [
+              "Audio",
+              "WAV khớp model ADPCM/FIR; nếu đo SNR/chất lượng codec thì dùng cùng audio, sample rate và căn chỉnh delay/gain. Không so PSNR noise-free của codec tổn hao với cipher khác pipeline."
+            ],
+            [
+              "Power / energy",
+              "Vector-based estimate cùng activity/clock/IO/temperature và loại estimate. Nếu có thiết bị phù hợp, đo công suất board riêng; không so với 120mW của [1]. Energy/bit chỉ tính khi P và R cùng ranh giới/thời gian."
+            ],
+            [
+              "Thống kê",
+              "30 cặp: báo từng điểm, median/mean/P95/max và chênh theo cặp. CI bootstrap 95% theo đơn vị lượt/phiên, nêu nhỏ mẫu; không coi hàng triệu sample tương quan là n độc lập hoặc ước lượng P99 đáng tin."
+            ],
+            [
+              "Độ vững kết quả",
+              "Cùng flow tham chiếu; nếu thử thêm strategy thì áp dụng cùng tập cho mọi biến thể, tách phân tích độ nhạy. Không gọi build lặp xác định là các lần đo độc lập."
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Dạng bảng kết quả phải có"
+        },
+        {
+          "type": "p",
+          "text": "T1: số công bố P0 kèm điều kiện/NR. T2: B0/B1 đo lại cùng cấu hình. T3: B0x/B1x nếu mở rộng pha. T4: S1/S2 và S0 nếu có. Mỗi dòng ghi nguồn, trạng thái PUBLISHED/REBUILT/BOARD/TOOL/DERIVED, configuration hash, đơn vị và ranh giới."
+        },
+        {
+          "type": "note",
+          "text": "Hiệu ứng tăng/giảm: ΔX = X_mình − X_đối_chứng; %Δ chỉ khi mẫu số hợp lệ và hai X cùng chức năng/điều kiện. Ưu điểm và nhược điểm được rút từ cùng bộ thử, giữ outlier và lỗi ngoài dự kiến; không chọn riêng kết quả đẹp."
+        },
+        {
+          "type": "note",
+          "text": "Schema bản ghi máy đọc đã lưu trong research_data.json: ID/cấu hình/hash nguồn và artifact, thông số clock/width/dwell, phương pháp đo, số mẫu/event/lỗi, latency/jitter, tài nguyên/timing, power và lý do abort. Seed cố định chỉ dùng cho fixture/lịch thử công khai; không dùng làm nguồn khóa production."
+        }
+      ]
+    },
+    {
+      "title": "8. Kế hoạch triển khai chi tiết và các gate",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Gate / công sức dự kiến",
+            "Việc làm và đầu ra",
+            "Điều kiện chuyển bước"
+          ],
+          "widths": [
+            3.6,
+            8.0,
+            6.1
+          ],
+          "rows": [
+            [
+              "G0 — 1–2 buổi",
+              "Khóa phạm vi; ghi giả thiết [1]; tìm/đề nghị mã hoặc vector tác giả nếu cần. Chốt P/A/W, cực tính, reset, lịch FTW và ranh giới; tạo manifest tham số.",
+              "Đủ mô hình kiểm chức năng. Nếu chưa đủ mô tả, ghi tái dựng có điều kiện; nếu câu hỏi nghiên cứu đòi nguyên bản thì dừng nhánh đó/chọn [7] sau thẩm định full text."
+            ],
+            [
+              "G1 — 1 buổi",
+              "Viết model số độc lập và vector F1–F3; khóa quantizer. Kiểm công thức, signedness và tương đương đổi dấu/lệch π.",
+              "Model có vector dương/âm và kiểm biên; chưa gọi là RTL/board PASS."
+            ],
+            [
+              "G2 — 2 buổi",
+              "Dựng B0/B1 trong thư mục nhánh mới; testbench so từng mẫu; stall/reset/hop. Gợi ý file dds_bpsk_reference.v, normalized_adapter.v và tb_compare.sv.",
+              "Mọi case bắt buộc đúng model; serializer/filter nằm đúng ranh giới đã định. Có receipt/source hash."
+            ],
+            [
+              "G3 — 1–2 buổi",
+              "Build isolated core trên đúng part, cùng XDC/flow; reports timing/resource/power estimate. Không nạp bit production để lấy số lõi.",
+              "Timing hợp lệ trong phạm vi công bố; core không bị tối ưu mất; mọi chênh với P0 có giải thích, không ép khớp 13 LUT."
+            ],
+            [
+              "G4 — 2–3 buổi",
+              "Chốt hợp đồng đo và baseline observer/bundle; nếu cần thêm epoch/slot và marker, làm nhánh probe riêng. Đo B0/B1 bằng vector chung; thêm test âm cho checker.",
+              "Có timestamp cùng gốc hoặc chỉ báo đúng loại jitter tương đối; xử lý counter wrap. B0/B1 khớp model và đủ dấu đo để diễn giải."
+            ],
+            [
+              "G5 — 2 buổi",
+              "Pilot và 30 cặp S1/S2; capture hopping V3, đối soát WAV. Chỉ thêm S0 khi điều khiển trace bảo đảm tương đương.",
+              "Không lỗi chức năng ngoài ca chủ động; có dữ liệu của mọi lượt, kể cả hỏng. Ngưỡng được khóa trước cohort chính."
+            ],
+            [
+              "G6 — 1–2 buổi",
+              "Phân tích thống kê và bảng T1–T4; viết nhận xét hai chiều. Cân nhắc B0x/B1x nếu tối thiểu đã đạt.",
+              "Bảng phân biệt nguồn/cấu hình; không gán ưu điểm chức năng thành thắng tài nguyên hoặc an toàn tổng quát."
+            ],
+            [
+              "G7 — 1 buổi",
+              "Chốt báo cáo, sơ đồ, nguồn tham khảo, gói tái lập và slide; chuẩn bị demo ngắn và checklist giới hạn.",
+              "Người khác tái lập được lõi/checker và đọc được số liệu gốc. Mỗi đóng góp có đối chứng hoặc ca kiểm tương ứng."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ước lượng lõi kế hoạch: khoảng 11–15 buổi làm việc, mỗi buổi 2–3 giờ; không bao gồm thời gian chờ thiết bị, phản hồi tác giả hoặc xử lý lỗi phần cứng. Đây là dự toán triển khai sau khi chốt phạm vi, không phải ngày hoàn thành cam kết."
+        },
+        {
+          "type": "note",
+          "text": "Một tác vụ Vivado nặng mỗi lần, jobs=1 và maxThreads=1 theo quy ước máy hiện tại. Project thí nghiệm dùng đường dẫn ngắn riêng, ví dụ D:/FHBench; giữ source, bit/BSP/ELF, SD và checkpoint baseline. Mỗi task implementation tuân AGENTS: giới hạn file và test trước logic."
+        }
+      ]
+    },
+    {
+      "title": "9. Giả thuyết, kết luận có thể rút ra và đề xuất mới",
+      "blocks": [
+        {
+          "type": "table",
+          "headers": [
+            "Phần cần chứng minh",
+            "Kết luận được phép / nhược điểm cần nhận"
+          ],
+          "widths": [
+            7.3,
+            10.4
+          ],
+          "rows": [
+            [
+              "C1. Lõi điều chế có đối chứng",
+              "B0 có thể nhẹ/nhanh hơn B1. Khi cùng cấu hình, nêu chính xác chênh lệch; không cần làm thiết kế mình thắng để có kết quả nghiên cứu hợp lệ."
+            ],
+            [
+              "C2. Mở rộng độ rộng pha",
+              "Ở 200MHz, bước danh định P10=195.312,5Hz; P28≈0,745058Hz. Đây là tính toán thiết kế, chưa phải độ chính xác hoặc SFDR RF đã đo. Đánh đổi resource, phase truncation và latency phải đo."
+            ],
+            [
+              "C3. Tích hợp khóa/hop/rekey/audio",
+              "Chỉ khẳng định tính đúng và chi phí trong các điều kiện đã thử. Tăng số chức năng thường tốn tài nguyên hơn lõi điều chế; phải cho thấy ứng dụng vẫn đáp ứng ngân sách cần dùng."
+            ]
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Đề xuất bổ sung, theo thứ tự ưu tiên"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Mới 1 — phân rã chi phí: tách bản không tính PRF trực tiếp, bản có PRF và bản có rekey. Đây là phép ablation để gắn số đo với đúng phần mình bổ sung, ưu tiên hơn thêm thuật toán mới.",
+            "Mới 2 — giữ ROM nhỏ, mở pha: B0x/B1x dùng P=28, địa chỉ ROM=10. Không tạo ROM 2^28. Đây là ứng dụng nguyên tắc DDS đã có [11], không gọi là phát minh DDS mới; giá trị nằm ở số đo trade-off trên cùng kit.",
+            "Mới 3 — đối chứng LFSR công khai chỉ để minh họa: nếu làm, gắn tên baseline tự dựng, công bố đa thức/trạng thái/quan sát; tách tập quan sát và tập dự đoán theo phiên. Không gán LFSR đó cho [1]. Không suy dự đoán kém hoặc kiểm NIST đạt thành chứng minh AES không thể bị tấn công [12].",
+            "Mới 4 — remapping tập kênh của [2]: chỉ mở sau G6 và sau khi có đầy đủ công thức/vector. Ở q=64, lấy 6 bit và ánh xạ XOR đều có thể cho phân bố đều với giả thiết đầu ra phù hợp; không đặt trước rằng Group-XOR an toàn hơn. Không mở rộng AFH/RF/hai nút trong gói tối thiểu này."
+          ]
+        },
+        {
+          "type": "h",
+          "text": "Các phát biểu cần tránh"
+        },
+        {
+          "type": "p",
+          "text": "Không viết: toàn hệ thống dùng ít tài nguyên hơn lõi 13 LUT; 200MHz kém hơn 333MHz về tốc độ thoại; 120mW là điện năng board đã đo; 88 triệu phép so là 88 triệu thử độc lập; thống kê entropy chứng minh mật mã mạnh hơn; mô phỏng FFT chứng minh chống nhiễu RF; hoặc đã tái dựng nguyên bản khi chỉ có mô tả."
+        }
+      ]
+    },
+    {
+      "title": "10. Tài liệu tham khảo, hồ sơ số liệu và điều kiện chốt",
+      "blocks": [
+        {
+          "type": "references"
+        },
+        {
+          "type": "h",
+          "text": "Bằng chứng dự án dùng để thiết kế phép đo"
+        },
+        {
+          "type": "p",
+          "text": "Hồ sơ 19/11: reports/system_summary_20261119/summary.json; integration_measurement_20261119_resume/analysis_all.json; priority_validation_20261119/PRIORITY_STATUS.json; timing_diagnosis_20261119/observer_result.json. Mã đối chiếu hiện tại: bpsk_mapper.v và prf_hopper_top.v trong project_3.srcs/sources_1/new; docs/features/rekey-v3.md và duc-chain.md."
+        },
+        {
+          "type": "p",
+          "text": "Kết thúc gói nghiên cứu khi: có một baseline tái dựng hợp lệ, tối thiểu một so sánh cùng điều kiện trên ZC702, một bảng chi phí tích hợp và bộ nguồn/vector/log/manifest để tái lập; báo cáo nêu được cả điều kiện thiết kế mình phù hợp hơn và những mặt phải trả giá. Không mặc định cần làm RF hoàn chỉnh mới có thể kết thúc phép đối chứng này."
+        },
+        {
+          "type": "note",
+          "text": "Phạm vi kết thúc: G7 hoàn tất gói nghiên cứu đối chứng, không tự hoàn tất mục tiêu RF hai nút. Nếu tên/mục tiêu đồ án vẫn yêu cầu truyền thanh vô tuyến đầy đủ, tiếp tục lộ trình phần thu, đồng bộ, bắt tay có xác thực và demo RF; chỉ các phần đã đo mới được ghi là hoàn thành."
+        }
+      ]
+    }
+  ],
+  "host_design_checks": {
+    "status": "HOST_DESIGN_SANITY_ONLY",
+    "assumption": "signed symmetric Q(phi)=round(511*sin(2*pi*phi/1024)), modulo phase, bit polarity aligned",
+    "phase_shift_vs_sign_max_error": 0,
+    "tested_phase_values": 1024,
+    "rtl_or_board_verified": false,
+    "author_golden_vectors_available": false
+  },
+  "provenance": {
+    "review_date": "2026-11-25",
+    "new_fpga_builds": 0,
+    "board_programmed": false,
+    "input_hashes": {
+      "project_3.srcs\\sources_1\\new\\bpsk_mapper.v": "ca75a553b6e9e83491d4a40edf97f954763d53aca29c938721b69552da38f7d1",
+      "project_3.srcs\\sources_1\\new\\prf_hopper_top.v": "527ae17c5baaa40ba4d755d9e2f84bff26d5d8747f9a57aaf6b41e342dd10107",
+      "docs\\features\\rekey-v3.md": "ddd66889f05ef9a0f03d592f83a04a52e40428024a25c479d5ed5f418f4d827f",
+      "docs\\features\\duc-chain.md": "8de43d1192bc5504f2b585dcf349f8a185f74c322ab03606c559c056d4d84c3a",
+      "reports\\system_summary_20261119\\summary.json": "af327181bc5c6070bbe59fadb6de613ed1c7e9a0c55d91f7e505fb8dbea3205a",
+      "reports\\timing_diagnosis_20261119\\observer_result.json": "5c367c2d3750502c8bf3992c036a68f33a333fef04ae09efef8e71a20f6db452",
+      "rtl/hop_test_observer.v": "54a21791c36b220e602f27a7ad13414ab088a1f3c912b7bc557a774248cc1cce",
+      "reports/priority_validation_20261119/verify_v3_hop.py": "9dd09ffd8eac49877e96bea060e37801b7aa5b6c998331a5c3628cb6c5d5fffa"
+    },
+    "paper1_pdf_sha256": "e9711a5a50eec70030f4f299f8954d53d7cb14429b1dcdef31a6102f1dd563c2"
+  },
+  "experiment_record_schema": [
+    "experiment_id",
+    "status",
+    "level",
+    "variant",
+    "configuration_sha256",
+    "source_sha256",
+    "bit_sha256",
+    "elf_sha256",
+    "input_sha256",
+    "trace_sha256",
+    "part",
+    "tool",
+    "strategy",
+    "phase_bits",
+    "rom_address_bits",
+    "output_bits",
+    "clock_hz",
+    "symbol_bps",
+    "dwell_cycles",
+    "n_samples",
+    "n_hops",
+    "n_rekeys",
+    "sample_mismatches",
+    "missing_events",
+    "latency_cycles",
+    "jitter_cycles",
+    "lut",
+    "ff",
+    "bram_tile",
+    "dsp",
+    "wns_ns",
+    "whs_ns",
+    "wpws_ns",
+    "power_method",
+    "power_est_mw",
+    "power_board_w",
+    "elapsed_worker_us",
+    "abort_reason",
+    "artifact_manifest"
+  ],
+  "artifact_validation": {
+    "date": "2026-11-25",
+    "pdf_pages": 10,
+    "csv_rows": 44,
+    "new_fpga_build": false,
+    "new_board_measurement": false,
+    "sha256": {
+      "KE_HOACH_NGHIEN_CUU_DOI_CHUNG_ZC702_20261125.docx": "a2a43f9ca70576a510faec1067246bdfdb294983f9c7a48737db4cd1cd48206a",
+      "KE_HOACH_NGHIEN_CUU_DOI_CHUNG_ZC702_20261125.pdf": "b11d6b8193a04f03dc6aa48952f4c387847f9f50bd503a0992012707a4d38002",
+      "reported_metrics.csv": "611c3bdac539dbaef3efbd6635eabec50ba959c30d6df597693ef86cb1f43c07"
+    }
+  }
+}

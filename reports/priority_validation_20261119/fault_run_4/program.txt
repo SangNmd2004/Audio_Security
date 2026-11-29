@@ -1,0 +1,12 @@
+WARNING: If the reset is being triggered after powering on the device,
+          write bootloop at reset vector address (0xffff0000), or use
+          -clear-registers option, to avoid unpredictable behavior.
+          Further warnings will be suppressed
+V3_REGISTER 40020000:   53454333
+
+V3_REGISTER 40030000:   53454333
+
+V3_REGISTER 4004000C:   41443132
+
+SG_HARDWARE_VERIFIED
+V3_PROGRAM_PASS

@@ -1,0 +1,30 @@
+BEFORE SETUP=-0.337 HOLD=0.049
+BEFORE CLOCK=clk_fpga_0 PERIOD=50.000
+BEFORE CLOCK=clk_fpga_1 PERIOD=5.000
+BEFORE CLOCK=dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_inst/SERIES7_BSCAN.bscan_inst/TCK PERIOD=33.000
+BEFORE PATH SLACK=-0.337 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[5]/D
+BEFORE PATH SLACK=-0.213 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[3]/D
+BEFORE PATH SLACK=-0.173 FROM=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[2]/C TO=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[7]/D
+BEFORE PATH SLACK=-0.163 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[3]/D
+BEFORE PATH SLACK=-0.154 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[7]/D
+BEFORE PATH SLACK=-0.124 FROM=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[2]/C TO=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[0]/D
+BEFORE PATH SLACK=-0.115 FROM=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[5]/C TO=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0_reg[3]/D
+BEFORE PATH SLACK=-0.097 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0_reg[5]/D
+BEFORE PATH SLACK=-0.091 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[5]/D
+BEFORE PATH SLACK=-0.062 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[0]/D
+PHYS_OPT_STARTED AggressiveExplore
+AFTER SETUP=-0.199 HOLD=0.049
+AFTER CLOCK=clk_fpga_0 PERIOD=50.000
+AFTER CLOCK=clk_fpga_1 PERIOD=5.000
+AFTER CLOCK=dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_inst/SERIES7_BSCAN.bscan_inst/TCK PERIOD=33.000
+AFTER PATH SLACK=-0.199 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[3]/D
+AFTER PATH SLACK=-0.173 FROM=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[2]/C TO=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[7]/D
+AFTER PATH SLACK=-0.158 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[3]/D
+AFTER PATH SLACK=-0.140 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[7]/D
+AFTER PATH SLACK=-0.132 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_1_reg[5]/D
+AFTER PATH SLACK=-0.124 FROM=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[2]/C TO=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[0]/D
+AFTER PATH SLACK=-0.115 FROM=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[5]/C TO=design_1_i/hop_ila_src/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0_reg[3]/D
+AFTER PATH SLACK=-0.062 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_0_reg[5]/D
+AFTER PATH SLACK=-0.057 FROM=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[3]/C TO=design_1_i/hop_ila_dst/inst/ila_core_inst/u_ila_regs/slaveRegDo_mux_2_reg[0]/D
+AFTER PATH SLACK=-0.056 FROM=design_1_i/system_ila_0/inst/ila_lib/inst/ila_core_inst/u_ila_regs/U_XSDB_SLAVE/G_1PIPE_IFACE.s_daddr_r_reg[1]/C TO=design_1_i/system_ila_0/inst/ila_lib/inst/ila_core_inst/xsdb_memory_read_inst/read_addr_reg[4]/CE
+POSTROUTE_TIMING_NOT_CLOSED

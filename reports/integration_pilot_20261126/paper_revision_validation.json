@@ -1,0 +1,19 @@
+{
+  "status": "PAPER_NUMBERS_FIGURES_AND_RAW_EVIDENCE_PASS",
+  "scope": "Automated numeric/link/XML checks and manual visual/source review; not external peer review",
+  "raw_sealed_files_unchanged": 71,
+  "vector_figures": [
+    "fig01_system.svg",
+    "fig02_ccm_flow.svg",
+    "fig03_rekey_flow.svg"
+  ],
+  "matched_width_is_simulation_only": false,
+  "files": {
+    "TONG_HOP_KET_QUA_DOI_CHUNG_ZC702_20261126.md": "1c2bdf9fe601da39573540dd567b66a0b4de568b2910eb7ac0148bd873079a70",
+    "figures/fig01_system.svg": "c128f91c27ecea5292bdeb8214995918893a912e58d1d3cbed0a68e221094505",
+    "figures/fig02_ccm_flow.svg": "5630d73637df82982f3a06de60a04e56c90896a83fe310ffdeabea29036ed742",
+    "figures/fig03_rekey_flow.svg": "c22e11f772196e7e48a358b1f0c829bb81df286453e9c874f33794ebaf6d7d1a",
+    "figures/verify_paper.py": "698061a822d91a318c85fbae40ed42d90c1d7f9e894af3df33ca22eb75b6ac4f",
+    "figures/render_figures.py": "3f1d8995ee266ba24eba2f4514e856320b1c319240fe76e787d0861de93f332e"
+  }
+}

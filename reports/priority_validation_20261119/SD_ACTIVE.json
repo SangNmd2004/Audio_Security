@@ -1,0 +1,10 @@
+{
+  "status": "ORIGINAL_RESTORED_FIXTURES_STAGED",
+  "card": "E:/",
+  "original_backup": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\original_input.wav",
+  "original_sha256": "88638e63464f47b57ab3af6f54f105302e122eac484892872ea6f32fb81f1c99",
+  "active_fixture": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\original_input.wav",
+  "active_sha256": "88638e63464f47b57ab3af6f54f105302e122eac484892872ea6f32fb81f1c99",
+  "restoration_required": false,
+  "staged_at": "2026-11-19T09:49:37.405175+07:00"
+}

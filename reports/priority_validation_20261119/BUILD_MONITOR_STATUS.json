@@ -1,0 +1,13 @@
+{
+    "status":  "OBSERVER_CORRECTED_TIMING_DRC_BITSTREAM_PASS",
+    "project":  "D:/PVHop/pvhop.xpr",
+    "synthesis_script":  "D:/PVHop/pvhop.runs/synth_1/design_1_wrapper.tcl",
+    "file_property_references":  80,
+    "old_clone_references":  false,
+    "in_memory_validation":  "reports/priority_validation_20261119/clean_recreate/inmemory_validation/console.txt",
+    "synthesis_launched_by_agent":  false,
+    "board_tests_paused_by_user":  true,
+    "corrected_result":  "reports/timing_diagnosis_20261119/observer_result.json",
+    "agent_jobs_finished":  true,
+    "next_action":  "Inspect corrected checkpoint; export matching XSA and bundle before resuming board baseline/rekey/hop capture"
+}

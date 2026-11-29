@@ -1,10 +1,11 @@
 # Rekey bất đồng bộ / nền tảng DMA SG
 
-Cập nhật 2026-10-20; TASK-014 đang triển khai. Mốc V3 SD PASS giữ riêng, không sửa bit hiện tại.
+Cập nhật18/11/2026:TASK-014 đóng mốc SG;TASK-015 tiếp tục hardening/validation.
+Backlog hiện hành:../status/NEXT_ACTIONS.md. Mục chuẩn bị theo ngày dưới đây là lịch sử.
 
 ## Mục tiêu
 Loại bỏ vòng sleep chờ rekey trong đường truyền. ARM chuẩn bị khóa trước, PL chốt theo slot.
-DMA SG và nhiều buffer là chặng tiếp theo; chưa chứng minh luồng thời gian thực liên tục.
+SG và SD multi-buffer đã board PASS;chưa chứng minh pacing thời gian thực liên tục.
 Bit/nonce/epoch32/CCM/RX gating theo `rekey-v3.md`; clock20/200 MHz giữ nguyên.
 
 ## Bước 1: RAM replay, DMA Simple
@@ -45,7 +46,7 @@ Bit/nonce/epoch32/CCM/RX gating theo `rekey-v3.md`; clock20/200 MHz giữ nguyê
 - Bật c_include_sg; M_AXI_SG nối DDR interconnect S02, clock/reset20MHz cùng DMA hiện tại.
 - Giữ hai data master, IRQ61/62 và clock20/200; chỉ save khi validate BD thành công.
 - Test mock: `tclsh tests/test_streaming_sg_prepare.tcl`; chưa phải SG driver/board PASS.
-- Chưa generate bit tới khi driver/ring/cache/IRQ và test chuẩn bị xong.
+- Điều kiện trước build ban đầu đã hoàn tất;không generate lại bit chỉ vì phiếu cũ còn mở.
 - Lỗi lịch sử FREQ_HZ20/100MHz: metadata xbar cũ thiếu clock association; pin appcore không sửa trực tiếp.
 - Đã tái tạo IP cha, copy CONFIG/giữ net ngoài/xóa cell cũ rời; Vivado validate PASS 17/10,
   không sửa FREQ_HZ hoặc clock vật lý. Chưa chạy synthesis/implementation/SG trên board.
@@ -65,7 +66,7 @@ Bit/nonce/epoch32/CCM/RX gating theo `rekey-v3.md`; clock20/200 MHz giữ nguyê
   Build với BSP cũ chỉ kiểm tra biên dịch; phải export SG XSA và tạo BSP HasSg=1 trước nạp.
 - App SG chỉ cho R/A, chặn B/S; host app21 ca PASS. Runner có sg_baseline/sg_async,
   sg_capture_checks kiểm packet/count/wrap/IRQ; loader và firmware cùng kiểm SGIncluded của phần cứng.
-- Hướng dẫn user build/export: `docs/STREAMING_SG_BUILD_AND_TEST.md`. Chưa SG board/STA PASS.
+- Hướng dẫn build/export: `docs/STREAMING_SG_BUILD_AND_TEST.md`;SG board/STA đã PASS theo receipt20/10.
 - User synth lỗi17-55 sau PS7 generated XDC missing; kiểm hiện tại66/66 XDC tồn tại, synth_1 ERROR.
   `refresh_streaming_sg_products.tcl` chạy trong GUI SG: regenerate/export products, kiểm PS7/XDC,
   reset synth_1 nhưng không launch; mock missing/existing/wrong-project/active-run/failure PASS.
@@ -86,8 +87,8 @@ Bit/nonce/epoch32/CCM/RX gating theo `rekey-v3.md`; clock20/200 MHz giữ nguyê
   JTAG sau lỗi: cả hai DMASR00010009 (halted). 262,144 mẫu/65 BD:7 phiên PASS;
   phiên8 timeout SESSION_READY trước DMA, sau đó JTAG không còn target. Chưa chốt nguyên nhân.
 - `tests/test_sg_soak.py`:48 ca host,1/4/5/65/305/512 BD,24 phiên lặp,MAC/lỗi/timeout/close PASS.
-- Chuẩn bị SD multi-buffer48kHz: `sd-multibuffer.md`, `../tasks/TASK-015-sd-multibuffer.md`;
-  chưa đo latency xilffs hoặc chọn backend SD/pacing, chưa triển khai streaming.
+- SD multi-buffer đã triển khai cooperative worker,đo xilffs và board PASS20/10;chưa pacing48kHz.
+  P0 còn:cleanup failed,sync/close,tail/final count;đọc lại mã18/11 xác nhận,cụ thể tại sd-multibuffer.md.
 - Handoff20/10: `../results/SG_SOAK_20261020.md`; prompt `../AI_SG_CONTINUE_PROMPT.md`.
 
 ## Checkpoint và bằng chứng

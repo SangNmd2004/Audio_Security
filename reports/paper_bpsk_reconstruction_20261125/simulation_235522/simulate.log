@@ -1,0 +1,15 @@
+
+****** xsim v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/paper_bpsk_sim/xsim_script.tcl
+# xsim {paper_bpsk_sim} -autoloadwcfg -runall
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+run -all
+PAPER_BPSK_RTL_FINISHED
+$finish called at time : 352860 ns : File "D:/XilinxProjects/project_3/reports/paper_bpsk_reconstruction_20261125/simulation_235522/tb_paper_bpsk.sv" Line 14
+exit
+INFO: [Common 17-206] Exiting xsim at Wed Nov 25 23:55:36 2026...

@@ -1,0 +1,40 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Thu Nov 26 10:52:10 2026
+# Process ID: 1940
+# Current directory: D:/XilinxProjects/project_3
+# Command line: vivado.exe -mode batch -notrace -log reports/dds_paired_20261126/fix_native_probes.log -journal reports/dds_paired_20261126/fix_native_probes.jou -source research/paper_bpsk/fix_paired_probes.tcl
+# Log file: D:/XilinxProjects/project_3/reports/dds_paired_20261126/fix_native_probes.log
+# Journal file: D:/XilinxProjects/project_3\reports/dds_paired_20261126/fix_native_probes.jou
+#-----------------------------------------------------------
+source research/paper_bpsk/fix_paired_probes.tcl -notrace
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2020.2/data/ip'.
+open_project: Time (s): cpu = 00:00:04 ; elapsed = 00:00:06 . Memory (MB): peak = 1104.797 ; gain = 0.000
+Reading block design file <D:/FHPair_20261126/fhpair.srcs/sources_1/bd/paired/paired.bd>...
+Adding component instance block -- xilinx.com:ip:processing_system7:5.5 - ps7
+Adding component instance block -- xilinx.com:module_ref:paired_harness:1.0 - stimulus
+Adding component instance block -- xilinx.com:ip:dds_compiler:6.0 - production_dds
+Adding component instance block -- xilinx.com:ip:ila:6.2 - capture
+INFO: [xilinx.com:ip:ila:6.2-6] /capture: Xilinx recommends using the System ILA IP in IP Integrator. The System ILA IP is functionally equivalent to an ILA and offers additional benefits in debugging interfaces both within IP Integrator and the Hardware Manager. Consult the Programming and Debug User Guide UG908 for further details.
+Successfully read diagram <paired> from block design file <D:/FHPair_20261126/fhpair.srcs/sources_1/bd/paired/paired.bd>
+WARNING: [BD 41-1684] Pin /capture/probe1 is now disabled. All connections to this pin have been removed. 
+WARNING: [BD 41-1684] Pin /capture/probe2 is now disabled. All connections to this pin have been removed. 
+WARNING: [BD 41-395] Exec TCL: all ports/pins are already connected to '/stimulus_record_a'
+ERROR: [BD 5-4] Error: running connect_bd_net.
+ERROR: [Common 17-39] 'connect_bd_net' failed due to earlier errors.
+
+    while executing
+"connect_bd_net [get_bd_pins stimulus/$from] [get_bd_pins $ila/$to]"
+    ("foreach" body line 2)
+    invoked from within
+"foreach {from to} {record_a probe0 record_b probe1 tick probe2} {
+    connect_bd_net [get_bd_pins stimulus/$from] [get_bd_pins $ila/$to]
+}"
+    (file "research/paper_bpsk/fix_paired_probes.tcl" line 18)
+INFO: [Common 17-206] Exiting Vivado at Thu Nov 26 10:52:30 2026...

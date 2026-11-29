@@ -1,164 +1,91 @@
 `timescale 1ns / 1ps
 
-module adpcm_aes_tb;
+module tb();
 
-    // --- Khai bao cac tin hieu Testbench ---
+    // Các tín hiệu ngõ ra mới (Thay cho cổng P_0 cũ)
+    wire [0:0] DAC_CLK_N;
+    wire [0:0] DAC_CLK_P;
+    wire [13:0] DAC_DATA_N;
+    wire [13:0] DAC_DATA_P;
+    wire [31:0] length_bw_0;
+    wire [31:0] start_bw_0;
+    wire [31:0] stop_bw_0;
+    wire valid_0;
+    
     reg clk;
     reg rst_n;
     
-    // Tin hieu AXI-Stream nhai vao Encoder (Tx)
-    reg  [31:0] tx_tdata;
-    reg         tx_tvalid;
-    wire        tx_tready;
+    initial begin
+        clk = 0;
+        forever #10 clk = ~clk; // Chu kỳ 20ns (50 MHz)
+    end
     
-    // Tin hieu: ADPCM ENCODER -> AES ENCRYPTOR
-    wire [31:0] mid_tdata;
-    wire        mid_tvalid;
-    wire        mid_tready;
+    initial begin
+        rst_n = 0;
+        #100;
+        rst_n = 1; 
+    end
 
-    // Tin hieu: AES ENCRYPTOR -> AES DECRYPTOR (Ciphertext - Log ra file)
-    wire [31:0] cipher_tdata;
-    wire        cipher_tvalid;
-    wire        cipher_tready;
-
-    // Tin hieu: AES DECRYPTOR -> ADPCM DECODER
-    wire [3:0]  aes_de_tdata;
-    wire        aes_de_tvalid;
-    wire        aes_de_tready;
-    
-    // Dem mang 4-bit thanh 32-bit cho Decoder (do Testbench tu nhai sau)
-    reg [31:0] decoder_tdata;
-    reg        decoder_tvalid;
-    wire       decoder_tready;
-
-    // Tin hieu: AXI-Stream xuat ra tu Decoder (Rx)
-    wire [31:0] rx_tdata;
-    wire        rx_tvalid;
-    wire        rx_tlast;
-    reg         rx_tready;
-
-    // Mang bo nho ao de chua file Hex dau vao
-    reg [31:0] ram_input [0:1248543]; 
-    integer file_out;
-    integer file_cipher;
-    integer i;
-
-    // --- Tao xung nhap Clock (50MHz) ---
-    initial clk = 0;
-    always #10 clk = ~clk;
-
-    // =========================================================
-    // INSTANTIATE DUT TOP (Khoi thuc thi vat ly)
-    // =========================================================
-    dut_top uut (
-        .clk                 (clk),
-        .rst_n               (rst_n),
-        
-        .tx_tdata            (tx_tdata),
-        .tx_tvalid           (tx_tvalid),
-        .tx_tready           (tx_tready),
-        
-        .decoder_tdata       (aes_de_tdata_32),
-        .decoder_tvalid      (aes_de_tvalid),
-        .decoder_tready      (aes_de_tready),
-        
-        .rx_tdata            (rx_tdata),
-        .rx_tvalid           (rx_tvalid),
-        .rx_tlast            (rx_tlast),
-        .rx_tready           (rx_tready),
-        
-        // Monitors
-        .mon_mid_tdata       (mid_tdata),
-        .mon_mid_tvalid      (mid_tvalid),
-        .mon_mid_tready      (mid_tready),
-        
-        .mon_cipher_tdata    (cipher_tdata),
-        .mon_cipher_tvalid   (cipher_tvalid),
-        .mon_cipher_tready   (cipher_tready),
-        
-        .mon_aes_de_tdata    (aes_de_tdata),
-        .mon_aes_de_tvalid   (aes_de_tvalid),
-        .mon_aes_de_tready   (aes_de_tready)
+    // Khởi tạo Wrapper mới (Đã tháo bỏ P_0 và nối cổng mới)
+    design_1_wrapper uut (
+        .DAC_CLK_N(DAC_CLK_N),
+        .DAC_CLK_P(DAC_CLK_P),
+        .DAC_DATA_N(DAC_DATA_N),
+        .DAC_DATA_P(DAC_DATA_P),
+        .length_bw_0(length_bw_0),
+        .start_bw_0(start_bw_0),
+        .stop_bw_0(stop_bw_0),
+        .valid_0(valid_0)
     );
 
-    // =========================================================
-    // KICH BAN BOM VA DOC DU LIEU
-    // =========================================================
-    reg [3:0] ref_fifo     [0:1248543]; 
-    reg [3:0] ref_fifo_out [0:1248543];
-    integer wr_ptr = 0;
-    integer aes_de_total_samples = 0;
-
+    reg [31:0] fake_data;
+    reg fake_valid;
+    
+    // TẠO DỮ LIỆU BPSK GIẢ LẬP
     initial begin
-        rst_n          = 0;
-        tx_tvalid      = 0;
-        tx_tdata       = 0;
-        decoder_tvalid = 0;
-        decoder_tdata  = 0;
-        rx_tready      = 1; 
-        
-        $readmemh("D:/DownloadD/input_hex.txt", ram_input);
-        file_out    = $fopen("D:/DownloadD/output_hex.txt", "w"); 
-        file_cipher = $fopen("D:/DownloadD/cipher_hex.txt", "w"); 
-        
-        #100;
-        rst_n = 1;
-        #20;
-
-        // Bom toan bo mau vao Encoder
-        for (i = 0; i < 1248544; i = i + 1) begin
-            tx_tdata  = ram_input[i];
-            tx_tvalid = 1;
-            wait (tx_tready == 1'b1);
-            @(posedge clk);
-            #1; 
+        fake_data = 0;
+        fake_valid = 0;
+        #200; 
+        forever begin
+            @(posedge clk); fake_data = 32'h00000001; fake_valid = 1;
+            @(posedge clk); fake_valid = 0; 
+            #5000;
+            @(posedge clk); fake_data = 32'h00000000; fake_valid = 1;
+            @(posedge clk); fake_valid = 0;
+            #5000;
         end
-        tx_tvalid = 0;
+    end
 
-        // Doi AES xu ly xong toan bo pipeline
-        #100000; 
+    // ÉP TÍN HIỆU ĐỂ TEST
+    initial begin
+        force uut.design_1_i.processing_system7_0.FCLK_CLK0 = clk;
+        force uut.design_1_i.rst_ps7_0_50M_peripheral_aresetn = rst_n;
+        
+        force uut.design_1_i.bpsk_mapper_0.s_axis_tdata = fake_data;
+        force uut.design_1_i.bpsk_mapper_0.s_axis_tvalid = fake_valid;
+        
+        // ========= TEST MẠCH QUÉT TẦN SỐ (BỎ QUA ZYNQ) =========
+        // Bơm các tham số dải tần vào thanh ghi (Ví dụ: quét từ 100 đến 200)
+        force uut.design_1_i.freq_sweeper_top_0.inst.ctr_inst.slv_reg1 = 32'd100; // Tần số tâm ban đầu
+        force uut.design_1_i.freq_sweeper_top_0.inst.ctr_inst.slv_reg2 = 32'd100; // Start
+        force uut.design_1_i.freq_sweeper_top_0.inst.ctr_inst.slv_reg3 = 32'd200; // Stop
+        force uut.design_1_i.freq_sweeper_top_0.inst.ctr_inst.slv_reg4 = 32'd20;  // Length
+        force uut.design_1_i.freq_sweeper_top_0.inst.ctr_inst.slv_reg5 = 32'd10;  // Bước nhảy (Step)
+        force uut.design_1_i.freq_sweeper_top_0.inst.ctr_inst.slv_reg6 = 32'd9;   // Số bước nhảy
+        force uut.design_1_i.freq_sweeper_top_0.inst.ctr_inst.slv_reg7 = 32'd50;  // Thời gian dừng (50 chu kỳ)
 
-        // Da noi thang AES vao ADPCM Decoder, khong can nhai bang tay nua
-        decoder_tvalid = 0;
+        // Bật điện (Enable = 1, Start = 0)
+        force uut.design_1_i.freq_sweeper_top_0.inst.ctr_inst.slv_reg0 = 32'b01; 
+        
         #1000;
         
-        $fclose(file_out);
-        $fclose(file_cipher);
-
-        $display("=================================================");
-        $display("KET THUC MO PHONG AN TOAN TUYET DOI.");
-        $display("=================================================");
-        $finish;
-    end
-
-    // =========================================================
-    // GHI LOG DU LIEU RA FILE
-    // =========================================================
-    always @(posedge clk) begin
-        if (rst_n && rx_tvalid && rx_tready)
-            $fdisplay(file_out, "%08X", rx_tdata);
-    end
-
-    always @(posedge clk) begin
-        if (rst_n && cipher_tvalid && cipher_tready)
-            $fdisplay(file_cipher, "%08X", cipher_tdata);
-    end
-
-    // =========================================================
-    // THEO DOI & LUU TRU AES_DE OUTPUT
-    // =========================================================
-    always @(posedge clk) begin
-        if (rst_n && mid_tvalid && mid_tready) begin
-            ref_fifo[wr_ptr] <= mid_tdata[3:0]; 
-            wr_ptr           <= wr_ptr + 1;
-        end
-    end
-
-    always @(posedge clk) begin
-        if (rst_n && aes_de_tvalid && aes_de_tready) begin
-            ref_fifo_out[aes_de_total_samples] <= aes_de_tdata;
-            aes_de_total_samples               <= aes_de_total_samples + 1;
-        end
+        // Bóp cò (Bắn xung Start lên 1) -> FSM sẽ tự động gom thanh ghi nạp vào BRAM
+        force uut.design_1_i.freq_sweeper_top_0.inst.ctr_inst.slv_reg0 = 32'b11; 
+        
+        #40;
+        
+        // Nhả cò (Start về 0)
+        force uut.design_1_i.freq_sweeper_top_0.inst.ctr_inst.slv_reg0 = 32'b01; 
     end
 
 endmodule

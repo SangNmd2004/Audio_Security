@@ -1,0 +1,21 @@
+{
+  "status": "REJECTED_METADATA_TRUNCATED",
+  "xsa": "D:\\PVHop\\design_1_wrapper.xsa",
+  "xsa_sha256": "f4ee1b06c2e83c96effd6669d3f907d9464c30d203be4a8eadaaf9ab9049c69f",
+  "ltx": "D:\\PVHop\\hop_v3_20261125.ltx",
+  "ltx_sha256": "aca9be0603f1df85e92361c68b3be2acb4b54385197f881d276617391f57dd6f",
+  "timing": {
+    "setup_wns_ns": 0.059977,
+    "hold_whs_ns": 0.014443,
+    "tns_ns": 0,
+    "ths_ns": 0,
+    "tpws_ns": 0
+  },
+  "expected_metadata_width": 64,
+  "actual_metadata_width": 2,
+  "confirmed_in": "LTX and implemented get_debug_ports PORT_WIDTH",
+  "inspection_receipt": "D:\\XilinxProjects\\project_3\\reports\\hop_v3_integration_20261125\\export_check_1795621275\\state.txt",
+  "root_cause": "Not established; regenerate and check synthesized core before another full implementation",
+  "board_programmed": false,
+  "embedded_bit_sha256": "704cf24c8c7cebe0dd0c498ba9ce9d7b85c1c441230146c65596e459c5a5fdd3"
+}

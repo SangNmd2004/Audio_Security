@@ -1,0 +1,6 @@
+{
+  "source_script": "D:\\PVHop\\pvhop.runs\\synth_1\\design_1_wrapper.tcl",
+  "source_sha256": "f7b70fd9879952ea729373b8d7cf48e8662eeda4feea21ce4e06363787b36d81",
+  "stop_marker": "OPTRACE \"Adding files\" END { }",
+  "synthesis_excluded": true
+}

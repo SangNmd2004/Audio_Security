@@ -1,0 +1,48 @@
+{
+  "task": "TRNG-9",
+  "date": "2026-11-08",
+  "artifact_status": "PARTIAL_OFFLINE_ONLY",
+  "task_done_eligible": false,
+  "physical_DMA": "NOT_RUN",
+  "physical_capture_bits": 0,
+  "new_matched_XSA_bit_BSP_ELF": "NOT_CREATED",
+  "offline_checks": {
+    "offline_status": "PASS",
+    "physical_capture": "NOT_RUN",
+    "physical_DMA": "NOT_RUN",
+    "synthetic_test_bits": 1000000,
+    "RO_counts_tested": [
+      1,
+      4,
+      8
+    ],
+    "ARM_SG_API_compile": "ARM_API_COMPILE_PASS: object only, legacy BSP API; not a linked firmware/new BSP",
+    "dependency_sha256": "2486e22ce779d50cad1ccabc2e889301cee0e485ace4aea9964356ff20dbf591",
+    "source_sha256": {
+      "trng9_capture.sv": "52a35e37d2c374735eb80febe6a157d08ec5a295699d6cbe48c5d177b386b848",
+      "test_trng9.sv": "d80ef1d72a2165928d39963f599374db29bc9de9cd840e9b4a3ea27537c78eb5",
+      "trng9_pingpong.c": "3210f8a7414bd8062d687651b95c34c89b2b384e12b64c5c056ff2d314d1d38f",
+      "run_checks.py": "aaf7004f6e7d5cd6c9c365f0bbd4abec0566e1ec9aed0a6aa4fd04096e058f9e"
+    }
+  },
+  "files": {
+    "trng9_capture.sv": "52a35e37d2c374735eb80febe6a157d08ec5a295699d6cbe48c5d177b386b848",
+    "test_trng9.sv": "d80ef1d72a2165928d39963f599374db29bc9de9cd840e9b4a3ea27537c78eb5",
+    "trng9_pingpong.c": "3210f8a7414bd8062d687651b95c34c89b2b384e12b64c5c056ff2d314d1d38f",
+    "run_checks.py": "aaf7004f6e7d5cd6c9c365f0bbd4abec0566e1ec9aed0a6aa4fd04096e058f9e",
+    "NOTE.md": "3bcd26ffb4fc5584f1f5071ff0b8d7cb9426e5adb10799bf2bf3ae2f77a07675",
+    "jira_snapshot.json": "1e4fbe582018c1851390df0371625f0a813ae1b4841d4bb380a8a99e2a93cae3",
+    "offline_results.json": "d5c2bfc01ad0ce83764c4fb1de1c5958462866ca2b74fc13701ca1690d75379e",
+    "logs/arm_api_compile.txt": "59f37bd269cc35e50b7193093f53d57ddd58a76cb7d5cbda5bb9febcae25f481",
+    "logs/host_build.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/host_tests.txt": "97cbbfd1925cd921b81e82fbcc6f17f58b8ad09339bf2ed290c8535958bd039a",
+    "logs/rtl_tests.txt": "f64d3f4dfff947f4e3a826ccd7333f7ef39af861888b8d9175b8ed5ea30483da",
+    "logs/trng9_sg_api_check.o": "ebe185f1822e49204c51c1048c2c06789e9199c959d28fa29d90b777e9d02f4a",
+    "logs/xelab.txt": "5d8d12d59d9d57990b115d40059e6d52250c7bb8d0da4277c7c0c355c22052db",
+    "logs/xvhdl.txt": "528636d75e17664dc41dfd7b741933d1090fe465db313cde4617968ede5e4b3b",
+    "logs/xvlog.txt": "7ca80f29068471bf517c863c95976716a7e7caf00e70519a8de0d0c73a6ba502",
+    "vendor/neoTRNG.vhd": "2486e22ce779d50cad1ccabc2e889301cee0e485ace4aea9964356ff20dbf591",
+    "vendor/LICENSE": "23456219bee22b7099b4b842abc375b3e6629063217faa667c2417ba7e9bb359",
+    "vendor/UPSTREAM.json": "b21984e1192285321c9e5ffedce692520299d1d2b5a624b6c804857d5824632b"
+  }
+}

@@ -1,0 +1,45 @@
+
+****** Vivado v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source {D:\XilinxProjects\project_3\scripts\capture_hop_auto.tcl} -notrace
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2020.2
+  ****** Build date   : Nov 04 2020-04:02:56
+    **** Build number : 2020.2.1604437376
+      ** Copyright 2017-2020 Xilinx, Inc. All Rights Reserved.
+
+
+
+connect_hw_server: Time (s): cpu = 00:00:00 ; elapsed = 00:00:07 . Memory (MB): peak = 1113.406 ; gain = 0.000
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210203B7068FA
+INFO: [Labtools 27-2302] Device xc7z020 (JTAG device index = 1) is programmed with a design that has 5 ILA core(s).
+refresh_hw_device: Time (s): cpu = 00:00:03 ; elapsed = 00:00:05 . Memory (MB): peak = 2164.797 ; gain = 1051.391
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_2' trigger was armed at 2026-Nov-25 23:39:17
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Nov-25 23:39:17
+HOP_ILAS_ARMED: now press G in diagnostic UART. Wait for both ILA buffers to fill; then export_hop_ila.tcl.
+HOP_AUTO_ARMED
+wait_on_hw_ila: Time (s): cpu = 00:00:00 ; elapsed = 00:00:12 . Memory (MB): peak = 2166.398 ; gain = 0.039
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_2' triggered at 2026-Nov-25 23:39:29
+write_hw_ila_data: Time (s): cpu = 00:00:00 ; elapsed = 00:00:09 . Memory (MB): peak = 2166.711 ; gain = 0.312
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Nov-25 23:39:29
+HOP_CAPTURE_EXPORTED: D:/XilinxProjects/project_3/build/security/hop_captures/20261125_233917_2010193368
+HOP_AUTO_HOPS_EXPORTED
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_4' trigger was armed at 2026-Nov-25 23:39:40
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_4' triggered at 2026-Nov-25 23:39:40
+DDS_CAPTURE_EXPORTED: D:/XilinxProjects/project_3/build/security/hop_captures/dds_20261125_233940_2032802295/dds.csv
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_4' trigger was armed at 2026-Nov-25 23:39:40
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_4' triggered at 2026-Nov-25 23:39:40
+DDS_CAPTURE_EXPORTED: D:/XilinxProjects/project_3/build/security/hop_captures/dds_20261125_233940_2032865326/dds.csv
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_4' trigger was armed at 2026-Nov-25 23:39:40
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_4' triggered at 2026-Nov-25 23:39:40
+DDS_CAPTURE_EXPORTED: D:/XilinxProjects/project_3/build/security/hop_captures/dds_20261125_233940_2032933246/dds.csv
+HOP_AUTO_COMPLETE
+INFO: [Common 17-206] Exiting Vivado at Wed Nov 25 23:39:41 2026...

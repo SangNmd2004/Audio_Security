@@ -1,0 +1,61 @@
+{
+  "status": "BOARD_OPERATIONAL_KEM_REKEY_HOP_CAPTURE_PASS",
+  "public_fixture": false,
+  "secret_keys_exported": false,
+  "scope": "Operational KEM/rekey+observed metadata/CDC/FTW; 10.24s window extends past DMA",
+  "metadata": {
+    "actual_slots_checked": 1024,
+    "epochs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "targets": [
+      65,
+      81,
+      97
+    ],
+    "metadata_source": "ILA physical probe2, epoch32||slot32"
+  },
+  "transport": {
+    "status": "OBSERVED_INDEX_CDC_FTW_PASS",
+    "events": 1024,
+    "channels_seen": 64,
+    "source_period_cycles": 200000,
+    "max_relative_cdc_skew_cycles": 0,
+    "secret_PRF_recomputed": false,
+    "scope": "Clock ratio20/200MHz; no absolute CDC latency claim"
+  },
+  "rekeys": [
+    [
+      2,
+      65,
+      65,
+      3,
+      3,
+      157919
+    ],
+    [
+      3,
+      81,
+      81,
+      3,
+      3,
+      156634
+    ],
+    [
+      4,
+      97,
+      97,
+      3,
+      3,
+      161035
+    ]
+  ],
+  "KEM_calls": 1,
+  "stream_quiet_before_restore": true,
+  "restore_return_code": 0,
+  "restore_receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261125_234358_acad65da\\result.json",
+  "baseline_restored": true
+}

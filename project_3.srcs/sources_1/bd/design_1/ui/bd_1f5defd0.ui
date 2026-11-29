@@ -1,50 +1,146 @@
 {
    "ActiveEmotionalView":"Default View",
-   "Default View_ScaleFactor":"0.947791",
-   "Default View_TopLeft":"751,204",
+   "Default View_ScaleFactor":"0.342945",
+   "Default View_TopLeft":"-140,-248",
    "ExpandedHierarchyInLayout":"",
    "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
 #  -string -flagsOSRD
-preplace port DDR -pg 1 -lvl 9 -x 2830 -y 50 -defaultsOSRD
-preplace port FIXED_IO -pg 1 -lvl 9 -x 2830 -y 80 -defaultsOSRD
-preplace inst processing_system7_0 -pg 1 -lvl 2 -x 620 -y 140 -defaultsOSRD
-preplace inst axi_dma_0 -pg 1 -lvl 5 -x 1730 -y 490 -defaultsOSRD
-preplace inst xlconcat_0 -pg 1 -lvl 1 -x 270 -y 350 -defaultsOSRD
-preplace inst ps7_0_axi_periph -pg 1 -lvl 3 -x 1020 -y 480 -defaultsOSRD
-preplace inst rst_ps7_0_50M -pg 1 -lvl 2 -x 620 -y 400 -defaultsOSRD
-preplace inst aes_ip_stream_wrapper_0 -pg 1 -lvl 7 -x 2450 -y 800 -defaultsOSRD
-preplace inst axi_mem_intercon -pg 1 -lvl 6 -x 2140 -y 330 -defaultsOSRD
-preplace inst aes_decrypt_stream_w_0 -pg 1 -lvl 8 -x 2700 -y 720 -defaultsOSRD
-preplace inst ADPCMDeco_ip_0 -pg 1 -lvl 4 -x 1390 -y 490 -defaultsOSRD
-preplace inst ADPCMEnco_ip_0 -pg 1 -lvl 6 -x 2140 -y 600 -defaultsOSRD
-preplace netloc axi_dma_0_s2mm_introut 1 0 6 10 280 NJ 280 NJ 280 NJ 280 NJ 280 1890
-preplace netloc axi_dma_0_mm2s_introut 1 0 6 0 -10 NJ -10 NJ -10 NJ -10 NJ -10 1900
-preplace netloc xlconcat_0_dout 1 1 1 360 180n
-preplace netloc processing_system7_0_FCLK_CLK0 1 1 7 370 290 850 680 1190 600 1570 630 1930 720 2320 690 2570J
-preplace netloc processing_system7_0_FCLK_RESET0_N 1 1 2 380 300 840
-preplace netloc rst_ps7_0_50M_peripheral_aresetn 1 2 6 840 690 1210 630 1560 640 1940 730 2330 700 2560J
-preplace netloc aes_decrypt_stream_w_0_m_axis 1 3 6 1220 610 NJ 610 1920J 490 NJ 490 NJ 490 2810
-preplace netloc ps7_0_axi_periph_M00_AXI 1 3 1 N 440
-preplace netloc ps7_0_axi_periph_M04_AXI 1 3 2 1160 380 1560J
-preplace netloc axi_dma_0_M_AXIS_MM2S 1 5 1 1910 470n
-preplace netloc processing_system7_0_FIXED_IO 1 2 7 NJ 80 NJ 80 NJ 80 NJ 80 NJ 80 NJ 80 NJ
-preplace netloc ps7_0_axi_periph_M02_AXI 1 3 5 1180 710 NJ 710 NJ 710 NJ 710 NJ
-preplace netloc ps7_0_axi_periph_M03_AXI 1 3 4 1170 700 NJ 700 1900J 790 NJ
-preplace netloc ps7_0_axi_periph_M01_AXI 1 3 3 1200J 620 NJ 620 1950
-preplace netloc processing_system7_0_DDR 1 2 7 860J 50 NJ 50 NJ 50 NJ 50 NJ 50 NJ 50 NJ
-preplace netloc ADPCMEnco_ip_0_AXI4_Stream_Master 1 6 1 2310 600n
-preplace netloc aes_ip_stream_wrapper_0_m_axis 1 7 1 2580 690n
-preplace netloc ADPCMDeco_ip_0_AXI4_Stream_Master 1 4 1 1560 460n
-preplace netloc processing_system7_0_M_AXI_GP0 1 2 1 860 120n
-preplace netloc axi_dma_0_M_AXI_S2MM 1 5 1 1920 260n
-preplace netloc axi_mem_intercon_M00_AXI 1 1 6 360 0 NJ 0 NJ 0 NJ 0 NJ 0 2310
-preplace netloc axi_dma_0_M_AXI_MM2S 1 5 1 1910 240n
-levelinfo -pg 1 -20 270 620 1020 1390 1730 2140 2450 2700 2830
-pagesize -pg 1 -db -bbox -sgen -20 -20 2940 910
+preplace port DDR -pg 1 -lvl 12 -x 4250 -y 890 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 12 -x 4250 -y 920 -defaultsOSRD
+preplace port DAC_SDI -pg 1 -lvl 12 -x 4250 -y 680 -defaultsOSRD
+preplace port DAC_SDO -pg 1 -lvl 0 -x 0 -y 140 -defaultsOSRD
+preplace port DAC_SCK -pg 1 -lvl 12 -x 4250 -y 710 -defaultsOSRD
+preplace port SPI0_SCLK_O_0 -pg 1 -lvl 12 -x 4250 -y 950 -defaultsOSRD
+preplace port SPI0_MOSI_O_0 -pg 1 -lvl 12 -x 4250 -y 980 -defaultsOSRD
+preplace port SPI0_MISO_I_0 -pg 1 -lvl 0 -x 0 -y 1310 -defaultsOSRD
+preplace port SPI0_SS_O_0 -pg 1 -lvl 12 -x 4250 -y 1010 -defaultsOSRD
+preplace port SPI1_SCLK_O_0 -pg 1 -lvl 12 -x 4250 -y 1040 -defaultsOSRD
+preplace port SPI1_MOSI_O_0 -pg 1 -lvl 12 -x 4250 -y 1070 -defaultsOSRD
+preplace port SPI1_MISO_I_0 -pg 1 -lvl 0 -x 0 -y 1340 -defaultsOSRD
+preplace port SPI1_SS_O_0 -pg 1 -lvl 12 -x 4250 -y 1110 -defaultsOSRD
+preplace portBus DAC_DATA_P -pg 1 -lvl 12 -x 4250 -y 150 -defaultsOSRD
+preplace portBus DAC_DATA_N -pg 1 -lvl 12 -x 4250 -y 180 -defaultsOSRD
+preplace portBus DAC_CLK_P -pg 1 -lvl 12 -x 4250 -y 400 -defaultsOSRD
+preplace portBus DAC_CLK_N -pg 1 -lvl 12 -x 4250 -y 430 -defaultsOSRD
+preplace portBus DAC_SYNC_P -pg 1 -lvl 12 -x 4250 -y 1420 -defaultsOSRD
+preplace portBus DAC_SYNC_N -pg 1 -lvl 12 -x 4250 -y 1450 -defaultsOSRD
+preplace portBus DAC_ALIGN_P -pg 1 -lvl 12 -x 4250 -y 1530 -defaultsOSRD
+preplace portBus DAC_ALIGN_N -pg 1 -lvl 12 -x 4250 -y 1560 -defaultsOSRD
+preplace portBus DAC_CS -pg 1 -lvl 12 -x 4250 -y 740 -defaultsOSRD
+preplace portBus DAC_DATACLK_P -pg 1 -lvl 12 -x 4250 -y 520 -defaultsOSRD
+preplace portBus DAC_DATACLK_N -pg 1 -lvl 12 -x 4250 -y 550 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 11 -x 3970 -y 1080 -defaultsOSRD
+preplace inst axi_dma_0 -pg 1 -lvl 9 -x 3240 -y 820 -defaultsOSRD
+preplace inst xlconcat_0 -pg 1 -lvl 8 -x 2800 -y 1040 -defaultsOSRD
+preplace inst ps7_0_axi_periph -pg 1 -lvl 2 -x 550 -y 810 -defaultsOSRD
+preplace inst rst_ps7_0_50M -pg 1 -lvl 1 -x 200 -y 710 -defaultsOSRD
+preplace inst axi_mem_intercon -pg 1 -lvl 10 -x 3590 -y 850 -defaultsOSRD
+preplace inst ADPCMDeco_ip_0 -pg 1 -lvl 7 -x 2330 -y 1040 -defaultsOSRD
+preplace inst ADPCMEnco_ip_0 -pg 1 -lvl 3 -x 980 -y 820 -defaultsOSRD
+preplace inst axis_broadcaster_0 -pg 1 -lvl 5 -x 1650 -y 870 -defaultsOSRD
+preplace inst fir_compiler_0 -pg 1 -lvl 7 -x 2330 -y 620 -defaultsOSRD
+preplace inst dds_compiler_0 -pg 1 -lvl 8 -x 2800 -y 240 -defaultsOSRD
+preplace inst mult_gen_0 -pg 1 -lvl 9 -x 3240 -y 80 -defaultsOSRD
+preplace inst xlconstant_1 -pg 1 -lvl 7 -x 2330 -y 250 -defaultsOSRD
+preplace inst cic_compiler_0 -pg 1 -lvl 9 -x 3240 -y 360 -defaultsOSRD
+preplace inst xlslice_0 -pg 1 -lvl 10 -x 3590 -y 80 -defaultsOSRD
+preplace inst selectio_wiz_0 -pg 1 -lvl 11 -x 3970 -y 160 -defaultsOSRD
+preplace inst GND -pg 1 -lvl 10 -x 3590 -y 180 -defaultsOSRD
+preplace inst util_ds_buf_0 -pg 1 -lvl 10 -x 3590 -y 410 -defaultsOSRD
+preplace inst util_ds_buf_1 -pg 1 -lvl 11 -x 3970 -y 410 -defaultsOSRD
+preplace inst util_ds_buf_2 -pg 1 -lvl 11 -x 3970 -y 1550 -defaultsOSRD
+preplace inst util_ds_buf_3 -pg 1 -lvl 11 -x 3970 -y 1430 -defaultsOSRD
+preplace inst GND1 -pg 1 -lvl 10 -x 3590 -y 1430 -defaultsOSRD
+preplace inst GND2 -pg 1 -lvl 10 -x 3590 -y 1550 -defaultsOSRD
+preplace inst axi_quad_spi_0 -pg 1 -lvl 11 -x 3970 -y 710 -defaultsOSRD
+preplace inst util_ds_buf_4 -pg 1 -lvl 11 -x 3970 -y 530 -defaultsOSRD
+preplace inst util_ds_buf_5 -pg 1 -lvl 10 -x 3590 -y 530 -defaultsOSRD
+preplace inst fir_compiler_1 -pg 1 -lvl 8 -x 2800 -y 860 -defaultsOSRD
+preplace inst axis_data_fifo_0 -pg 1 -lvl 8 -x 2800 -y 400 -defaultsOSRD
+preplace inst proc_sys_reset_0 -pg 1 -lvl 1 -x 200 -y 910 -defaultsOSRD
+preplace inst xlslice_1 -pg 1 -lvl 8 -x 2800 -y 60 -defaultsOSRD
+preplace inst system_ila_0 -pg 1 -lvl 8 -x 2800 -y 580 -defaultsOSRD
+preplace inst system_ila_1 -pg 1 -lvl 9 -x 3240 -y 520 -defaultsOSRD
+preplace inst system_ila_2 -pg 1 -lvl 11 -x 3970 -y 290 -defaultsOSRD
+preplace inst aes_ccm_stream_wrapp_0 -pg 1 -lvl 4 -x 1320 -y 870 -defaultsOSRD
+preplace inst loopback_rx_wrapper_0 -pg 1 -lvl 6 -x 2000 -y 890 -defaultsOSRD
+preplace inst bpsk_mapper_0 -pg 1 -lvl 6 -x 2000 -y 610 -defaultsOSRD
+preplace inst prf_hopper_top_0 -pg 1 -lvl 3 -x 980 -y 570 -defaultsOSRD
+preplace netloc axi_dma_0_s2mm_introut 1 7 3 2590 970 NJ 970 3420
+preplace netloc axi_dma_0_mm2s_introut 1 7 3 2580 960 NJ 960 3430
+preplace netloc xlconcat_0_dout 1 8 3 3040 1120 NJ 1120 NJ
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 12 20 1360 NJ 1360 NJ 1360 NJ 1360 NJ 1360 NJ 1360 NJ 1360 NJ 1360 NJ 1360 NJ 1360 NJ 1360 4180
+preplace netloc rst_ps7_0_50M_peripheral_aresetn 1 1 10 400 1050 750 950 1170 780 1490 950 1850 980 2160 930 2540 930 3060 950 3450 700 3730
+preplace netloc dds_compiler_0_m_axis_data_tdata 1 8 1 3070 80n
+preplace netloc xlconstant_1_dout 1 7 1 NJ 250
+preplace netloc mult_gen_0_P 1 9 1 N 80
+preplace netloc xlslice_0_Dout 1 10 1 3760 80n
+preplace netloc GND_dout 1 10 1 NJ 180
+preplace netloc selectio_wiz_0_data_out_to_pins_p 1 11 1 NJ 150
+preplace netloc selectio_wiz_0_data_out_to_pins_n 1 11 1 4180J 170n
+preplace netloc util_ds_buf_0_BUFG_O 1 10 1 NJ 410
+preplace netloc util_ds_buf_1_OBUF_DS_P 1 11 1 NJ 400
+preplace netloc util_ds_buf_1_OBUF_DS_N 1 11 1 4180J 420n
+preplace netloc GND1_dout 1 10 1 NJ 1430
+preplace netloc GND2_dout 1 10 1 NJ 1550
+preplace netloc util_ds_buf_3_OBUF_DS_P 1 11 1 NJ 1420
+preplace netloc util_ds_buf_3_OBUF_DS_N 1 11 1 4210J 1440n
+preplace netloc util_ds_buf_2_OBUF_DS_P 1 11 1 4200J 1530n
+preplace netloc util_ds_buf_2_OBUF_DS_N 1 11 1 NJ 1560
+preplace netloc axi_quad_spi_0_io0_o 1 11 1 NJ 680
+preplace netloc io1_i_0_1 1 0 12 NJ 140 NJ 140 NJ 140 NJ 140 NJ 140 NJ 140 NJ 140 NJ 140 3040J 600 NJ 600 NJ 600 4180
+preplace netloc axi_quad_spi_0_sck_o 1 11 1 4180J 710n
+preplace netloc axi_quad_spi_0_ss_o 1 11 1 NJ 740
+preplace netloc util_ds_buf_5_BUFG_O 1 10 1 NJ 530
+preplace netloc util_ds_buf_4_OBUF_DS_P 1 11 1 NJ 520
+preplace netloc util_ds_buf_4_OBUF_DS_N 1 11 1 4180J 540n
+preplace netloc processing_system7_0_FCLK_CLK1 1 0 12 30 810 380 530 760 450 NJ 450 NJ 450 NJ 450 NJ 450 2500 120 3060 440 3440 350 3750 820 4220
+preplace netloc proc_sys_reset_0_peripheral_aresetn 1 1 2 370 550 NJ
+preplace netloc processing_system7_0_SPI0_SCLK_O 1 11 1 NJ 950
+preplace netloc processing_system7_0_SPI0_MOSI_O 1 11 1 4230J 970n
+preplace netloc SPI0_MISO_I_0_1 1 0 12 NJ 1310 NJ 1310 NJ 1310 NJ 1310 NJ 1310 NJ 1310 NJ 1310 NJ 1310 NJ 1310 NJ 1310 3750J 1330 4210
+preplace netloc processing_system7_0_SPI0_SS_O 1 11 1 NJ 1010
+preplace netloc processing_system7_0_SPI1_SCLK_O 1 11 1 4230J 1040n
+preplace netloc processing_system7_0_SPI1_MOSI_O 1 11 1 NJ 1070
+preplace netloc SPI1_MISO_I_0_1 1 0 12 NJ 1340 NJ 1340 NJ 1340 NJ 1340 NJ 1340 NJ 1340 NJ 1340 NJ 1340 NJ 1340 NJ 1340 NJ 1340 4200
+preplace netloc processing_system7_0_SPI1_SS_O 1 11 1 NJ 1110
+preplace netloc prf_hopper_top_0_center_bw 1 3 6 NJ 530 NJ 530 1820J 520 NJ 520 2510 150 3030
+preplace netloc aes_ccm_stream_wrapp_0_hop_index 1 2 3 770 960 NJ 960 1480
+preplace netloc aes_ccm_stream_wrapp_0_hop_valid 1 2 3 780 980 NJ 980 1470
+preplace netloc cic_compiler_0_m_axis_data_tdata 1 7 3 2510 130 3050J 430 3420
+preplace netloc xlslice_1_Dout 1 8 1 3030J 60n
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 12 20 610 390 570 760 940 1150 770 1500 770 1840 720 2150 720 2560 790 3030 940 3440 690 3740 830 4180
+preplace netloc ps7_0_axi_periph_M02_AXI 1 2 4 710 970 NJ 970 NJ 970 1860J
+preplace netloc processing_system7_0_DDR 1 11 1 NJ 890
+preplace netloc loopback_rx_wrapper_0_m_axis 1 6 1 2140 890n
+preplace netloc ps7_0_axi_periph_M01_AXI 1 2 1 N 770
+preplace netloc ADPCMEnco_ip_0_AXI4_Stream_Master 1 3 1 1160 820n
+preplace netloc processing_system7_0_M_AXI_GP0 1 1 11 410 1350 NJ 1350 NJ 1350 NJ 1350 NJ 1350 NJ 1350 NJ 1350 NJ 1350 NJ 1350 NJ 1350 4190
+preplace netloc processing_system7_0_FIXED_IO 1 11 1 4230J 910n
+preplace netloc ps7_0_axi_periph_M03_AXI 1 2 2 730 930 1160J
+preplace netloc ps7_0_axi_periph_M04_AXI 1 2 7 740 700 NJ 700 NJ 700 NJ 700 NJ 700 2510J 710 3050J
+preplace netloc bpsk_mapper_0_m_axis 1 6 2 2140 550 N
+preplace netloc ADPCMDeco_ip_0_AXI4_Stream_Master 1 7 1 2570 850n
+preplace netloc ps7_0_axi_periph_M05_AXI 1 2 1 690 510n
+preplace netloc axi_mem_intercon_M00_AXI 1 10 1 3730 850n
+preplace netloc fir_compiler_1_M_AXIS_DATA 1 8 1 3060 790n
+preplace netloc axi_dma_0_M_AXI_MM2S 1 9 1 N 760
+preplace netloc axi_dma_0_M_AXI_S2MM 1 9 1 N 780
+preplace netloc ps7_0_axi_periph_M00_AXI 1 2 5 720 990 NJ 990 NJ 990 NJ 990 NJ
+preplace netloc axis_data_fifo_0_M_AXIS 1 8 1 3020 350n
+preplace netloc axi_dma_0_M_AXIS_MM2S 1 2 8 790 710 NJ 710 NJ 710 NJ 710 NJ 710 2550 700 NJ 700 3420
+preplace netloc axis_broadcaster_0_M00_AXIS 1 5 1 N 860
+preplace netloc ps7_0_axi_periph_M06_AXI 1 2 9 700 690 NJ 690 NJ 690 NJ 690 NJ 690 NJ 690 NJ 690 3420J 680 NJ
+preplace netloc axis_broadcaster_0_M01_AXIS 1 5 3 1830 530 NJ 530 2530
+preplace netloc aes_ccm_stream_wrapp_0_m_axis 1 4 1 N 850
+preplace netloc fir_compiler_0_M_AXIS_DATA 1 7 1 2520 370n
+levelinfo -pg 1 0 200 550 980 1320 1650 2000 2330 2800 3240 3590 3970 4250
+pagesize -pg 1 -db -bbox -sgen -150 0 4440 1620
 "
 }
 {
-   "da_axi4_cnt":"7",
-   "da_clkrst_cnt":"2",
+   "da_axi4_cnt":"9",
+   "da_board_cnt":"1",
+   "da_clkrst_cnt":"10",
    "da_ps7_cnt":"1"
 }

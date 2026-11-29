@@ -1,6 +1,15 @@
 # Sinh chuỗi nhảy tần: PRF, CDC và DDS
 
-Cập nhật: 2026-10-16. Board PASS mode1/4/7: PRF, CDC, FTW và DDS; STA/RF chưa xác nhận.
+## Bổ sung trực tiếp V3 — 25/11/2026
+- TX `rtl/aes_ccm_stream_wrapper_v3.v` thêm output32 `hop_epoch_observed`, `hop_slot_observed`; chốt cùng `hop_index/hop_valid`, reset/CLEAR đưa về0; không xuất khóa.
+- Sau refresh thủ công,dùng `scripts/check_hop_v3_current.tcl`:chỉ đọc clock/reset,metadata/probe,SG/DDS và kết nối đầu vào/AXI.Script tích hợp cũ còn guard handle hết hiệu lực;không dùng để kiểm tra lại.
+- Observer chốt `src_metadata[63:0]` cùng `src_record/src_event` từ `src_epoch/src_slot`; giữ theo record cả khi TX CLEAR sau hop; không phản hồi về đường xử lý.
+- `python tests/test_hop_v3_observed.py` kiểm AES độc lập, reset/abort và ghép đúng event ILA.
+- Bit046b2e… đã PASS capture thực:fixture công khai so PRF độc lập và phiên KEM thật so metadata/CDC/FTW,mỗi lượt1024 event/64 kênh (`../../reports/hop_capture_20261125_233119/REPORT.md`).
+  Rekey3 lần đúng slot,MAC0,baseline phục hồi PASS;capture có phần sau DMA.Timestamp hai miền không có chung gốc,không suy độ trễ tuyệt đối từ variation0.
+- Các mô tả wire/mode V2 bên dưới là lịch sử; V3 dùng đặc tả `rekey-v3.md`.
+
+19/11: SG observer đã sửa clock Debug Hub100MHz,setup/hold/pulse+0,048/+0,012/+1,100ns,DRC/bit PASS trên các đường ràng buộc;chưa capture board;reports/timing_diagnosis_20261119/observer_result.json. Các mục V2 dưới giữ lịch sử.
 
 ## Phạm vi và file sở hữu
 - `project_3.srcs/sources_1/new/aes_ccm_stream_wrapper.v`: khóa PRF, bộ đếm slot và thời gian hop.
@@ -95,20 +104,11 @@ Backend `scripts/capture_hop_auto.tcl` chỉ dành cho launcher Python, không n
 Checker nhận alias probe0_1/probe1_1; 24 ca DDS PASS, ngưỡng waveform giữ nguyên.
 
 ## Lịch sử timing sau thêm ILA (TASK-011)
-Ảnh báo routing 4.015/5.153 ns, fanout tới 529. Giữ clock 20/200 MHz.
-Source `scripts/configure_hop_timing.tcl` trong project SD PASS để in path và bật
-AggressiveFanoutOpt trước route / AggressiveExplore sau route; script không chạy implementation.
-Người dùng tự reset/launch impl_1, jobs=1; kiểm tra setup, hold và coverage constraint sau chạy.
-Vivado 2020.2 dùng `launch_runs impl_1 -to_step {phys_opt_design (Post-Route)} -jobs 1`.
-Tên step có khoảng trắng, cần ngoặc nhọn; `POST_ROUTE_PHYS_OPT_DESIGN` chỉ là tên thuộc tính cấu hình.
-Nếu chưa đạt, cần endpoint/hierarchy cụ thể trước khi đổi ILA hoặc pipeline.
+Giữ clock20/200MHz; `scripts/configure_hop_timing.tcl` chuẩn bị tối ưu,không chạy implementation.
+Build jobs=1;kiểm setup/hold/coverage. Các số routing4.015/5.153ns,fanout529 là lịch sử V2.
 
-## Khoảng cách với AGENTS.md mới
-- Epoch hiện tại 1-bit: `current_epoch` và bit cuối header; chưa đạt yêu cầu >=32-bit.
-- Commit khóa chờ `state==IDLE && !hop_busy`, rồi reset bộ đếm slot/timer;
-  chưa có cơ chế chốt tại một chỉ số slot đã thỏa thuận giữa hai đầu.
-- Cần task giao thức riêng để đổi đồng bộ TX/RX, firmware, regmap và mô hình kiểm thử.
-  Không thay giao thức trong đợt rà soát này.
+## Khoảng cách lịch sử V2
+V2 dùng epoch1-bit và commit tại idle;V3 đã có epoch32/rekey theo slot, xem `rekey-v3.md`.
 
 ## UART chẩn đoán (2026-10-16)
 - Lỗi cũ: ELF dùng DCC vì BSP export chọn 0xF8800000; rebuild không đổi console.

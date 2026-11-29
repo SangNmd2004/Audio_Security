@@ -1,0 +1,19 @@
+{
+  "offline_status": "PASS",
+  "physical_capture": "NOT_RUN",
+  "physical_DMA": "NOT_RUN",
+  "synthetic_test_bits": 1000000,
+  "RO_counts_tested": [
+    1,
+    4,
+    8
+  ],
+  "ARM_SG_API_compile": "ARM_API_COMPILE_PASS: object only, legacy BSP API; not a linked firmware/new BSP",
+  "dependency_sha256": "2486e22ce779d50cad1ccabc2e889301cee0e485ace4aea9964356ff20dbf591",
+  "source_sha256": {
+    "trng9_capture.sv": "52a35e37d2c374735eb80febe6a157d08ec5a295699d6cbe48c5d177b386b848",
+    "test_trng9.sv": "d80ef1d72a2165928d39963f599374db29bc9de9cd840e9b4a3ea27537c78eb5",
+    "trng9_pingpong.c": "3210f8a7414bd8062d687651b95c34c89b2b384e12b64c5c056ff2d314d1d38f",
+    "run_checks.py": "aaf7004f6e7d5cd6c9c365f0bbd4abec0566e1ec9aed0a6aa4fd04096e058f9e"
+  }
+}

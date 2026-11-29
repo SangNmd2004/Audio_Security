@@ -1,0 +1,9 @@
+Programming; waiting for UART...
+Running streaming T
+Receipt: D:\XilinxProjects\project_3\build\security\rekey_v3_board_runs\hardened_20261119_091451_78039a92\result.json
+Traceback (most recent call last):
+  File "D:\XilinxProjects\project_3\scripts\run_streaming_hardened.py", line 132, in <module>
+    main()
+  File "D:\XilinxProjects\project_3\scripts\run_streaming_hardened.py", line 101, in main
+    raise ValueError('Firmware stream failure: '+json.dumps(failure_details(text)))
+ValueError: Firmware stream failure: {"fail_phase": 1, "auth_err": 0, "board_quiesced": true, "files_closed": true, "fatfs_mount_error": 3}

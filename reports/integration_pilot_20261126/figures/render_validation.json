@@ -1,0 +1,21 @@
+{
+  "figures": [
+    {
+      "file": "fig01_system.svg",
+      "nodes": 13,
+      "labels_fit": true
+    },
+    {
+      "file": "fig02_ccm_flow.svg",
+      "nodes": 12,
+      "labels_fit": true
+    },
+    {
+      "file": "fig03_rekey_flow.svg",
+      "nodes": 12,
+      "labels_fit": true
+    }
+  ],
+  "style": "monochrome vector, Times New Roman",
+  "board_access": false
+}

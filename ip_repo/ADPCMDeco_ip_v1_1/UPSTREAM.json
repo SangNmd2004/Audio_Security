@@ -1,0 +1,29 @@
+{
+  "source": "D:\\DownloadD\\New folder\\adpcm_de\\ipcore\\ADPCMDeco_ip_v1_0",
+  "generated_by": "MATLAB HDL Coder 25.1",
+  "original_file_sha256": {
+    "hdl/ADPCMDeco_ip.vhd": "110f54a2852c1db3c5cec11a490dc9f79f56b5b84047508a41e1dda984e0684a",
+    "hdl/ADPCMDeco_ip_addr_decoder.vhd": "e074ecf961020917f5dc51af7cc8939a824b84008c8a90f1505a4d9ea771550a",
+    "hdl/ADPCMDeco_ip_axi4_stream_master.vhd": "cde18d222aca20f66e79004217ce20b87ea3cd38da6f8df63346178d20dac6bc",
+    "hdl/ADPCMDeco_ip_axi4_stream_slave.vhd": "8bbd035f7d4ff4d01d2c39323f41b4e3d30afee2318a2d572a268de6769746c9",
+    "hdl/ADPCMDeco_ip_axi_lite.vhd": "77304d3f66b840eb0777888832d6cbcaa5271285680e54779e8b3528fe2ea9df",
+    "hdl/ADPCMDeco_ip_axi_lite_module.vhd": "9110c5c79e3fa0dc7a0c1ab1ef396f09eb3a39c319def46c927b5517c221e8d8",
+    "hdl/ADPCMDeco_ip_dut.vhd": "ba6f71133e65da862a9e4c1d784e0d8a3a90e32a47f9511aa447a01d0f6787f2",
+    "hdl/ADPCMDeco_ip_fifo_data.vhd": "0491fe7bd4c67867cc7da67e4cbf129569f94a2f8de59b25928887be7926e9ff",
+    "hdl/ADPCMDeco_ip_fifo_data_OUT.vhd": "48b76f4a8eef3d1afac5ef9fb1096db1e2e4c583c7986ffeabb9a6dd3746488c",
+    "hdl/ADPCMDeco_ip_fifo_TLAST_OUT.vhd": "0689a5f64c88d04197e321bf819607e75751685d7c124c0d4b0a5412f74abcd3",
+    "hdl/ADPCMDeco_ip_pkg.vhd": "88fbfbdad27765b00b45ef48073d29318b09166726e8a3b06637653e221b9718",
+    "hdl/ADPCMDeco_ip_reset_sync.vhd": "7327cf3c923681063af0d0c732fb61499ce06b57ff19574f520da2bc2eb516fe",
+    "hdl/ADPCMDeco_ip_SimpleDualPortRAM_generic.vhd": "cca384bc6970c93bafea768e64f50c902461c880ae745df2918213d4ce64ffe1",
+    "hdl/ADPCMDeco_ip_SimpleDualPortRAM_singlebit.vhd": "b544c00b0522a00009d20ae04126fbddb667d4938008440337235578cbdc1670",
+    "hdl/ADPCMDeco_ip_src_ADPCM_Decoder.vhd": "d7d5e773b285afd46b28d920952070bda8f1db85d9b8ba1db9014e52ad6a38c0",
+    "hdl/ADPCMDeco_ip_src_Step_Size_Adaptor1.vhd": "bd9c9b9c000c57de52a39c123fd1140b826a55e2408bcd679f3577f3b97e7206",
+    "xgui/ADPCMDeco_ip_v1_0.tcl": "e0725b60cdc4cd625ee059e557ee3f5569fcd085edf601849e69e4d438080d96",
+    "include/ADPCMDeco_ip_addr.h": "6525e66e843ae8be29e3feab18d2d366444e79fc2928488e84b5af0dd18a759b",
+    "doc/doc_arch_axi4_lite_stream.jpg": "68661509d4c26c21c85695c9521c58838ffe836b6844b0a982327d4304b4fc43",
+    "doc/doc_arch_axi4_Pipeline_Register.jpg": "533d9a2c8c644b286388cfb212b2a3d186321d0a16e0941faab7985a262c3856",
+    "doc/dspdltmd_ip_core_report.html": "4afa23e74d28cf8e25bf675a55bb8263c2c17a686a08736ad11d78928295932b",
+    "doc/free_running.jpg": "1ee9a00485ad046f6a79810267d50f7a2545c99c4103b1fc5ec6c85845938f55"
+  },
+  "change": "DUT output valid follows accepted input; unchanged predictor arithmetic"
+}

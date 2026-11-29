@@ -1,0 +1,21 @@
+{
+  "source": "C:\\Users\\Admin\\.codex\\attachments\\3e149fa9-fca2-4069-98f5-0086ca4fd60f\\Pasted text.txt",
+  "source_sha256": "42a31c8a335a3a3cd00099cf4cf3dc4ee6ea3034dbff8ae3bb892f83fbb8f01c",
+  "failed_lines": [
+    "HV_FAIL hop_ila_src CONFIG.C_PROBE0_WIDTH=1 expected=128",
+    "HV_FAIL /aes_ccm_stream_wrapp_0/m_axis_tready required input net",
+    "HV_FAIL /aes_ccm_stream_wrapp_0/s_axi_lite_araddr required input net",
+    "HV_FAIL /aes_ccm_stream_wrapp_0/s_axi_lite_arvalid required input net",
+    "HV_FAIL /aes_ccm_stream_wrapp_0/s_axi_lite_awaddr required input net",
+    "HV_FAIL /aes_ccm_stream_wrapp_0/s_axi_lite_awvalid required input net",
+    "HV_FAIL /aes_ccm_stream_wrapp_0/s_axi_lite_bready required input net",
+    "HV_FAIL /aes_ccm_stream_wrapp_0/s_axi_lite_rready required input net",
+    "HV_FAIL /aes_ccm_stream_wrapp_0/s_axi_lite_wdata required input net",
+    "HV_FAIL /aes_ccm_stream_wrapp_0/s_axi_lite_wstrb required input net",
+    "HV_FAIL /aes_ccm_stream_wrapp_0/s_axi_lite_wvalid required input net",
+    "HV_FAIL /aes_ccm_stream_wrapp_0/s_axis_tdata required input net",
+    "HV_FAIL /aes_ccm_stream_wrapp_0/s_axis_tvalid required input net"
+  ],
+  "real_configuration_issue": "source ILA probe0 width1 rather than128",
+  "checker_issue": "Bundled interface members were checked for scalar nets"
+}

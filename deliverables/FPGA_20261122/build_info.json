@@ -1,0 +1,61 @@
+{
+  "created": "2026-11-22T14:07:15.077604+07:00",
+  "method": "PS MMIO TRN1",
+  "TRNG_BASE": "0x40050000",
+  "ID": "54524e31",
+  "FCLK0_MHz": 20,
+  "SAMPLE_DIV": 2000,
+  "nominal_sample_rate": 10000,
+  "RO_count": 8,
+  "RO_count_evidence": "existing RTL source profile; not a runtime readback",
+  "SIM_MODE": 0,
+  "inputs": [
+    {
+      "path": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_sg\\streaming_sg.xsa",
+      "sha256": "19bc56d4302eba1137cc4ecddce3bd42365b9bbbf5ae516b523a1fb8c3cc2479"
+    },
+    {
+      "path": "D:\\XilinxProjects\\project_3\\build\\security\\trng_week1\\board_probe\\vitis_workspace\\trng_probe_platform\\export\\trng_probe_platform\\hw\\streaming_sg.xsa",
+      "sha256": "19bc56d4302eba1137cc4ecddce3bd42365b9bbbf5ae516b523a1fb8c3cc2479"
+    },
+    {
+      "path": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_sg_deploy_v2\\rekey_v3.bit",
+      "sha256": "ac82777b79deb3852ef90ebe724f2e45f770c6f1f06703fc54c860e006e7259a"
+    },
+    {
+      "path": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_sg_deploy_v2\\ps7_init.tcl",
+      "sha256": "1887ec423b2be956ce4bfec8968d8fc5d368645e27731d58b8ef2d6824693f60"
+    },
+    {
+      "path": "D:\\XilinxProjects\\project_3\\build\\security\\trng_week1\\board_probe\\vitis_workspace\\trng_probe_platform\\export\\trng_probe_platform\\sw\\trng_probe_platform\\standalone_domain\\bspinclude\\include\\xparameters.h",
+      "sha256": "221a172b008a0c6b67cb83bb9ee0592c60531e0a26f570fad3dba560fda22470"
+    },
+    {
+      "path": "D:\\XilinxProjects\\project_3\\build\\security\\trng_week1\\board_probe\\vitis_workspace\\trng_probe_platform\\export\\trng_probe_platform\\sw\\trng_probe_platform\\standalone_domain\\bsplib\\lib\\libxil.a",
+      "sha256": "1945663c90847e9035b72a6a0d655ab707bffaf6f53bbc24bcdce96a2845fe2d"
+    },
+    {
+      "path": "D:\\XilinxProjects\\project_3\\deliverables\\FPGA_20261122\\capture_main.c",
+      "sha256": "1b975d459ca4973d67d93bd9a260d54dae29cdce2194ed84da9b7baeb34a0c1f"
+    },
+    {
+      "path": "D:\\XilinxProjects\\project_3\\build\\security\\trng_week1\\board_probe\\vitis_workspace\\trng_probe_board\\src\\lscript.ld",
+      "sha256": "f60b0d86e3e31a3f32d0797ec84b34f463c5428e99c316efa63fc99f2003f7cd"
+    },
+    {
+      "path": "D:\\XilinxProjects\\project_3\\build\\security\\trng_week1\\board_probe\\vitis_workspace\\trng_probe_board\\src\\Xilinx.spec",
+      "sha256": "f100af82b444989adf5aad4ad612b9ae3b4ddac007f5d9653f1abf254235b085"
+    },
+    {
+      "path": "D:\\XilinxProjects\\project_3\\deliverables\\FPGA_20261122\\capture.elf",
+      "sha256": "cdbaaa37aab4ae81651eeedc3cf9df62524fecf57a2bdf47faad5cc59e36edeb"
+    },
+    {
+      "path": "D:\\XilinxProjects\\project_3\\deliverables\\FPGA_20261122\\program.tcl",
+      "sha256": "c1931844a2e9e207324cbcbc00465ff3040dd00802e6d523d692df988ecdd5de"
+    }
+  ],
+  "bit": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_sg_deploy_v2\\rekey_v3.bit",
+  "ps_init": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_sg_deploy_v2\\ps7_init.tcl",
+  "elf": "D:\\XilinxProjects\\project_3\\deliverables\\FPGA_20261122\\capture.elf"
+}

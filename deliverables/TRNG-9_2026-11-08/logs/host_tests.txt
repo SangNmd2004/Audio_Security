@@ -1,0 +1,11 @@
+PINGPONG_CASE_PASS pattern_1Mbit_31_frames rc=0 valid=1 completed=31
+PINGPONG_CASE_PASS timeout rc=-5 valid=0 completed=0
+PINGPONG_CASE_PASS DMA_error rc=-4 valid=0 completed=0
+PINGPONG_CASE_PASS short_buffer rc=-7 valid=0 completed=1
+PINGPONG_CASE_PASS health_fault rc=-6 valid=0 completed=1
+PINGPONG_CASE_PASS submit_error rc=-2 valid=0 completed=0
+PINGPONG_CASE_PASS start_error rc=-3 valid=0 completed=0
+PINGPONG_CASE_PASS counter_mismatch rc=-9 valid=0 completed=31
+PINGPONG_CASE_PASS not_done rc=-9 valid=0 completed=31
+PINGPONG_CASE_PASS sink_error rc=-8 valid=0 completed=1
+TRNG9_HOST_PASS: mock buffers only; not physical DMA

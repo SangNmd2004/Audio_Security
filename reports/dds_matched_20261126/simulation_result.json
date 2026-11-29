@@ -1,0 +1,32 @@
+{
+  "status": "MATCHED_REAL_IP_SIM_PASS",
+  "board": false,
+  "samples": 599934,
+  "TW_covered": 1024,
+  "paper_bit_mismatches": 0,
+  "IP_phase_mismatches": 0,
+  "IP_phase_lag_tags": 1,
+  "IP_gain": 510.03297058942,
+  "IP_DC": 0.0021108203206522745,
+  "IP_fixed_phase_normalized_RMS": 0.0022590273959266546,
+  "tones": [
+    {
+      "TW": 53,
+      "nominal_Hz": 10351562.5,
+      "paper_SFDR_dBc": 76.64192331863437,
+      "matched_IP_SFDR_dBc": 75.53300416294478
+    },
+    {
+      "TW": 73,
+      "nominal_Hz": 14257812.5,
+      "paper_SFDR_dBc": 76.64192331863435,
+      "matched_IP_SFDR_dBc": 75.53300416294478
+    },
+    {
+      "TW": 151,
+      "nominal_Hz": 29492187.5,
+      "paper_SFDR_dBc": 76.64192331863434,
+      "matched_IP_SFDR_dBc": 75.53300416294474
+    }
+  ]
+}

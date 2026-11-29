@@ -1,0 +1,3 @@
+STATUS=FAILED
+ERROR=ERROR: [Common 17-39] 'open_bd_design' failed due to earlier errors.
+

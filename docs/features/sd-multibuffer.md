@@ -1,4 +1,4 @@
-# SD multi-buffer streaming: hiện trạng và kiểm chứng 48 kHz
+﻿# SD multi-buffer streaming: hiện trạng và kiểm chứng 48 kHz
 
 Cập nhật 2026-10-20. User chọn mục tiêu PCM16 mono/48 kHz theo thời gian thực.
 TASK-015 đã có board streaming PASS; các mục kiểm chứng pacing/DAC/soak bên dưới còn mở.
@@ -14,6 +14,7 @@ Không suy từ loopback số ra kết quả DAC/LO hoặc nguồn audio live.
 ## Luồng dữ liệu và quyền sở hữu
 `SD reader -> PCM conversion -> TX pool -> DMA/crypto -> RX pool -> PCM conversion -> SD TMP`
 - Một vòng đời crypto/codec/FIR liên tục cho toàn stream; không reset giữa các block.
+- Lưu đồ đã đối chiếu mã22/10: `../diagrams/06-streaming.md`; các GAP cleanup/sync/stall ở dưới.
 - TX: FREE -> READING -> READY -> DMA -> FREE, chỉ trả sau TX BD completion hợp lệ.
 - RX: FREE -> DMA -> VERIFIED -> WRITING -> FREE; DMA completion chưa trả buffer cho producer.
 - ISR chỉ ACK/latch lỗi/đánh thức worker; không FATFS, KDF, UART hoặc sửa ring trong ISR.
@@ -78,4 +79,28 @@ Không suy từ loopback số ra kết quả DAC/LO hoặc nguồn audio live.
    Gây lỗi MAC/DMA/SD/rekey có kiểm soát; không có WAV cuối, không reuse buffer còn DMA sở hữu.
 
 Độ trễ SD, luồng streaming multi-buffer (N=8) và đổi khóa in-flight (3 rekeys) đã PASS trên board (AR0023.WAV, CRC 8c2eec53, STREAMING_REKEY_BOARD_20261020.json).
+
+## GAP xác định khi rà soát22/10/2026
+- 18/11:failed snapshot MAC trước clear,chỉ finish/close/unlink sau sgx_close thành công;
+  reset fail giữ TMP/buffer cách ly,không báo cleaned;17 ca ARM path HOST gồm success/SD/guard PASS.
+- 18/11:writer_finish đã bắt lỗi sync/close/readback close và kiểm header trước rename;
+  tests/test_stream_file_faults.py kiểm8 ca C;18/11 baseline/rekey board PASS sau cắm lại thẻ.
+- ar_stream_reader_close trả status;worker hủy publish nếu đóng file input lỗi (18/11),
+  latch close_error để không báo files_closed=1 khi close trả lỗi.
+- Test orphan helper chỉ có trong harness; stall là bỏ vòng writer,không phải latency SD board.
+- 18/11:ceil((N+tail64)/4096),bơm block zero cuối ngay cả khi reader EOF;
+  35 ca EOF C PASS;final guard board PASS với fixture gốc;biên EOF board còn mở.
+- Handoff bản sửa18/11:../results/STREAMING_HARDENING_20261118.md;giữ bit SG đã PASS.
+- Thẻ PC18/11:FAT32 dirty,input đúng;AR0023/24 cũ so model0 mẫu lệch;
+  ../results/SD_CARD_INSPECTION_20261118.md.Chưa chốt nguyên nhân mount FR_NOT_READY trên kit.
+- Điểm dừng theo user:../results/STREAMING_BOARD_RETEST_20261118.md;
+  AR0026/27 CRC/model PASS,3 rekey đúng slot37/53/69;negative control chờ sửa tool PC.
+
+
+## Đo lặp trên board — 19/11/2026
+- 30 cặp cùng hardened bundle;90 rekey,MAC0;1 mount code3 giữ riêng trong hồ sơ.
+- Sau tháo/cắm thẻ,cohort B15 cặp vàbaseline phục hồi PASS;chưa kết luận root cause.
+- Đã so63 WAV trên PC:tất cả0 mẫu lệch,same SHA256;max RX progress interval138.085ms.
+- Đây là worker timestamp và replay theo file,chưa phải pacing/live/dropout measurement.
+- Báo cáo:../../reports/integration_measurement_20261119_resume/REPORT.md;COM3 đã nhả.
 

@@ -1,0 +1,24 @@
+{
+  "status": "NEGATIVE_CONTROL_PASS",
+  "bundle": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_hardened_deploy_20261118_171742\\manifest.json",
+  "expected": {
+    "samples": 1248533,
+    "sample_rate": 48000,
+    "input_crc32": "91b24bc7",
+    "output_crc32": "8c2eec53"
+  },
+  "input_sha256": "88638e63464f47b57ab3af6f54f105302e122eac484892872ea6f32fb81f1c99",
+  "board_quiesced": true,
+  "fail_phase": 4,
+  "auth_err": 124,
+  "files_closed": true,
+  "note": "Intentionally skewed rekey triggered hardware MAC auth error and failed closed as expected",
+  "kem_calls": 1,
+  "keygen_us": 1635,
+  "encaps_us": 1826,
+  "decaps_us": 2064,
+  "kem_us": 5526,
+  "init_kdf_us": 201,
+  "model_crc_match": false,
+  "pcm_verification": "board readback CRC vs independent model; PC WAV comparison pending"
+}

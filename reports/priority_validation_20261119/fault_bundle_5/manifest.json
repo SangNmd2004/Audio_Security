@@ -1,0 +1,72 @@
+{
+  "status": "DIAGNOSTIC_DRIVER_INJECTION",
+  "xsa": "d:\\XilinxProjects\\project_3\\build\\security\\streaming_sg\\streaming_sg.xsa",
+  "xsa_sha256": "19bc56d4302eba1137cc4ecddce3bd42365b9bbbf5ae516b523a1fb8c3cc2479",
+  "artifacts": {
+    "rekey_v3.bit": {
+      "path": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_hardened_deploy_20261118_171742\\rekey_v3.bit",
+      "sha256": "ac82777b79deb3852ef90ebe724f2e45f770c6f1f06703fc54c860e006e7259a"
+    },
+    "ps7_init.tcl": {
+      "path": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_hardened_deploy_20261118_171742\\ps7_init.tcl",
+      "sha256": "1887ec423b2be956ce4bfec8968d8fc5d368645e27731d58b8ef2d6824693f60"
+    },
+    "rekey_v3.elf": {
+      "path": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fault_bundle_5\\rekey_v3.elf",
+      "sha256": "b88e8ba16835718a76dd8069903f18061b8fe7e815cb1da87f5a8f8323de0a0c"
+    }
+  },
+  "clock_mhz": [
+    20,
+    200
+  ],
+  "decoder": "1.2",
+  "sg": true,
+  "async_rekey": true,
+  "nominal_lab": true,
+  "UART": "UART1 0xE0001000, 115200/8N1",
+  "timing_verified": true,
+  "timing": {
+    "source": "Vivado get_property impl_1 2026-10-20 postroute_physopted",
+    "status": "write_bitstream Complete!",
+    "needs_refresh": false,
+    "setup_wns_ns": 0.134,
+    "setup_tns_ns": 0.0,
+    "hold_whs_ns": 0.017,
+    "hold_ths_ns": 0.0,
+    "tpws_ns": 0.0
+  },
+  "utc": "2026-10-20T02:44:34.623337+00:00",
+  "bsp": "d:\\XilinxProjects\\project_3\\build\\security\\vitis_sg_20261020_fixed\\streaming_sg_platform\\export\\streaming_sg_platform\\sw\\streaming_sg_platform\\standalone_domain",
+  "bsp_pairing_verified": true,
+  "required_modes": [
+    "sg_baseline",
+    "sg_async"
+  ],
+  "bsp_config": {
+    "HasSg": 1,
+    "HasStsCntrlStrm": 0,
+    "BaseAddr": "0x40000000",
+    "SgLengthWidth": 26,
+    "IRQ": [
+      61,
+      62
+    ],
+    "STDIN_STDOUT": "0xE0001000"
+  },
+  "bsp_artifact_sha256": {
+    "bspinclude\\\\include\\\\xparameters.h": "6c68cee61e8b43e893dc666f265e4b7fd1684f0dfe22d99248ff5bf4e20faf31",
+    "bsplib\\\\lib\\\\libxil.a": "f526cef9cd5e59139e41b6a90e830f73dc9d1df348b809abafbaea20e66b9306",
+    "bsplib\\\\lib\\\\libxilffs.a": "76a958e4d1ec8b6c7a7903c961c53ec7182c55f60befa317220288d26142d519"
+  },
+  "stream": true,
+  "source_sha256": {
+    "audio_ram_file.c": "ce8967308df228f29ef0fca7e7291ebeedd2403158fe4543bf8d1a818e3b1752",
+    "audio_ram_file.h": "c99c5f79e7442c34384d5e4039d62463e29c9c037db8ba6fa608b8700c0e1838",
+    "sd_stream_worker.c": "74af8e0621e3c01548fcdce3946c080e664387b02ad9b4de8d13420bb5ad215d",
+    "scripts/run_streaming_hardened.py": "e35035ec89bb547634b6d36faa9355ebbd4ea300124284748f896e038ec67282"
+  },
+  "diagnostic_fault_kind": 5,
+  "diagnostic_scope": "controlled driver-return injection on board; not physical media or DMA hardware failure",
+  "fault_wrapper_sha256": "9124a6fb254b82b6996106886f35acf68dadeed889a8cb8e7952535de118f7ae"
+}

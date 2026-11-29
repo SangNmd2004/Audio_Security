@@ -1,0 +1,9 @@
+Độ trễ phần cứng: 130 samples
+MSE thực tế: 0.006120
+SNR thực tế: 5.745016 dB
+WNS (Worst Negative Slack): +6.198 ns (�?t Timing, Fmax an to�n > 20MHz)
+Total On-Chip Power: 2.275 W
+LUTs Utilization: 10,933 (20.55%)
+Registers (FFs) Utilization: 13,683 (12.86%)
+Block RAMs Utilization: 26.5 (18.93%)
+DSPs Utilization: 27 (12.27%)

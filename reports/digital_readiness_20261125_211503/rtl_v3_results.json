@@ -1,0 +1,35 @@
+{
+  "build_dir": "D:\\XilinxProjects\\project_3\\build\\security\\digital_readiness_20261125_211503\\rtl_v3_212046",
+  "units": [
+    {
+      "status": "RTL_PASS",
+      "unit": "axi",
+      "board": false
+    },
+    {
+      "status": "RTL_PASS",
+      "unit": "tx",
+      "board": false,
+      "frames": 5,
+      "hops": 138,
+      "reference": "Python AESCCM/AES ECB",
+      "rekey_during": "SEND stall and PACK stall"
+    },
+    {
+      "status": "RTL_PASS",
+      "unit": "rx",
+      "board": false
+    },
+    {
+      "status": "RTL_PASS",
+      "unit": "loopback",
+      "board": false,
+      "symbols": 4096,
+      "frames": 128,
+      "rekeys": 3,
+      "auth_errors": 0,
+      "epoch_carry": "255->256 (accelerated initial state)",
+      "abort": "busy/armed, used session retained"
+    }
+  ]
+}

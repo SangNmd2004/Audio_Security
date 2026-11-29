@@ -1,0 +1,1 @@
+PV_REAL_VIVADO_PROPERTY_PASS sources=19 constraints=3 VHDL2008/Tcl/disabledXDC preserved; no build

@@ -1,0 +1,56 @@
+[
+  {
+    "samples": 4031,
+    "input": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_4031.wav",
+    "returncode": 0,
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_100201_64acbc4d\\result.json"
+  },
+  {
+    "samples": 4032,
+    "input": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_4032.wav",
+    "returncode": 0,
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_100217_84428888\\result.json"
+  },
+  {
+    "samples": 4033,
+    "input": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_4033.wav",
+    "returncode": 0,
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_100228_30d47120\\result.json"
+  },
+  {
+    "samples": 4068,
+    "input": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_4068.wav",
+    "returncode": 0,
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_100238_70b2eb48\\result.json"
+  },
+  {
+    "samples": 4095,
+    "input": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_4095.wav",
+    "returncode": 0,
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_100249_941de07a\\result.json"
+  },
+  {
+    "samples": 4096,
+    "input": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_4096.wav",
+    "returncode": 0,
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_100259_858b02a1\\result.json"
+  },
+  {
+    "samples": 4097,
+    "input": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_4097.wav",
+    "returncode": 0,
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_100310_389fe487\\result.json"
+  },
+  {
+    "samples": 8192,
+    "input": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fixtures\\edge_8192.wav",
+    "returncode": 0,
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_100321_1b97c15e\\result.json"
+  },
+  {
+    "samples": 2497066,
+    "input": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_next_fixtures_20261118\\large_2497066.wav",
+    "returncode": 0,
+    "receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_100335_95d74927\\result.json"
+  }
+]

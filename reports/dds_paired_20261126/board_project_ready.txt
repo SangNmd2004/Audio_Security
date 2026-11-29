@@ -1,0 +1,3 @@
+PAIRED_BOARD_PROJECT_READY: D:/FHPair_20261126/fhpair.xpr
+probe0=64;probe1=64;probe2=1; actual BD pin widths verified
+synth_1=Not started;impl_1=Not started; no build launched

@@ -1,0 +1,118 @@
+% Nội dung 3/3: bằng chứng, khoảng cách với T1--T10 và kế hoạch.
+\section{Kết quả đã có và phạm vi kiểm chứng}
+\begin{frame}{Mốc phần cứng: SD audio loopback có rekey PASS}
+\begin{columns}[T,onlytextwidth]
+\column{0.32\textwidth}\begin{block}{Số mẫu}
+{\Large\good{1.248.533}}\\PCM mono, 48 kHz
+\end{block}
+\column{0.32\textwidth}\begin{block}{Đổi khóa}
+{\Large\good{38 lần}}\\Trong cùng bài chạy
+\end{block}
+\column{0.32\textwidth}\begin{block}{Đối soát}
+{\Large\good{PASS}}\\CRC32: \texttt{8c2eec53}
+\end{block}
+\end{columns}
+\begin{itemize}
+\item Từng mẫu output khớp mô hình codec/FIR độc lập; bằng baseline không rekey.
+\item Đủ khoảng 26,011 s nội dung WAV. ADPCM nén tổn hao; tiêu chí không yêu cầu PCM output bằng input từng bit.
+\item Đã lưu WAV, UART, bit/XSA, ELF và manifest SHA-256 để tái kiểm chứng.
+\end{itemize}
+\src{\path{docs/results/sd_loopback_20261015_094207_052314.json}: \texttt{baseline\_equal=true}.}
+\end{frame}
+\begin{frame}{Các bài kiểm thử mật mã và giao thức đã PASS}
+\begin{columns}[T,onlytextwidth]
+\column{0.49\textwidth}\begin{block}{Host: vector và đối chiếu độc lập}
+HMAC: vector RFC 4231.\\
+HKDF: RFC 5869, case 1.\\
+DRBG: đối chiếu Python, lỗi reseed.\\
+ML-KEM: 10 vòng loopback, ciphertext sửa đổi, lỗi entropy.
+\end{block}
+\column{0.49\textwidth}\begin{block}{RTL: AES-CCM, gating và điều phối}
+Khớp mô hình CCM tham chiếu.\\
+Tag/header/payload/khóa sai: không nhả plaintext.\\
+Replay, truncation, timeout, rekey, cạn counter và AXI stall.\\
+Serializer và XPM CDC có kiểm thử.
+\end{block}
+\end{columns}
+\src{Host: \path{build/security/crypto_results.json}; RTL: trạng thái lưu tại \path{docs/status/STATUS.md}.
+Đây là kết quả kiểm thử triển khai, chưa phải xác nhận chính thức của NIST.}
+\end{frame}
+\begin{frame}{Đánh giá entropy bằng công cụ NIST SP 800-90B}
+\small\renewcommand{\arraystretch}{1.05}
+\begin{tabularx}{\linewidth}{@{}YYY@{}}
+\toprule Hạng mục & Dữ liệu/kết quả đã lưu & Phạm vi\\ \midrule
+Tool v1.1.8 self-test & \good{PASS}, 11 bộ tham chiếu & Bản build công cụ\\
+Non-IID, hai lần capture & Mỗi lần $10^6$ mẫu 1-bit; $H=0{,}853283$ và $0{,}879661$ & Điều kiện danh định\\
+Restart nguồn & $1000\times1000$ mẫu; \good{PASS}; min $H=0{,}840964$ & Restart RO; chưa power-cycle board\\
+Conditioning model & 8.192 bit vào / 256 bit ra; $h_{\rm out}=256$ & Theo giả thiết entropy đầu vào\\ \bottomrule
+\end{tabularx}
+\begin{block}{Cách kết luận}
+Các bộ dữ liệu danh định đạt những phép đánh giá đã chạy.
+\wait{Chưa có chứng nhận ESV; ASSESSED=0, chưa đánh giá toàn dải vận hành.}
+\end{block}
+\src{Nguồn [5]; artifact: \path{build/security/nist_results/assessment.json}, \path{restart_nist.json}, \path{selftest.json}.}
+\end{frame}
+\begin{frame}{Đối chiếu đề cương: T1--T5}
+\small\renewcommand{\arraystretch}{1.26}
+\begin{tabularx}{\linewidth}{@{}P{0.07\linewidth}P{0.27\linewidth}Y@{}}
+\toprule Mã & Mục tiêu V3 & Trạng thái có bằng chứng\\ \midrule
+T1 & Sai khóa AES & \good{PASS RTL:} khóa sai bị từ chối; tiêu chí mới là không xuất plaintext\\
+T2 & Phổ/tần số nhảy & \good{PASS mô hình/RTL}; \wait{chờ ILA board và đo analog}\\
+T3 & Lợi ích lọc FIR & Mô hình codec/FIR khớp output; \wait{chưa đo cải thiện SNR/phổ trước--sau}\\
+T4 & Liên tục luồng & \good{PASS finite-file SD}; chưa suy rộng thành phát liên tục RF\\
+T5 & PRF so với tuyến tính/LFSR & PRF khớp AES tham chiếu; \wait{chưa hoàn tất bộ predictor/linear-complexity}\\ \bottomrule
+\end{tabularx}
+\src{T1--T5 theo mục 6 đề cương [1]. Mức PASS luôn đi cùng môi trường và tiêu chí của phép thử.}
+\end{frame}
+\begin{frame}{Đối chiếu đề cương: T6--T10}
+\small\renewcommand{\arraystretch}{1.26}
+\begin{tabularx}{\linewidth}{@{}P{0.07\linewidth}P{0.27\linewidth}Y@{}}
+\toprule Mã & Mục tiêu V3 & Trạng thái có bằng chứng\\ \midrule
+T6 & Thời gian ML-KEM trên A9 & KEM chạy chức năng; \wait{chưa có bảng KeyGen/Encaps/Decaps và baseline X25519}\\
+T7 & Airtime, tỷ lệ mất gói & Có phép tính kích thước; \wait{chưa có đường cong thời gian lập khóa theo loss}\\
+T8 & Rekey không mất audio & \good{PASS board: 38 rekey}; chưa đo liên tục thời gian thực/KEM nền\\
+T9 & Chi phí tài nguyên AES & Hiện dùng engine tách riêng; \wait{chưa benchmark phương án chia sẻ một lõi}\\
+T10 & Mô hình nhiễu số & \wait{Chưa triển khai trong bộ bằng chứng hiện tại}\\ \bottomrule
+\end{tabularx}
+\src{Không quy đổi các kết quả chức năng thành phần trăm hoàn thiện toàn bộ đề tài.}
+\end{frame}
+
+\section{Điểm nghẽn và kế hoạch tiếp theo}
+\begin{frame}{Điểm nghẽn hiện tại: timing và capture trên kit}
+\small
+\begin{itemize}
+\item Đã giữ ba ILA cũ và thêm hai ILA hop 20/200 MHz; validate và kiểm lại sau mở project PASS.
+\item Sau implementation, một setup path 200 MHz báo \bad{slack $-0{,}267$ ns}; routing 4,015/5,153 ns, fanout tới 529.
+\item Chưa xác định path thuộc ILA hay datapath; đang chuẩn bị tối ưu fanout/post-route và lấy endpoint.
+\item Tự động hóa UART--ILA: \good{14 ca mock pipeline PASS}; checker DDS: 7 ca synthetic PASS.
+\end{itemize}
+\begin{block}{Cổng kiểm chứng tiếp theo}
+Timing đạt $\rightarrow$ bit/LTX cùng build $\rightarrow$ thu 1.024 hop thật $\rightarrow$ đối soát PRF, CDC, FTW và sin DDS.
+\end{block}
+\src{\path{build/security/hop_auto_validation/results.json}. Chưa có kết luận capture board cho giao thức hopping v2.}
+\end{frame}
+\begin{frame}{Kế hoạch tiếp theo: ưu tiên theo bằng chứng}
+\small\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{\linewidth}{@{}P{0.1\linewidth}YY@{}}
+\toprule Chặng & Công việc ưu tiên & Điều kiện hoàn thành\\ \midrule
+1 & Chốt timing; capture ILA các mode; kiểm tra lại SD sau build mới & Summary timing hợp lệ; CSV/ILA và báo cáo đối soát PASS\\
+2 & Nâng epoch $\geq32$-bit, rekey theo slot; quản lý nonce/session đồng bộ & Regression TX/RX, lỗi khóa/tag và rekey đều đạt\\
+3 & Peer độc lập, ghim pk, transcript/key confirmation; đo T3/T6/T7/T9 & Có số đo chất lượng audio, thời gian KEM, loss và tài nguyên\\
+4 & Đo IF/RF khi có DAC/LO; mở rộng đánh giá entropy & Hồ sơ đo analog và nguồn entropy có phạm vi điều kiện rõ\\ \bottomrule
+\end{tabularx}
+\src{Thứ tự ưu tiên, chưa phải cam kết lịch hoàn thành. Hiệu năng và tính an toàn đầu cuối cần đánh giá riêng.}
+\end{frame}
+\begin{frame}{Kết luận tiến độ và nội dung cần trao đổi}
+\begin{block}{Đã có bằng chứng vững}
+Loopback SD trên board khôi phục đủ mẫu qua 38 rekey; kiểm thử crypto/CCM và
+các phép đánh giá entropy danh định đã được lưu để tái kiểm chứng.
+\end{block}
+\begin{block}{Đang hoàn thiện}
+Timing và ILA hopping v2; giao thức epoch/rekey; trao đổi khóa hai nút;
+các phép đo hiệu năng và RF còn thiếu theo đề cương.
+\end{block}
+\begin{itemize}
+\item Giá trị hiện tại: nền tảng tích hợp audio, mật mã và hopping có kiểm thử và lưu vết.
+\item Đề nghị thống nhất ưu tiên: hoàn tất bằng chứng số trước, mở rộng liên kết và analog sau.
+\end{itemize}
+\end{frame}

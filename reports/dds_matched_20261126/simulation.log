@@ -1,0 +1,129 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Thu Nov 26 13:18:34 2026
+# Process ID: 14604
+# Current directory: D:/XilinxProjects/project_3
+# Command line: vivado.exe -mode batch -notrace -log reports/dds_matched_20261126/simulation.log -journal reports/dds_matched_20261126/simulation.jou -source research/dds_matched/prepare_sim.tcl
+# Log file: D:/XilinxProjects/project_3/reports/dds_matched_20261126/simulation.log
+# Journal file: D:/XilinxProjects/project_3\reports/dds_matched_20261126/simulation.jou
+#-----------------------------------------------------------
+source research/dds_matched/prepare_sim.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2020.2/data/ip'.
+INFO: [IP_Flow 19-1686] Generating 'Instantiation Template' target for IP 'matched_dds'...
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'matched_dds'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'matched_dds'...
+INFO: [IP_Flow 19-1686] Generating 'C Simulation' target for IP 'matched_dds'...
+INFO: [IP_Flow 19-1686] Generating 'Test Bench' target for IP 'matched_dds'...
+INFO: [IP_Flow 19-1686] Generating 'Change Log' target for IP 'matched_dds'...
+update_compile_order: Time (s): cpu = 00:00:00 ; elapsed = 00:00:10 . Memory (MB): peak = 1120.207 ; gain = 0.000
+Command: launch_simulation -simset sim_1 -mode behavioral
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/FHMatch_20261126/fhmatch.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [USF-XSim-7] Finding pre-compiled libraries...
+INFO: [USF-XSim-11] File 'D:/Xilinx/Vivado/2020.2/data/xsim/xsim.ini' copied to run dir:'D:/FHMatch_20261126/fhmatch.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_equal' in fileset 'sim_1'...
+INFO: [SIM-utils-43] Exported 'D:/FHMatch_20261126/fhmatch.sim/sim_1/behav/xsim/sine10.mem'
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/FHMatch_20261126/fhmatch.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -L uvm -prj tb_equal_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/XilinxProjects/project_3/research/paper_bpsk/beritelli_bpsk.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module beritelli_bpsk
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/XilinxProjects/project_3/research/dds_matched/matched_harness.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module matched_harness
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/XilinxProjects/project_3/reports/dds_matched_20261126/tb_equal.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module tb_equal
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/FHMatch_20261126/fhmatch.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+"xvhdl --incr --relax -prj tb_equal_vhdl.prj"
+INFO: [VRFC 10-163] Analyzing VHDL file "D:/FHMatch_20261126/fhmatch.gen/sources_1/ip/matched_dds/sim/matched_dds.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'matched_dds'
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/FHMatch_20261126/fhmatch.sim/sim_1/behav/xsim'
+"xelab -wto adaa2efde4aa46df8269edf0132a9012 --incr --debug typical --relax --mt auto -L xil_defaultlib -L xbip_utils_v3_0_10 -L axi_utils_v2_0_6 -L xbip_pipe_v3_0_6 -L xbip_bram18k_v3_0_6 -L mult_gen_v12_0_16 -L xbip_dsp48_wrapper_v3_0_4 -L xbip_dsp48_addsub_v3_0_6 -L xbip_dsp48_multadd_v3_0_6 -L dds_compiler_v6_0_20 -L uvm -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_equal_behav xil_defaultlib.tb_equal xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2020.2
+Copyright 1986-1999, 2001-2020 Xilinx, Inc. All Rights Reserved.
+Running: D:/Xilinx/Vivado/2020.2/bin/unwrapped/win64.o/xelab.exe -wto adaa2efde4aa46df8269edf0132a9012 --incr --debug typical --relax --mt auto -L xil_defaultlib -L xbip_utils_v3_0_10 -L axi_utils_v2_0_6 -L xbip_pipe_v3_0_6 -L xbip_bram18k_v3_0_6 -L mult_gen_v12_0_16 -L xbip_dsp48_wrapper_v3_0_4 -L xbip_dsp48_addsub_v3_0_6 -L xbip_dsp48_multadd_v3_0_6 -L dds_compiler_v6_0_20 -L uvm -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_equal_behav xil_defaultlib.tb_equal xil_defaultlib.glbl -log elaborate.log 
+Multi-threading is on. Using 10 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package xbip_utils_v3_0_10.xbip_utils_v3_0_10_pkg
+Compiling package xbip_utils_v3_0_10.xcc_utils_v3_0
+Compiling package dds_compiler_v6_0_20.dds_compiler_v6_0_20_viv_comp
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_signed
+Compiling package dds_compiler_v6_0_20.pkg_dds_compiler_v6_0_20
+Compiling package dds_compiler_v6_0_20.dds_compiler_v6_0_20_hdl_comps
+Compiling package xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv_comp
+Compiling package axi_utils_v2_0_6.axi_utils_v2_0_6_pkg
+Compiling package ieee.math_real
+Compiling package axi_utils_v2_0_6.global_util_pkg
+Compiling package axi_utils_v2_0_6.axi_utils_comps
+Compiling package unisim.vcomponents
+Compiling package ieee.std_logic_unsigned
+Compiling package dds_compiler_v6_0_20.pkg_betas
+Compiling package dds_compiler_v6_0_20.pkg_alphas
+Compiling module xil_defaultlib.beritelli_bpsk
+Compiling module xil_defaultlib.matched_harness
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture synth of entity dds_compiler_v6_0_20.dds_compiler_v6_0_20_rdy [\dds_compiler_v6_0_20_rdy(c_has_...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture synth of entity dds_compiler_v6_0_20.pipe_add [\pipe_add(c_width=10,c_seg_width...]
+Compiling architecture synth of entity dds_compiler_v6_0_20.accum [\accum(c_xdevicefamily="zynq",c_...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_latency=...]
+Compiling architecture synth of entity dds_compiler_v6_0_20.sin_cos [\sin_cos(c_xdevicefamily="zynq",...]
+Compiling architecture synth of entity xbip_pipe_v3_0_6.xbip_pipe_v3_0_6_viv [\xbip_pipe_v3_0_6_viv(c_has_ce=1...]
+Compiling architecture synth of entity dds_compiler_v6_0_20.dds_compiler_v6_0_20_core [\dds_compiler_v6_0_20_core(c_xde...]
+Compiling architecture synth of entity dds_compiler_v6_0_20.dds_compiler_v6_0_20_viv [\dds_compiler_v6_0_20_viv(c_xdev...]
+Compiling architecture xilinx of entity dds_compiler_v6_0_20.dds_compiler_v6_0_20 [\dds_compiler_v6_0_20(c_xdevicef...]
+Compiling architecture matched_dds_arch of entity xil_defaultlib.matched_dds [matched_dds_default]
+Compiling module xil_defaultlib.tb_equal
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_equal_behav
+
+****** Webtalk v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source D:/FHMatch_20261126/fhmatch.sim/sim_1/behav/xsim/xsim.dir/tb_equal_behav/webtalk/xsim_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Thu Nov 26 13:19:07 2026...
+run_program: Time (s): cpu = 00:00:00 ; elapsed = 00:00:08 . Memory (MB): peak = 1120.207 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '7' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/FHMatch_20261126/fhmatch.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_equal_behav -key {Behavioral:sim_1:Functional:tb_equal} -tclbatch {tb_equal.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+source tb_equal.tcl
+MATCHED_SIM_COMPLETE
+$finish called at time : 3000040 ns : File "D:/XilinxProjects/project_3/reports/dds_matched_20261126/tb_equal.sv" Line 12
+run: Time (s): cpu = 00:00:01 ; elapsed = 00:00:08 . Memory (MB): peak = 1120.207 ; gain = 0.000
+xsim: Time (s): cpu = 00:00:01 ; elapsed = 00:00:09 . Memory (MB): peak = 1120.207 ; gain = 0.000
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_equal_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for all
+launch_simulation: Time (s): cpu = 00:00:02 ; elapsed = 00:00:20 . Memory (MB): peak = 1120.207 ; gain = 0.000
+INFO: [Simtcl 6-16] Simulation closed
+MATCHED_REAL_IP_SIMULATION_COMPLETE
+INFO: [Common 17-206] Exiting Vivado at Thu Nov 26 13:19:19 2026...

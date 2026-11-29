@@ -1,0 +1,47 @@
+PV_TIMING STATUS=write_bitstream Complete!
+PV_TIMING NEEDS_REFRESH=0
+PV_TIMING STATS.WNS=0.133571
+PV_TIMING STATS.TNS=0.000000
+PV_TIMING STATS.WHS=0.017349
+PV_TIMING STATS.THS=0.000000
+PV_TIMING STATS.TPWS=0.000000
+PV_PART xc7z020clg484-1
+PV_UTIL | Slice LUTs                 | 18698 |     0 |     53200 | 35.15 |
+PV_UTIL | Slice Registers            | 23971 |     0 |    106400 | 22.53 |
+PV_UTIL | Slice Registers                            | 23971 |     0 |    106400 | 22.53 |
+PV_UTIL | Block RAM Tile    |  9.5 |     0 |       140 |  6.79 |
+PV_UTIL | DSPs           |   31 |     0 |       220 | 14.09 |
+PV_UTIL | Bonded IOB                  |   48 |    48 |       200 |  24.00 |
+PV_UTIL | BUFGCTRL   |    3 |     0 |        32 |  9.38 |
+PV_CLOCK clk_fpga_0 PERIOD=50.000
+PV_CLOCK clk_fpga_1 PERIOD=5.000
+PV_CLOCK dbg_hub/inst/BSCANID.u_xsdbm_id/SWITCH_N_EXT_BSCAN.bscan_inst/SERIES7_BSCAN.bscan_inst/TCK PERIOD=33.000
+PV_DEBUG_CORE_COUNT 4
+PV_DEBUG_CORE dbg_hub
+PV_DEBUG_PORT dbg_hub/clk WIDTH=1
+PV_DEBUG_CORE design_1_i/system_ila_0/inst/ila_lib
+PV_DEBUG_PORT design_1_i/system_ila_0/inst/ila_lib/clk WIDTH=1
+PV_DEBUG_PORT design_1_i/system_ila_0/inst/ila_lib/probe0 WIDTH=32
+PV_DEBUG_PORT design_1_i/system_ila_0/inst/ila_lib/probe1 WIDTH=4
+PV_DEBUG_PORT design_1_i/system_ila_0/inst/ila_lib/probe2 WIDTH=1
+PV_DEBUG_PORT design_1_i/system_ila_0/inst/ila_lib/probe3 WIDTH=1
+PV_DEBUG_PORT design_1_i/system_ila_0/inst/ila_lib/probe4 WIDTH=1
+PV_DEBUG_PORT design_1_i/system_ila_0/inst/ila_lib/probe5 WIDTH=16
+PV_DEBUG_PORT design_1_i/system_ila_0/inst/ila_lib/probe6 WIDTH=1
+PV_DEBUG_PORT design_1_i/system_ila_0/inst/ila_lib/probe7 WIDTH=1
+PV_DEBUG_PORT design_1_i/system_ila_0/inst/ila_lib/probe8 WIDTH=1
+PV_DEBUG_PORT design_1_i/system_ila_0/inst/ila_lib/probe9 WIDTH=32
+PV_DEBUG_PORT design_1_i/system_ila_0/inst/ila_lib/probe10 WIDTH=1
+PV_DEBUG_PORT design_1_i/system_ila_0/inst/ila_lib/probe11 WIDTH=1
+PV_DEBUG_PORT design_1_i/system_ila_0/inst/ila_lib/probe12 WIDTH=32
+PV_DEBUG_PORT design_1_i/system_ila_0/inst/ila_lib/probe13 WIDTH=1
+PV_DEBUG_PORT design_1_i/system_ila_0/inst/ila_lib/probe14 WIDTH=1
+PV_DEBUG_PORT design_1_i/system_ila_0/inst/ila_lib/probe15 WIDTH=1
+PV_DEBUG_CORE design_1_i/system_ila_1/inst/ila_lib
+PV_DEBUG_PORT design_1_i/system_ila_1/inst/ila_lib/clk WIDTH=1
+PV_DEBUG_PORT design_1_i/system_ila_1/inst/ila_lib/probe0 WIDTH=16
+PV_DEBUG_PORT design_1_i/system_ila_1/inst/ila_lib/probe1 WIDTH=32
+PV_DEBUG_CORE design_1_i/system_ila_2/inst/ila_lib
+PV_DEBUG_PORT design_1_i/system_ila_2/inst/ila_lib/clk WIDTH=1
+PV_DEBUG_PORT design_1_i/system_ila_2/inst/ila_lib/probe0 WIDTH=14
+PV_LTX_EXPORTED current_sg.ltx

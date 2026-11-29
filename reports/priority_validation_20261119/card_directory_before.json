@@ -1,0 +1,418 @@
+[
+  {
+    "name": "USBC \u2556;x.",
+    "is_file": true
+  },
+  {
+    "name": "System Volume Information",
+    "is_file": false
+  },
+  {
+    "name": "OUTPUT.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0021.TMP",
+    "is_file": true
+  },
+  {
+    "name": "LB0001.WAV",
+    "is_file": true
+  },
+  {
+    "name": "LB0002.WAV",
+    "is_file": true
+  },
+  {
+    "name": "input.wav",
+    "is_file": true
+  },
+  {
+    "name": "LB0003.WAV",
+    "is_file": true
+  },
+  {
+    "name": "LB0004.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0001.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0002.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0003.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0004.WAV",
+    "is_file": true
+  },
+  {
+    "name": "SGORIG.WAV",
+    "is_file": true
+  },
+  {
+    "name": "OUTPUT.WA0",
+    "is_file": true
+  },
+  {
+    "name": "AR0005.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0006.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0007.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0008.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0009.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0010.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0011.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0012.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0013.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0014.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0015.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0016.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0017.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0018.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0019.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0020.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0022.TMP",
+    "is_file": true
+  },
+  {
+    "name": "AR0025.TMP",
+    "is_file": true
+  },
+  {
+    "name": "AR0023.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0024.WAV",
+    "is_file": true
+  },
+  {
+    "name": "FOUND.000",
+    "is_file": false
+  },
+  {
+    "name": "AR0026.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0027.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0028.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0029.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0030.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0031.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0032.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0033.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0034.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0035.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0036.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0037.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0038.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0039.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0040.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0041.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0042.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0043.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0044.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0045.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0046.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0047.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0048.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0049.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0050.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0051.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0052.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0053.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0054.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0055.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0056.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0057.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0058.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0059.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0060.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0061.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0062.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0063.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0064.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0065.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0066.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0067.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0068.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0069.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0070.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0071.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0072.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0073.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0074.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0075.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0076.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0077.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0078.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0079.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0080.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0081.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0082.WAV",
+    "is_file": true
+  },
+  {
+    "name": "BOOT.BIN",
+    "is_file": true
+  },
+  {
+    "name": "image.ub",
+    "is_file": true
+  },
+  {
+    "name": "autostart.sh",
+    "is_file": true
+  },
+  {
+    "name": "AR0083.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0084.WAV",
+    "is_file": true
+  },
+  {
+    "name": "SYSTEM~1.--0",
+    "is_file": false
+  },
+  {
+    "name": "AR0085.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0086.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0087.WAV",
+    "is_file": true
+  },
+  {
+    "name": "AR0088.WAV",
+    "is_file": true
+  },
+  {
+    "name": "input.wa0",
+    "is_file": true
+  }
+]

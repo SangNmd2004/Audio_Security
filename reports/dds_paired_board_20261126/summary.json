@@ -1,0 +1,12 @@
+{
+  "status": "BOARD_PAIRED_DDS_DIGITAL_PASS",
+  "data_pairs": 16384,
+  "scalar_samples": 32768,
+  "timing_rechecked": false,
+  "same_clock_and_TW": true,
+  "SEL": 0,
+  "scope": "DDS carriers only; 10-bit vs28-bit phase, 10-bit vs12-bit amplitude; digital SFDR, not RF",
+  "DDS_minus_paper_SFDR_dB": 13.57547046453621,
+  "baseline_restored": true,
+  "restored_file": "0:/AR0113.WAV"
+}

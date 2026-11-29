@@ -1,0 +1,10 @@
+{
+  "status": "ARM_BUILD_PASS",
+  "public_fixture": true,
+  "KEM_calls": 0,
+  "public_master_hex": "a0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebf",
+  "session_source": "fresh board RNG; publicly printed; nominal condition only",
+  "elf": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\public_hop_firmware\\public_hop.elf",
+  "sha256": "bfb231012fcb55901772b3b4b1bb4208d4c9b329db22c3d057df381712bba454",
+  "board": false
+}

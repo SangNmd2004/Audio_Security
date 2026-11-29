@@ -1,0 +1,5 @@
+﻿role,status,samples,rekeys,auth_ok,auth_err,elapsed_us,crc,file
+baseline,BOARD_STREAMING_PASS,1248533,0,39040,0,2841475,8c2eec53,0:/AR0105.WAV
+rekey,BOARD_STREAMING_PASS,1248533,3,39040,0,2841607,8c2eec53,0:/AR0106.WAV
+negative,NEGATIVE_CONTROL_PASS,,,,72,,,
+baseline_restored,BOARD_STREAMING_PASS,1248533,0,39040,0,3685326,8c2eec53,0:/AR0107.WAV

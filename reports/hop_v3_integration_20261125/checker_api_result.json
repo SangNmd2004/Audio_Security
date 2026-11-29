@@ -1,0 +1,6 @@
+{
+  "exit_code": 0,
+  "pass_marker": true,
+  "out": "D:\\XilinxProjects\\project_3\\reports\\hop_v3_integration_20261125\\checker_api_215540",
+  "scope": "Real Vivado synthetic module-refresh regression plus exact checker helper procedures; actual PVHop check pending user GUI"
+}

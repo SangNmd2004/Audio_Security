@@ -1,0 +1,8 @@
+scope	AES PRF hop_core hierarchy only; excludes scheduler/CDC/KDF
+bit_match	true
+matched_cells	4443
+LUT	2227
+FF	1693
+RAMB18	0
+RAMB36	0
+DSP	0

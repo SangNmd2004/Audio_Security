@@ -1,0 +1,123 @@
+{
+  "status": "STOPPED_ERROR",
+  "planned_pairs": 30,
+  "completed_runs": 30,
+  "bundle": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_hardened_deploy_20261118_171742\\manifest.json",
+  "bundle_sha256": "28243ea0716776997b061d26a8a089e52ab2bd46da826b9f223d119e010b158d",
+  "updated_at": "2026-11-19T09:15:06.781073+07:00",
+  "negative_control_receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_090519_22c4b877\\result.json",
+  "error": "RuntimeError('Board runner failed at 31: 1')",
+  "groups": {
+    "baseline": {
+      "n": 15,
+      "metrics": {
+        "elapsed_us": {
+          "min": 2839722,
+          "median": 2839896.0,
+          "p95": 2867542.4,
+          "max": 2878272,
+          "mean": 2843966.6
+        },
+        "max_gap_us": {
+          "min": 11297,
+          "median": 12914.0,
+          "p95": 37264.499999999985,
+          "max": 48195,
+          "mean": 20412.733333333334
+        },
+        "keygen_us": {
+          "min": 1634,
+          "median": 1635.0,
+          "p95": 1637.6,
+          "max": 1639,
+          "mean": 1635.4
+        },
+        "encaps_us": {
+          "min": 1825,
+          "median": 1827.0,
+          "p95": 1828.0,
+          "max": 1828,
+          "mean": 1826.6666666666667
+        },
+        "decaps_us": {
+          "min": 2063,
+          "median": 2064.0,
+          "p95": 2066.3,
+          "max": 2067,
+          "mean": 2064.5333333333333
+        },
+        "kem_us": {
+          "min": 5525,
+          "median": 5527.0,
+          "p95": 5532.0,
+          "max": 5532,
+          "mean": 5527.666666666667
+        },
+        "init_kdf_us": {
+          "min": 200,
+          "median": 201.0,
+          "p95": 201.0,
+          "max": 201,
+          "mean": 200.86666666666667
+        }
+      }
+    },
+    "rekey": {
+      "n": 15,
+      "metrics": {
+        "elapsed_us": {
+          "min": 2839693,
+          "median": 2839818.0,
+          "p95": 2853163.0,
+          "max": 2870313,
+          "mean": 2842264.6
+        },
+        "max_gap_us": {
+          "min": 11543,
+          "median": 12236.0,
+          "p95": 34566.19999999999,
+          "max": 39007,
+          "mean": 18506.4
+        },
+        "keygen_us": {
+          "min": 1634,
+          "median": 1635.0,
+          "p95": 1660.0,
+          "max": 1660,
+          "mean": 1641.4666666666667
+        },
+        "encaps_us": {
+          "min": 1826,
+          "median": 1827.0,
+          "p95": 1850.0,
+          "max": 1850,
+          "mean": 1832.5333333333333
+        },
+        "decaps_us": {
+          "min": 2063,
+          "median": 2065.0,
+          "p95": 2088.0,
+          "max": 2088,
+          "mean": 2070.4666666666667
+        },
+        "kem_us": {
+          "min": 5525,
+          "median": 5527.0,
+          "p95": 5597.3,
+          "max": 5598,
+          "mean": 5545.4
+        },
+        "init_kdf_us": {
+          "min": 200,
+          "median": 201.0,
+          "p95": 201.0,
+          "max": 201,
+          "mean": 200.73333333333332
+        }
+      }
+    }
+  },
+  "failed_receipt": "D:/XilinxProjects/project_3/build/security/rekey_v3_board_runs/hardened_20261119_091451_78039a92/result.json",
+  "attempted_main_runs": 31,
+  "baseline_restored": false
+}

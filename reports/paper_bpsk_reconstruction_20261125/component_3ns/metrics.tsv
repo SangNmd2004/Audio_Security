@@ -1,0 +1,16 @@
+metric	value
+part	xc7z020clg484-1
+vivado	2020.2
+period_ns	3.000
+scope	OOC component; no IOB or physical board measurement
+external_io_timing	not constrained; not a complete board timing signoff
+LUT	11
+FF	10
+RAMB18	1
+RAMB36	0
+DSP	0
+BUFG	0
+CARRY4	3
+reg_to_reg_max_slack_ns	0.536
+reg_to_reg_min_slack_ns	0.128
+route_design_returned_success	true

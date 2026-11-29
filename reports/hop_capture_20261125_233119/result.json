@@ -1,0 +1,89 @@
+{
+  "status": "BOARD_V3_METADATA_PRF_CDC_FTW_PASS",
+  "public_fixture": true,
+  "KEM_calls": 0,
+  "scope": "PRF/metadata/CDC/FTW; full 10.24s capture includes post-DMA hops; not RF/live audio",
+  "metadata": {
+    "actual_slots_checked": 1024,
+    "epochs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "targets": [
+      54,
+      70,
+      86
+    ],
+    "metadata_source": "ILA physical probe2, epoch32||slot32"
+  },
+  "hopping": {
+    "status": "V3_PUBLIC_PRF_CDC_FTW_PASS",
+    "events": 1024,
+    "rekey_targets": [
+      54,
+      70,
+      86
+    ],
+    "epochs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "source_period_cycles": 200000,
+    "max_relative_cdc_skew_cycles": 0,
+    "scope": "Public functional fixture; requires captured ILA and UART, not a security or RF claim"
+  },
+  "dds_errors": [],
+  "dds": {
+    "status": "PASS",
+    "samples": 1024,
+    "ftw": 19813092,
+    "expected_IF_Hz": 14761903.882026672,
+    "relative_sine_fit_error": 0.0005071915981260398,
+    "scope": "Internal DDS waveform; clock scale assumes FCLK1=200MHz, no analog/DAC/LO measurement"
+  },
+  "session": "cd13713221cf3966",
+  "rekeys": [
+    [
+      2,
+      54,
+      54,
+      3,
+      3,
+      158067
+    ],
+    [
+      3,
+      70,
+      70,
+      3,
+      3,
+      156521
+    ],
+    [
+      4,
+      86,
+      86,
+      3,
+      3,
+      158570
+    ]
+  ],
+  "stream_quiet_before_restore": true,
+  "restore_return_code": 0,
+  "restore_receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261125_234008_94e09b8d\\result.json",
+  "baseline_restored": true,
+  "sha256": {
+    "dds_1.csv": "cb92afa2c0c7f254d98a7614331a653b4de5b13c38db00ac49c02b513c22f3e5",
+    "dds_2.csv": "af691eaf10dcc7f6dec4a4843890d0c82fa5bdd2075c7235accc009fb195e207",
+    "dds_3.csv": "2dda9e41324e2a370ca6975dcf7e3f0c3dd33e4a56e168069afe7779ff78e45f",
+    "dst.csv": "e1c70686cc441acff131d923d19e71f02070c2bc98e322db24309c2b9af5c518",
+    "dst.ila": "d1cb3786a84386e19a7c46b36dc9c6efe8e66ee5fa9f75f7c76e1eb0005a6175",
+    "src.csv": "8281d3a8e27597a7ccdc6185cf9d550ead823e2422e4afe5eff199959f5ec931",
+    "src.ila": "5acf63c474632ec9f1e60cb7e016d1a06e7e062caa54da05fa8ab6f0d58a10ff",
+    "uart.txt": "45955f8c91e47fbc2606269f1a61842cae83e27a9370546e047b7f421ef2061d"
+  }
+}

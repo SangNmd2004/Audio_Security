@@ -32,10 +32,10 @@
     <Option Name="SimulatorGccInstallDirRiviera" Val=""/>
     <Option Name="SimulatorGccInstallDirActiveHdl" Val=""/>
     <Option Name="BoardPart" Val="xilinx.com:zc702:part0:1.4"/>
-    <Option Name="SourceMgmtMode" Val="None"/>
     <Option Name="ActiveSimSet" Val="sim_1"/>
     <Option Name="DefaultLib" Val="xil_defaultlib"/>
     <Option Name="ProjectType" Val="Default"/>
+    <Option Name="IPRepoPath" Val="$PPRDIR/ip_repo/freq_sweeper_v1_0"/>
     <Option Name="IPRepoPath" Val="$PPRDIR/../../xilinxprojects/project_3/ip/aes_en"/>
     <Option Name="IPRepoPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_de/ipcore"/>
     <Option Name="IPRepoPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_en/ipcore"/>
@@ -50,20 +50,20 @@
     <Option Name="IPStaticSourceDir" Val="$PIPUSERFILESDIR/ipstatic"/>
     <Option Name="EnableBDX" Val="FALSE"/>
     <Option Name="DSABoardId" Val="zc702"/>
-    <Option Name="WTXSimLaunchSim" Val="19"/>
+    <Option Name="WTXSimLaunchSim" Val="78"/>
     <Option Name="WTModelSimLaunchSim" Val="0"/>
     <Option Name="WTQuestaLaunchSim" Val="0"/>
     <Option Name="WTIesLaunchSim" Val="0"/>
     <Option Name="WTVcsLaunchSim" Val="0"/>
     <Option Name="WTRivieraLaunchSim" Val="0"/>
     <Option Name="WTActivehdlLaunchSim" Val="0"/>
-    <Option Name="WTXSimExportSim" Val="12"/>
-    <Option Name="WTModelSimExportSim" Val="12"/>
-    <Option Name="WTQuestaExportSim" Val="12"/>
-    <Option Name="WTIesExportSim" Val="12"/>
-    <Option Name="WTVcsExportSim" Val="12"/>
-    <Option Name="WTRivieraExportSim" Val="12"/>
-    <Option Name="WTActivehdlExportSim" Val="12"/>
+    <Option Name="WTXSimExportSim" Val="28"/>
+    <Option Name="WTModelSimExportSim" Val="28"/>
+    <Option Name="WTQuestaExportSim" Val="28"/>
+    <Option Name="WTIesExportSim" Val="28"/>
+    <Option Name="WTVcsExportSim" Val="28"/>
+    <Option Name="WTRivieraExportSim" Val="28"/>
+    <Option Name="WTActivehdlExportSim" Val="28"/>
     <Option Name="GenerateIPUpgradeLog" Val="TRUE"/>
     <Option Name="XSimRadix" Val="hex"/>
     <Option Name="XSimTimeUnit" Val="ns"/>
@@ -79,48 +79,7 @@
   <FileSets Version="1" Minor="31">
     <FileSet Name="sources_1" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
       <Filter Type="Srcs"/>
-      <File Path="$PSRCDIR/sources_1/bd/design_1/design_1.bd">
-        <FileInfo>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-        <CompFileExtendedInfo CompFileName="design_1.bd" FileRelPathName="ip/design_1_ADPCMDeco_ip_0_0/design_1_ADPCMDeco_ip_0_0.xci">
-          <Proxy FileSetName="design_1_ADPCMDeco_ip_0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="design_1.bd" FileRelPathName="ip/design_1_ADPCMEnco_ip_0_0/design_1_ADPCMEnco_ip_0_0.xci">
-          <Proxy FileSetName="design_1_ADPCMEnco_ip_0_0"/>
-        </CompFileExtendedInfo>
-      </File>
-      <File Path="$PGENDIR/sources_1/bd/design_1/hdl/design_1_wrapper.v">
-        <FileInfo>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
       <File Path="$PSRCDIR/sources_1/new/addroundkey.v">
-        <FileInfo>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/new/aes_stream_top_de.v">
-        <FileInfo>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/new/aes_stream_top_en.v">
-        <FileInfo>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/new/aes_top_de.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
@@ -134,28 +93,7 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/new/inv_sbox.v">
-        <FileInfo>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/new/inv_subbytes.v">
-        <FileInfo>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
       <File Path="$PSRCDIR/sources_1/new/key_expansion.v">
-        <FileInfo>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
-      <File Path="$PSRCDIR/sources_1/new/mixcolumns.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
@@ -176,13 +114,6 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
-      <File Path="$PSRCDIR/sources_1/new/shiftrows.v">
-        <FileInfo>
-          <Attr Name="UsedIn" Val="synthesis"/>
-          <Attr Name="UsedIn" Val="implementation"/>
-          <Attr Name="UsedIn" Val="simulation"/>
-        </FileInfo>
-      </File>
       <File Path="$PSRCDIR/sources_1/new/shiftrows_1.v">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -197,8 +128,132 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
+      <File Path="$PSRCDIR/sources_1/new/aes_ccm_stream_wrapper.v">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/loopback_rx_wrapper.v">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/bpsk_mapper.v">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/ctr.v">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/prf_hopper_top.v">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/bd/design_1/design_1.bd">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+        <CompFileExtendedInfo CompFileName="design_1.bd" FileRelPathName="ip/design_1_loopback_rx_wrapper_0_0/design_1_loopback_rx_wrapper_0_0.xci">
+          <Proxy FileSetName="design_1_loopback_rx_wrapper_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="design_1.bd" FileRelPathName="ip/design_1_aes_ccm_stream_wrapp_0_0/design_1_aes_ccm_stream_wrapp_0_0.xci">
+          <Proxy FileSetName="design_1_aes_ccm_stream_wrapp_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="design_1.bd" FileRelPathName="ip/design_1_fir_compiler_1_0/design_1_fir_compiler_1_0.xci">
+          <Proxy FileSetName="design_1_fir_compiler_1_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="design_1.bd" FileRelPathName="ip/design_1_prf_hopper_top_0_0/design_1_prf_hopper_top_0_0.xci">
+          <Proxy FileSetName="design_1_prf_hopper_top_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="design_1.bd" FileRelPathName="ip/design_1_bpsk_mapper_0_1/design_1_bpsk_mapper_0_1.xci">
+          <Proxy FileSetName="design_1_bpsk_mapper_0_1"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="design_1.bd" FileRelPathName="ip/design_1_cic_compiler_0_0/design_1_cic_compiler_0_0.xci">
+          <Proxy FileSetName="design_1_cic_compiler_0_0"/>
+        </CompFileExtendedInfo>
+      </File>
+      <File Path="$PGENDIR/sources_1/bd/design_1/hdl/design_1_wrapper.v">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/aes_stream_top_de.v">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/aes_stream_top_en.v">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/aes_top_de.v">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/inv_sbox.v">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/inv_subbytes.v">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/mixcolumns.v">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sources_1/new/shiftrows.v">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_SimpleDualPortRAM_generic.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_SimpleDualPortRAM_generic.vhd"/>
           <Attr Name="ImportTime" Val="1775752161"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -207,6 +262,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_fifo_data.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_fifo_data.vhd"/>
           <Attr Name="ImportTime" Val="1775752162"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -215,6 +271,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_axi4_stream_slave.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_axi4_stream_slave.vhd"/>
           <Attr Name="ImportTime" Val="1775752162"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -223,6 +280,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_reset_sync.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_reset_sync.vhd"/>
           <Attr Name="ImportTime" Val="1775752161"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -231,6 +289,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_pkg.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_pkg.vhd"/>
           <Attr Name="ImportTime" Val="1775752162"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -239,6 +298,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_addr_decoder.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_addr_decoder.vhd"/>
           <Attr Name="ImportTime" Val="1775752162"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -247,6 +307,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_axi_lite_module.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_axi_lite_module.vhd"/>
           <Attr Name="ImportTime" Val="1775752162"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -255,6 +316,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_axi_lite.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_axi_lite.vhd"/>
           <Attr Name="ImportTime" Val="1775752162"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -263,6 +325,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_src_Step_Size_Adaptor1.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_src_Step_Size_Adaptor1.vhd"/>
           <Attr Name="ImportTime" Val="1775752143"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -271,6 +334,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_src_ADPCM_Decoder.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_src_ADPCM_Decoder.vhd"/>
           <Attr Name="ImportTime" Val="1775752143"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -279,6 +343,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_dut.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_dut.vhd"/>
           <Attr Name="ImportTime" Val="1775752161"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -287,6 +352,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_fifo_data_OUT.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_fifo_data_OUT.vhd"/>
           <Attr Name="ImportTime" Val="1775752161"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -295,6 +361,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_SimpleDualPortRAM_singlebit.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_SimpleDualPortRAM_singlebit.vhd"/>
           <Attr Name="ImportTime" Val="1775752161"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -303,6 +370,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_fifo_TLAST_OUT.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_fifo_TLAST_OUT.vhd"/>
           <Attr Name="ImportTime" Val="1775752161"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -311,6 +379,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_axi4_stream_master.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip_axi4_stream_master.vhd"/>
           <Attr Name="ImportTime" Val="1775752161"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -319,6 +388,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_de/hdlsrc/dspdltmd/ADPCMDeco_ip.vhd"/>
           <Attr Name="ImportTime" Val="1775752162"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -327,6 +397,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_SimpleDualPortRAM_generic.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_SimpleDualPortRAM_generic.vhd"/>
           <Attr Name="ImportTime" Val="1775751920"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -335,6 +406,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_fifo_data.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_fifo_data.vhd"/>
           <Attr Name="ImportTime" Val="1775751920"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -343,6 +415,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_axi4_stream_slave.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_axi4_stream_slave.vhd"/>
           <Attr Name="ImportTime" Val="1775751920"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -351,6 +424,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_reset_sync.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_reset_sync.vhd"/>
           <Attr Name="ImportTime" Val="1775751920"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -359,6 +433,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_pkg.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_pkg.vhd"/>
           <Attr Name="ImportTime" Val="1775751920"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -367,6 +442,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_addr_decoder.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_addr_decoder.vhd"/>
           <Attr Name="ImportTime" Val="1775751920"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -375,6 +451,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_axi_lite_module.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_axi_lite_module.vhd"/>
           <Attr Name="ImportTime" Val="1775751920"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -383,6 +460,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_axi_lite.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_axi_lite.vhd"/>
           <Attr Name="ImportTime" Val="1775751920"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -391,6 +469,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_src_Step_Size_Adaptor1.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_src_Step_Size_Adaptor1.vhd"/>
           <Attr Name="ImportTime" Val="1775751907"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -399,6 +478,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_src_ADPCM_Decoder.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_src_ADPCM_Decoder.vhd"/>
           <Attr Name="ImportTime" Val="1775751907"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -407,6 +487,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_src_ADPCM_Encoder1.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_src_ADPCM_Encoder1.vhd"/>
           <Attr Name="ImportTime" Val="1775751907"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -415,6 +496,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_dut.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_dut.vhd"/>
           <Attr Name="ImportTime" Val="1775751920"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -423,6 +505,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_fifo_data_OUT.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_fifo_data_OUT.vhd"/>
           <Attr Name="ImportTime" Val="1775751920"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -431,6 +514,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_SimpleDualPortRAM_singlebit.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_SimpleDualPortRAM_singlebit.vhd"/>
           <Attr Name="ImportTime" Val="1775751920"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -439,6 +523,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_fifo_TLAST_OUT.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_fifo_TLAST_OUT.vhd"/>
           <Attr Name="ImportTime" Val="1775751920"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -447,6 +532,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_axi4_stream_master.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip_axi4_stream_master.vhd"/>
           <Attr Name="ImportTime" Val="1775751920"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -455,6 +541,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/imports/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip.vhd">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="ImportPath" Val="$PPRDIR/../../DownloadD/New folder/adpcm_en/hdlsrc/dspdltmd/ADPCMEnco_ip.vhd"/>
           <Attr Name="ImportTime" Val="1775751920"/>
           <Attr Name="UsedIn" Val="synthesis"/>
@@ -463,6 +550,7 @@
       </File>
       <File Path="$PSRCDIR/sources_1/new/dut_top.v">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
@@ -471,6 +559,18 @@
       <File Path="$PPRDIR/../../xilinxprojects/project_3/ip/aes_en/component.xml">
         <FileInfo SFType="IPXACT"/>
       </File>
+      <File Path="$PPRDIR/rrc_filter.coe">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="c:/Users/Admin/Documents/MATLAB/fir_audio_filter.coe">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
       <Config>
         <Option Name="DesignMode" Val="RTL"/>
         <Option Name="TopModule" Val="design_1_wrapper"/>
@@ -478,14 +578,52 @@
     </FileSet>
     <FileSet Name="constrs_1" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
       <Filter Type="Constrs"/>
+      <File Path="$PPRDIR/dac3171_constraints.xdc">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+        </FileInfo>
+      </File>
       <Config>
+        <Option Name="TargetConstrsFile" Val="$PPRDIR/dac3171_constraints.xdc"/>
         <Option Name="ConstrsType" Val="XDC"/>
       </Config>
     </FileSet>
     <FileSet Name="sim_1" Type="SimulationSrcs" RelSrcDir="$PSRCDIR/sim_1" RelGenDir="$PGENDIR/sim_1">
       <Filter Type="Srcs"/>
+      <File Path="$PSRCDIR/sim_1/new/tb_aes_file_loopback.v">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sim_1/new/fir.vhd">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sim_1/new/tb_aes_loopback.v">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
+      <File Path="$PSRCDIR/sim_1/new/tb_prf_hopper.v">
+        <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="implementation"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
       <File Path="$PSRCDIR/sim_1/new/tb.v">
         <FileInfo>
+          <Attr Name="AutoDisabled" Val="1"/>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
@@ -493,7 +631,7 @@
       </File>
       <Config>
         <Option Name="DesignMode" Val="RTL"/>
-        <Option Name="TopModule" Val="adpcm_aes_tb"/>
+        <Option Name="TopModule" Val="tb_aes_file_loopback"/>
         <Option Name="TopLib" Val="xil_defaultlib"/>
         <Option Name="TransportPathDelay" Val="0"/>
         <Option Name="TransportIntDelay" Val="0"/>
@@ -511,15 +649,39 @@
         <Option Name="TopAutoSet" Val="TRUE"/>
       </Config>
     </FileSet>
-    <FileSet Name="design_1_ADPCMDeco_ip_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/design_1_ADPCMDeco_ip_0_0" RelGenDir="$PGENDIR/design_1_ADPCMDeco_ip_0_0">
+    <FileSet Name="design_1_fir_compiler_1_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/design_1_fir_compiler_1_0" RelGenDir="$PGENDIR/design_1_fir_compiler_1_0">
       <Config>
-        <Option Name="TopModule" Val="design_1_ADPCMDeco_ip_0_0"/>
+        <Option Name="TopModule" Val="design_1_fir_compiler_1_0"/>
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
     </FileSet>
-    <FileSet Name="design_1_ADPCMEnco_ip_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/design_1_ADPCMEnco_ip_0_0" RelGenDir="$PGENDIR/design_1_ADPCMEnco_ip_0_0">
+    <FileSet Name="design_1_cic_compiler_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/design_1_cic_compiler_0_0" RelGenDir="$PGENDIR/design_1_cic_compiler_0_0">
       <Config>
-        <Option Name="TopModule" Val="design_1_ADPCMEnco_ip_0_0"/>
+        <Option Name="TopModule" Val="design_1_cic_compiler_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="design_1_loopback_rx_wrapper_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/design_1_loopback_rx_wrapper_0_0" RelGenDir="$PGENDIR/design_1_loopback_rx_wrapper_0_0">
+      <Config>
+        <Option Name="TopModule" Val="design_1_loopback_rx_wrapper_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="design_1_aes_ccm_stream_wrapp_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/design_1_aes_ccm_stream_wrapp_0_0" RelGenDir="$PGENDIR/design_1_aes_ccm_stream_wrapp_0_0">
+      <Config>
+        <Option Name="TopModule" Val="design_1_aes_ccm_stream_wrapp_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="design_1_prf_hopper_top_0_0" Type="BlockSrcs" RelSrcDir="$PSRCDIR/design_1_prf_hopper_top_0_0" RelGenDir="$PGENDIR/design_1_prf_hopper_top_0_0">
+      <Config>
+        <Option Name="TopModule" Val="design_1_prf_hopper_top_0_0"/>
+        <Option Name="UseBlackboxStub" Val="1"/>
+      </Config>
+    </FileSet>
+    <FileSet Name="design_1_bpsk_mapper_0_1" Type="BlockSrcs" RelSrcDir="$PSRCDIR/design_1_bpsk_mapper_0_1" RelGenDir="$PGENDIR/design_1_bpsk_mapper_0_1">
+      <Config>
+        <Option Name="TopModule" Val="design_1_bpsk_mapper_0_1"/>
         <Option Name="UseBlackboxStub" Val="1"/>
       </Config>
     </FileSet>
@@ -557,7 +719,27 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="design_1_ADPCMDeco_ip_0_0_synth_1" Type="Ft3:Synth" SrcSet="design_1_ADPCMDeco_ip_0_0" Part="xc7z020clg484-1" ConstrsSet="design_1_ADPCMDeco_ip_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/design_1_ADPCMDeco_ip_0_0_synth_1" IncludeInArchive="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/design_1_ADPCMDeco_ip_0_0_synth_1">
+    <Run Id="design_1_fir_compiler_1_0_synth_1" Type="Ft3:Synth" SrcSet="design_1_fir_compiler_1_0" Part="xc7z020clg484-1" ConstrsSet="design_1_fir_compiler_1_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/design_1_fir_compiler_1_0_synth_1" IncludeInArchive="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/design_1_fir_compiler_1_0_synth_1">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2020"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2020"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="design_1_cic_compiler_0_0_synth_1" Type="Ft3:Synth" SrcSet="design_1_cic_compiler_0_0" Part="xc7z020clg484-1" ConstrsSet="design_1_cic_compiler_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/design_1_cic_compiler_0_0_synth_1" IncludeInArchive="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/design_1_cic_compiler_0_0_synth_1">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2020"/>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2020"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="design_1_loopback_rx_wrapper_0_0_synth_1" Type="Ft3:Synth" SrcSet="design_1_loopback_rx_wrapper_0_0" Part="xc7z020clg484-1" ConstrsSet="design_1_loopback_rx_wrapper_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/design_1_loopback_rx_wrapper_0_0_synth_1" IncludeInArchive="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/design_1_loopback_rx_wrapper_0_0_synth_1">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2020">
           <Desc>Vivado Synthesis Defaults</Desc>
@@ -569,7 +751,31 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="design_1_ADPCMEnco_ip_0_0_synth_1" Type="Ft3:Synth" SrcSet="design_1_ADPCMEnco_ip_0_0" Part="xc7z020clg484-1" ConstrsSet="design_1_ADPCMEnco_ip_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/design_1_ADPCMEnco_ip_0_0_synth_1" IncludeInArchive="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/design_1_ADPCMEnco_ip_0_0_synth_1">
+    <Run Id="design_1_aes_ccm_stream_wrapp_0_0_synth_1" Type="Ft3:Synth" SrcSet="design_1_aes_ccm_stream_wrapp_0_0" Part="xc7z020clg484-1" ConstrsSet="design_1_aes_ccm_stream_wrapp_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/design_1_aes_ccm_stream_wrapp_0_0_synth_1" IncludeInArchive="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/design_1_aes_ccm_stream_wrapp_0_0_synth_1">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2020">
+          <Desc>Vivado Synthesis Defaults</Desc>
+        </StratHandle>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2020"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="design_1_prf_hopper_top_0_0_synth_1" Type="Ft3:Synth" SrcSet="design_1_prf_hopper_top_0_0" Part="xc7z020clg484-1" ConstrsSet="design_1_prf_hopper_top_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/design_1_prf_hopper_top_0_0_synth_1" IncludeInArchive="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/design_1_prf_hopper_top_0_0_synth_1">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2020">
+          <Desc>Vivado Synthesis Defaults</Desc>
+        </StratHandle>
+        <Step Id="synth_design"/>
+      </Strategy>
+      <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2020"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="design_1_bpsk_mapper_0_1_synth_1" Type="Ft3:Synth" SrcSet="design_1_bpsk_mapper_0_1" Part="xc7z020clg484-1" ConstrsSet="design_1_bpsk_mapper_0_1" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" Dir="$PRUNDIR/design_1_bpsk_mapper_0_1_synth_1" IncludeInArchive="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/design_1_bpsk_mapper_0_1_synth_1">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2020">
           <Desc>Vivado Synthesis Defaults</Desc>
@@ -595,11 +801,45 @@
         <Step Id="write_bitstream"/>
       </Strategy>
       <GeneratedRun Dir="$PRUNDIR" File="gen_run.xml"/>
+      <ReportStrategy Name="Performance Explore Reports" Flow="Vivado Implementation 2020"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="design_1_fir_compiler_1_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg484-1" ConstrsSet="design_1_fir_compiler_1_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="design_1_fir_compiler_1_0_synth_1" IncludeInArchive="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/design_1_fir_compiler_1_0_impl_1">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2020"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
       <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2020"/>
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="design_1_ADPCMDeco_ip_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg484-1" ConstrsSet="design_1_ADPCMDeco_ip_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="design_1_ADPCMDeco_ip_0_0_synth_1" IncludeInArchive="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/design_1_ADPCMDeco_ip_0_0_impl_1">
+    <Run Id="design_1_cic_compiler_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg484-1" ConstrsSet="design_1_cic_compiler_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="design_1_cic_compiler_0_0_synth_1" IncludeInArchive="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/design_1_cic_compiler_0_0_impl_1">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2020"/>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2020"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="design_1_loopback_rx_wrapper_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg484-1" ConstrsSet="design_1_loopback_rx_wrapper_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="design_1_loopback_rx_wrapper_0_0_synth_1" IncludeInArchive="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/design_1_loopback_rx_wrapper_0_0_impl_1">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2020">
           <Desc>Default settings for Implementation.</Desc>
@@ -618,7 +858,45 @@
       <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
       <RQSFiles/>
     </Run>
-    <Run Id="design_1_ADPCMEnco_ip_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg484-1" ConstrsSet="design_1_ADPCMEnco_ip_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="design_1_ADPCMEnco_ip_0_0_synth_1" IncludeInArchive="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/design_1_ADPCMEnco_ip_0_0_impl_1">
+    <Run Id="design_1_aes_ccm_stream_wrapp_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg484-1" ConstrsSet="design_1_aes_ccm_stream_wrapp_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="design_1_aes_ccm_stream_wrapp_0_0_synth_1" IncludeInArchive="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/design_1_aes_ccm_stream_wrapp_0_0_impl_1">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2020">
+          <Desc>Default settings for Implementation.</Desc>
+        </StratHandle>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2020"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="design_1_prf_hopper_top_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg484-1" ConstrsSet="design_1_prf_hopper_top_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="design_1_prf_hopper_top_0_0_synth_1" IncludeInArchive="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/design_1_prf_hopper_top_0_0_impl_1">
+      <Strategy Version="1" Minor="2">
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2020">
+          <Desc>Default settings for Implementation.</Desc>
+        </StratHandle>
+        <Step Id="init_design"/>
+        <Step Id="opt_design"/>
+        <Step Id="power_opt_design"/>
+        <Step Id="place_design"/>
+        <Step Id="post_place_power_opt_design"/>
+        <Step Id="phys_opt_design"/>
+        <Step Id="route_design"/>
+        <Step Id="post_route_phys_opt_design"/>
+        <Step Id="write_bitstream"/>
+      </Strategy>
+      <ReportStrategy Name="Vivado Implementation Default Reports" Flow="Vivado Implementation 2020"/>
+      <Report Name="ROUTE_DESIGN.REPORT_METHODOLOGY" Enabled="1"/>
+      <RQSFiles/>
+    </Run>
+    <Run Id="design_1_bpsk_mapper_0_1_impl_1" Type="Ft2:EntireDesign" Part="xc7z020clg484-1" ConstrsSet="design_1_bpsk_mapper_0_1" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="design_1_bpsk_mapper_0_1_synth_1" IncludeInArchive="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/design_1_bpsk_mapper_0_1_impl_1">
       <Strategy Version="1" Minor="2">
         <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2020">
           <Desc>Default settings for Implementation.</Desc>

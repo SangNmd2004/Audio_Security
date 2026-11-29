@@ -1,0 +1,5 @@
+HOST_TEST_PASS full_word_count (mock only)
+HOST_TEST_PASS bad_ID (mock only)
+HOST_TEST_PASS SIM_rejected (mock only)
+HOST_TEST_PASS late_fault_no_publish (mock only)
+HOST_TEST_PASS timeout_no_publish (mock only)

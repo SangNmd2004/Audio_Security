@@ -1,0 +1,6 @@
+{
+  "scripts/run_streaming_hardened.py": "e35035ec89bb547634b6d36faa9355ebbd4ea300124284748f896e038ec67282",
+  "scripts/run_streaming_board.py": "07424cc1be8203bc9e9f29dddc8b360bc231774ab77b9248dec14d3fe7f19e58",
+  "scripts/audio_reference.py": "f2eadc7be3a68b92f974be0b30c604ad33630611e8c365f03d08220e7637e7ae",
+  "scripts/run_rekey_v3_board.py": "8c08d13752250573d17fed1272a01a75ef61cd79fee21bbe80d8719b4a8c711c"
+}

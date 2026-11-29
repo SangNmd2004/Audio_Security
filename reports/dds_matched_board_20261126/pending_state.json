@@ -1,0 +1,9 @@
+{
+  "status": "CAPTURE_COMPLETE_BASELINE_RESTORED",
+  "SD_confirmation_received": true,
+  "board_programmed": true,
+  "captures_taken": 8,
+  "data_pairs": 32768,
+  "restored_file": "0:/AR0121.WAV",
+  "charts_created": false
+}

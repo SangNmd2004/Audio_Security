@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/XilinxProjects/project_3/research/paper_bpsk/beritelli_bpsk.v" into library work
+INFO: [VRFC 10-311] analyzing module beritelli_bpsk
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/XilinxProjects/project_3/reports/paper_bpsk_reconstruction_20261125/simulation_235522/tb_paper_bpsk.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_paper_bpsk

@@ -1,0 +1,1 @@
+USER_REPORTED_BITSTREAM_COMPLETE; timing not independently checked; timing/DRC not rechecked at explicit user request; matching bit/LTX/XSA exported; not programmed yet

@@ -1,0 +1,12 @@
+{
+  "status": "PROPERTY_FIX_AND_RESUME_READY",
+  "test_scope": [
+    "mock file-property contract",
+    "real Vivado2020.2 import19/3 with VHDL2008/Tcl/disabledXDC",
+    "real Vivado2020.2 repeated resume property application without duplicate imports",
+    "Tcl syntax"
+  ],
+  "user_project": "D:/PVHop/pvhop.xpr",
+  "user_project_modified_by_agent": false,
+  "build_started": false
+}

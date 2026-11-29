@@ -1,0 +1,2 @@
+DEBUG_HUB20_ERROR=ERROR: [Vivado 12-4845] Unable to run command 'implement_debug_core' in read only project.
+

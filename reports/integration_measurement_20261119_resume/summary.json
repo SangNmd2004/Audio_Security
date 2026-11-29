@@ -1,0 +1,126 @@
+{
+  "status": "COMPLETE_PCM_VERIFIED",
+  "planned_pairs": 15,
+  "completed_runs": 31,
+  "bundle": "D:\\XilinxProjects\\project_3\\build\\security\\streaming_hardened_deploy_20261118_171742\\manifest.json",
+  "bundle_sha256": "28243ea0716776997b061d26a8a089e52ab2bd46da826b9f223d119e010b158d",
+  "updated_at": "2026-11-19T09:30:30.508388+07:00",
+  "negative_control_receipt": "D:\\XilinxProjects\\project_3\\build\\security\\rekey_v3_board_runs\\hardened_20261119_090519_22c4b877\\result.json",
+  "error": null,
+  "groups": {
+    "baseline": {
+      "n": 15,
+      "metrics": {
+        "elapsed_us": {
+          "min": 2839792,
+          "median": 2839960.0,
+          "p95": 2875755.2,
+          "max": 2877991,
+          "mean": 2847268.0
+        },
+        "max_gap_us": {
+          "min": 11501,
+          "median": 23203.0,
+          "p95": 44707.7,
+          "max": 46394,
+          "mean": 23126.466666666667
+        },
+        "keygen_us": {
+          "min": 1634,
+          "median": 1636.0,
+          "p95": 1637.0,
+          "max": 1637,
+          "mean": 1635.7333333333333
+        },
+        "encaps_us": {
+          "min": 1826,
+          "median": 1827.0,
+          "p95": 1828.3,
+          "max": 1829,
+          "mean": 1826.7333333333333
+        },
+        "decaps_us": {
+          "min": 2063,
+          "median": 2065.0,
+          "p95": 2066.3,
+          "max": 2067,
+          "mean": 2064.8
+        },
+        "kem_us": {
+          "min": 5525,
+          "median": 5527.0,
+          "p95": 5532.0,
+          "max": 5532,
+          "mean": 5528.2
+        },
+        "init_kdf_us": {
+          "min": 200,
+          "median": 201.0,
+          "p95": 201.0,
+          "max": 201,
+          "mean": 200.53333333333333
+        }
+      }
+    },
+    "rekey": {
+      "n": 15,
+      "metrics": {
+        "elapsed_us": {
+          "min": 2839760,
+          "median": 2839923.0,
+          "p95": 3044912.9999999995,
+          "max": 3441428,
+          "mean": 2883084.4
+        },
+        "max_gap_us": {
+          "min": 11481,
+          "median": 15445.0,
+          "p95": 72809.9999999999,
+          "max": 138085,
+          "mean": 29393.933333333334
+        },
+        "keygen_us": {
+          "min": 1634,
+          "median": 1636.0,
+          "p95": 1645.0,
+          "max": 1659,
+          "mean": 1637.4
+        },
+        "encaps_us": {
+          "min": 1826,
+          "median": 1827.0,
+          "p95": 1834.3,
+          "max": 1849,
+          "mean": 1828.2666666666667
+        },
+        "decaps_us": {
+          "min": 2063,
+          "median": 2065.0,
+          "p95": 2072.6,
+          "max": 2088,
+          "mean": 2066.133333333333
+        },
+        "kem_us": {
+          "min": 5525,
+          "median": 5529.0,
+          "p95": 5551.9,
+          "max": 5596,
+          "mean": 5532.733333333334
+        },
+        "init_kdf_us": {
+          "min": 200,
+          "median": 201.0,
+          "p95": 201.0,
+          "max": 201,
+          "mean": 200.73333333333332
+        }
+      }
+    }
+  },
+  "cohort": "after SD removal, read-only PC backup and card reinsertion; no SD content modifications",
+  "parent_report": "reports/integration_measurement_20261119/REPORT.md",
+  "pc_wav_status": "ALL_PCM_PASS",
+  "pc_wavs_verified": 63,
+  "pc_verified_samples": 78657579,
+  "failed_main_attempts_across_cohorts": 1
+}

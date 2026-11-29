@@ -1,0 +1,51 @@
+{
+  "status": "FROZEN_BEFORE_MEASUREMENT",
+  "scope": "New-bit rekey pilot only; PRF enabled in both arms, no PRF-ablation claim",
+  "bundle": "D:\\XilinxProjects\\project_3\\reports\\new_image_board_20261125_231625\\manifest.json",
+  "bit_sha256": "046b2ea1632202718acf1f06eee7cac03d1f332323aeab10f9fb0cc2c06ff42d",
+  "input": "D:\\XilinxProjects\\project_3\\Measure\\input.wav",
+  "input_sha256": "88638e63464f47b57ab3af6f54f105302e122eac484892872ea6f32fb81f1c99",
+  "expected": {
+    "samples": 1248533,
+    "sample_rate": 48000,
+    "input_crc32": "91b24bc7",
+    "output_crc32": "8c2eec53"
+  },
+  "planned_pairs": 3,
+  "schedule": [
+    [
+      0,
+      3
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      0,
+      3
+    ]
+  ],
+  "restoration_rekeys": 0,
+  "source_clock_nominal_Hz": 20000000,
+  "DDS_clock_nominal_Hz": 200000000,
+  "TX_period_register": 199999,
+  "source_cycles_per_hop": 200000,
+  "nominal_hops_per_second": 100,
+  "IF_Hz": [
+    10000000,
+    30000000
+  ],
+  "channels": 64,
+  "fresh_KEM_each_run": true,
+  "pass_criteria": [
+    "39040 authenticated frames; zero MAC errors; correct CRC/sample/block/sequence counts",
+    "Rekey epochs2,3,4; observed-target in0..1; arm/switch busy3; targets spaced16slots",
+    "Final board quiesced; keys epoch and status valid/idle; raw UART matches receipt"
+  ],
+  "stop_policy": "Stop on first failure; keep all attempts; no automatic retry. Never reset if quiescence/files-closed not confirmed.",
+  "statistics": "Pilot descriptive values and paired deltas only; no CI/P99 or 30-pair replacement",
+  "old_cohort": "19Nov30pairs are a separate completed cohort, not pooled with new bit",
+  "SD": "No manual card movement required for pilot; each success writes a new WAV; PC WAV verification pending",
+  "PRF_gap": "No production V3 PRF bypass/trace-replay control identified. Isolated PRF cost requires a separate declared control and matching hop schedule."
+}

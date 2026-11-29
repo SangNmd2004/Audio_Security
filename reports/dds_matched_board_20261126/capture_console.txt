@@ -1,0 +1,57 @@
+
+****** Vivado v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source {D:\XilinxProjects\project_3\research\dds_matched\capture_board.tcl} -notrace
+INFO: [Labtools 27-2285] Connecting to hw_server url TCP:localhost:3121
+INFO: [Labtools 27-3415] Connecting to cs_server url TCP:localhost:3042
+INFO: [Labtools 27-3417] Launching cs_server...
+INFO: [Labtools 27-2221] Launch Output:
+
+
+******** Xilinx cs_server v2020.2
+  ****** Build date   : Nov 04 2020-04:02:56
+    **** Build number : 2020.2.1604437376
+      ** Copyright 2017-2020 Xilinx, Inc. All Rights Reserved.
+
+
+
+connect_hw_server: Time (s): cpu = 00:00:00 ; elapsed = 00:00:09 . Memory (MB): peak = 1108.160 ; gain = 0.000
+INFO: [Labtoolstcl 44-466] Opening hw_target localhost:3121/xilinx_tcf/Digilent/210203B7068FA
+INFO: [Labtools 27-2302] Device xc7z020 (JTAG device index = 1) is programmed with a design that has 1 ILA core(s).
+refresh_hw_device: Time (s): cpu = 00:00:03 ; elapsed = 00:00:07 . Memory (MB): peak = 2161.945 ; gain = 1053.785
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Nov-26 14:06:42
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Nov-26 14:06:42
+MATCHED_CAPTURE_EXPORTED=sweep_a
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Nov-26 14:06:42
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Nov-26 14:06:42
+MATCHED_CAPTURE_EXPORTED=tone53_a
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Nov-26 14:06:42
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Nov-26 14:06:42
+MATCHED_CAPTURE_EXPORTED=tone73_a
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Nov-26 14:06:42
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Nov-26 14:06:42
+MATCHED_CAPTURE_EXPORTED=tone151_a
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Nov-26 14:06:42
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Nov-26 14:06:42
+MATCHED_CAPTURE_EXPORTED=sweep_b
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Nov-26 14:06:43
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Nov-26 14:06:43
+MATCHED_CAPTURE_EXPORTED=tone53_b
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Nov-26 14:06:43
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Nov-26 14:06:43
+MATCHED_CAPTURE_EXPORTED=tone73_b
+INFO: [Labtools 27-1964] The ILA core 'hw_ila_1' trigger was armed at 2026-Nov-26 14:06:43
+INFO: [Labtools 27-1966] The ILA core 'hw_ila_1' triggered at 2026-Nov-26 14:06:43
+MATCHED_CAPTURE_EXPORTED=tone151_b
+INFO: [Labtoolstcl 44-464] Closing hw_target localhost:3121/xilinx_tcf/Digilent/210203B7068FA
+****** Webtalk v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source D:/XilinxProjects/project_3/.Xil/Vivado-25728-Admin-PC/webtalk/labtool_webtalk.tcl -notrace
+INFO: [Common 17-206] Exiting Webtalk at Thu Nov 26 14:06:45 2026...
+INFO: [Common 17-206] Exiting Vivado at Thu Nov 26 14:06:45 2026...

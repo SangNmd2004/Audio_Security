@@ -31,3 +31,35 @@ fpga_hops.txt
 ref_hops.txt
 __pycache__/
 *.pyc
+
+# Acquisition/deployment artifacts: retained locally, not published.
+*.wav
+*.WAV
+*.wdb
+*.vcd
+*.vvp
+*.elf
+*.exe
+*.dll
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+*.ilk
+*.bak
+*.backup
+.pytest_cache/
+/PQClean/
+**/.git/
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
+
+# Preserve textual experimental evidence.
+!/reports/**/uart*.txt
+!/reports/**/*.log
+!/reports/**/*.jou
+!/reports/**/*.str

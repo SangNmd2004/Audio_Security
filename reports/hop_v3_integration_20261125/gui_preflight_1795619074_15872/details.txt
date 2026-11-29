@@ -1,0 +1,5 @@
+PROJECT=D:/PVHop/pvhop.xpr
+PS7_XDC_COUNT=1
+SYNTH_STATUS=synth_design Complete!
+IMPL_STATUS=write_bitstream Complete!
+SCOPE=Ready to launch synthesis; new timing/DRC/board behavior unverified

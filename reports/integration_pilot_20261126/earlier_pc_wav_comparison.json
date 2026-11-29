@@ -1,0 +1,68 @@
+{
+  "SD_modified": false,
+  "files": [
+    {
+      "file": "AR0105.WAV",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0106.WAV",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0107.WAV",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0108.WAV",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0109.WAV",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0110.WAV",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0111.WAV",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0112.WAV",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    },
+    {
+      "file": "AR0113.WAV",
+      "status": "EXACT_PCM_PASS",
+      "samples": 1248533,
+      "mismatches": 0,
+      "sha256": "c27051595988d657347e54b1fe43c66eb2c25f603069afcb94ac2fec9e1a42fc"
+    }
+  ]
+}

@@ -19,6 +19,10 @@ TEST_SCRIPTS = [
     "tests/test_t5_t7_metrics.py",
     "tests/test_sd_stall_and_orphan.py",
     "tests/test_forward_secrecy_ratchet.py",
+    "tests/test_sd_stream_worker.py",
+    "tests/test_stream_file_faults.py",
+    "tests/test_stream_arm_faults.py",
+    "tests/test_streaming_hardened_runner.py",
 ]
 
 def run_test(script_path: str):

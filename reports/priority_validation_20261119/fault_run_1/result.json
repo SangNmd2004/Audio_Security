@@ -1,0 +1,11 @@
+{
+  "kind": 1,
+  "status": "CONTROLLED_DRIVER_FAULT_PASS",
+  "scope": "on-board controlled driver-return injection, not physical media/DMA hardware fault",
+  "bundle": "D:\\XilinxProjects\\project_3\\reports\\priority_validation_20261119\\fault_bundle_1\\manifest.json",
+  "fail_phase": 4,
+  "auth_err": 0,
+  "board_quiesced": true,
+  "files_closed": true,
+  "injection": "[PV_FAULT] KIND=1 OP=read CALL=80"
+}

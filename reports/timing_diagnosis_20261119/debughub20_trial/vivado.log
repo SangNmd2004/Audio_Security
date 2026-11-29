@@ -1,0 +1,125 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Thu Nov 19 14:23:08 2026
+# Process ID: 29236
+# Current directory: C:/Users/Admin/Downloads/boardgamade_lan_alpha_v0.1-20261118T105346Z-1-001/boardgamade_lan_alpha_v0.1
+# Command line: vivado.exe -mode batch -source D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\debughub20_trial\implement.tcl -log D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\debughub20_trial\vivado.log -journal D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\debughub20_trial\vivado.jou
+# Log file: D:/XilinxProjects/project_3/reports/timing_diagnosis_20261119/debughub20_trial/vivado.log
+# Journal file: D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\debughub20_trial\vivado.jou
+#-----------------------------------------------------------
+source {D:\XilinxProjects\project_3\reports\timing_diagnosis_20261119\debughub20_trial\implement.tcl}
+# set out {D:/XilinxProjects/project_3/reports/timing_diagnosis_20261119/debughub20_trial}
+# set fh [open "$out/status.txt" w]
+# proc emit {s} {global fh;puts $fh $s;flush $fh;puts $s}
+# if {[catch {
+# set_param general.maxThreads 1
+# open_checkpoint {D:/PVHop/pvhop.runs/synth_1/design_1_wrapper.dcp}
+# set core [get_debug_cores -quiet dbg_hub]
+# if {[llength $core]!=1} {error "Expected one dbg_hub"}
+# set slow [get_clocks -quiet clk_fpga_0]
+# if {[llength $slow]!=1 || abs([get_property PERIOD $slow]-50.0)>0.001} {error "Expected 20MHz clk_fpga_0"}
+# set fast [get_clocks -quiet clk_fpga_1]
+# if {[llength $fast]!=1 || abs([get_property PERIOD $fast]-5.0)>0.001} {error "Expected unchanged 200MHz clk_fpga_1"}
+# set candidates {}
+# foreach buffer [get_cells -hierarchical -filter {REF_NAME =~ BUFG*}] {
+#  foreach pin [get_pins -of_objects $buffer -filter {DIRECTION == OUT}] {
+#   foreach net [get_nets -of_objects $pin] {
+#    if {[lsearch -exact [get_clocks -of_objects $net] clk_fpga_0]>=0} {lappend candidates $net}
+#   }
+#  }
+# }
+# set candidates [lsort -unique $candidates]
+# emit "DEBUG_HUB_20MHZ_CANDIDATES=$candidates"
+# if {[llength $candidates]!=1} {error "Expected one buffered 20MHz net"}
+# connect_debug_port dbg_hub/clk $candidates
+# set_property C_CLK_INPUT_FREQ_HZ 20000000 $core
+# set_property C_ENABLE_CLK_DIVIDER false $core
+# emit "DEBUG_HUB_CONNECTION_CONFIGURED; processing/sample clocks unchanged"
+# opt_design
+# set cells [get_cells -hierarchical -filter {NAME =~ *G_1PIPE_IFACE.s_daddr_r_reg*}]
+# set clocknames {}
+# foreach pin [get_pins -of_objects $cells -filter {REF_PIN_NAME == C}] {
+#  foreach clock [get_clocks -of_objects $pin] {lappend clocknames $clock}
+# }
+# set clocknames [lsort -unique $clocknames]
+# emit "XSDB_ADDRESS_REGISTERS=[llength $cells] CLOCKS=$clocknames"
+# if {![llength $cells] || $clocknames ne {clk_fpga_0}} {error "XSDB clock preflight failed; no placement launched"}
+# write_checkpoint -force "$out/debughub20_opt.dcp"
+# emit "DEBUG_HUB_20MHZ_NETLIST_PREFLIGHT_PASS"
+# place_design -directive Explore
+# phys_opt_design -directive AggressiveFanoutOpt
+# route_design -directive Explore
+# phys_opt_design -directive AggressiveExplore
+# set setup [get_property SLACK [get_timing_paths -delay_type max -max_paths 1]]
+# set hold [get_property SLACK [get_timing_paths -delay_type min -max_paths 1]]
+# emit "FINAL SETUP=$setup HOLD=$hold"
+# foreach clock [get_clocks] {emit "FINAL CLOCK=$clock PERIOD=[get_property PERIOD $clock]"}
+# report_timing_summary -file "$out/final_timing.rpt"
+# report_utilization -file "$out/final_utilization.rpt"
+# report_drc -file "$out/final_drc.rpt"
+# write_checkpoint -force "$out/pvhop_debughub20_routed.dcp"
+# write_debug_probes -force "$out/pvhop_debughub20.ltx"
+# if {$setup>=0 && $hold>=0} {
+#  emit "SETUP_HOLD_PASS; review pulse-width, constraints coverage and DRC before bitstream"
+# } else {emit "DEBUG_HUB20_TIMING_NOT_CLOSED"}
+# close_design
+# } message]} {emit "DEBUG_HUB20_ERROR=$message";catch {close_design};close $fh;exit 1}
+Command: open_checkpoint D:/PVHop/pvhop.runs/synth_1/design_1_wrapper.dcp
+
+Starting open_checkpoint Task
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.033 . Memory (MB): peak = 1123.383 ; gain = 0.000
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.040 . Memory (MB): peak = 1123.383 ; gain = 0.000
+INFO: [Project 1-479] Netlist was created with Vivado 2020.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_ADPCMDeco_ip_0_0' instantiated as 'design_1_i/ADPCMDeco_ip_0' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:506]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_ADPCMEnco_ip_0_0' instantiated as 'design_1_i/ADPCMEnco_ip_0' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:535]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_aes_ccm_stream_wrapp_0_0' instantiated as 'design_1_i/aes_ccm_stream_wrapp_0' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:569]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_auto_cc_0' instantiated as 'design_1_i/ps7_0_axi_periph/m05_couplers/auto_cc' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:4903]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_auto_pc_0' instantiated as 'design_1_i/axi_mem_intercon/m00_couplers/auto_pc' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:4129]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_auto_pc_1' instantiated as 'design_1_i/ps7_0_axi_periph/s00_couplers/auto_pc' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:5632]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_auto_us_0' instantiated as 'design_1_i/axi_mem_intercon/s00_couplers/auto_us' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:5353]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_auto_us_1' instantiated as 'design_1_i/axi_mem_intercon/s01_couplers/auto_us' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:5845]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_auto_us_2' instantiated as 'design_1_i/axi_mem_intercon/s02_couplers/auto_us' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:6150]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_axi_dma_0_0' instantiated as 'design_1_i/axi_dma_0' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:598]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_axi_quad_spi_0_0' instantiated as 'design_1_i/axi_quad_spi_0' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:797]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_axis_broadcaster_0_0' instantiated as 'design_1_i/axis_broadcaster_0' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:825]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_axis_data_fifo_0_0' instantiated as 'design_1_i/axis_data_fifo_0' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:836]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_bpsk_mapper_0_0' instantiated as 'design_1_i/bpsk_mapper_0' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:845]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_cic_compiler_0_0' instantiated as 'design_1_i/cic_compiler_0' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:854]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_dds_compiler_0_0' instantiated as 'design_1_i/dds_compiler_0' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:860]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_fir_compiler_0_0' instantiated as 'design_1_i/fir_compiler_0' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:865]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_fir_compiler_1_0' instantiated as 'design_1_i/fir_compiler_1' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:872]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_hop_ila_dst_0' instantiated as 'design_1_i/hop_ila_dst' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:882]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_hop_ila_src_0' instantiated as 'design_1_i/hop_ila_src' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:928]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_hop_test_observer_0_0' instantiated as 'design_1_i/hop_test_observer_0' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:976]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_loopback_rx_wrapper_0_0' instantiated as 'design_1_i/loopback_rx_wrapper_0' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:991]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_mult_gen_0_0' instantiated as 'design_1_i/mult_gen_0' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:1018]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_prf_hopper_top_0_0' instantiated as 'design_1_i/prf_hopper_top_0' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:1023]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_proc_sys_reset_0_0' instantiated as 'design_1_i/proc_sys_reset_0' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:1051]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_processing_system7_0_0' instantiated as 'design_1_i/processing_system7_0' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:1058]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_rst_ps7_0_50M_0' instantiated as 'design_1_i/rst_ps7_0_50M' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:1377]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_security_trng_axi_0_0' instantiated as 'design_1_i/security_trng_axi_0' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:1384]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_selectio_wiz_0_0' instantiated as 'design_1_i/selectio_wiz_0' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:1406]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_system_ila_0_0' instantiated as 'design_1_i/system_ila_0' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:1412]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_system_ila_1_0' instantiated as 'design_1_i/system_ila_1' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:1431]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_system_ila_2_0' instantiated as 'design_1_i/system_ila_2' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:1435]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_util_ds_buf_0_0' instantiated as 'design_1_i/util_ds_buf_0' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:1438]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_util_ds_buf_1_0' instantiated as 'design_1_i/util_ds_buf_1' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:1441]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_util_ds_buf_2_0' instantiated as 'design_1_i/util_ds_buf_2' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:1445]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_util_ds_buf_3_0' instantiated as 'design_1_i/util_ds_buf_3' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:1449]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_util_ds_buf_4_0' instantiated as 'design_1_i/util_ds_buf_4' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:1453]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_util_ds_buf_5_0' instantiated as 'design_1_i/util_ds_buf_5' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:1457]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_xbar_0' instantiated as 'design_1_i/axi_mem_intercon/xbar' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:2220]
+CRITICAL WARNING: [Project 1-486] Could not resolve non-primitive black box cell 'design_1_xbar_1' instantiated as 'design_1_i/ps7_0_axi_periph/xbar' [d:/PVHop/pvhop.gen/sources_1/bd/design_1/synth/design_1.v:3631]
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1123.383 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Project 1-604] Checkpoint was created with Vivado v2020.2 (64-bit) build 3064766
+open_checkpoint: Time (s): cpu = 00:00:08 ; elapsed = 00:00:10 . Memory (MB): peak = 1123.383 ; gain = 0.000
+DEBUG_HUB20_ERROR=Expected one dbg_hub
+INFO: [Common 17-206] Exiting Vivado at Thu Nov 19 14:23:22 2026...

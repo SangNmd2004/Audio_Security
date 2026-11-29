@@ -1,0 +1,11 @@
+{
+  "status": "RTL_PASS",
+  "unit": "loopback",
+  "board": false,
+  "symbols": 4096,
+  "frames": 128,
+  "rekeys": 3,
+  "auth_errors": 0,
+  "epoch_carry": "255->256 (accelerated initial state)",
+  "abort": "busy/armed, used session retained"
+}

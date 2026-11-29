@@ -1,0 +1,25 @@
+
+****** xsim v2020.2 (64-bit)
+  **** SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+  **** IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source xsim.dir/trng9_sim/xsim_script.tcl
+# xsim {trng9_sim} -autoloadwcfg -runall
+Vivado Simulator 2020.2
+Time resolution is 1 ps
+run -all
+XOR_CASE_PASS RO=1 zero/onehot/parity
+XOR_CASE_PASS RO=4 zero/onehot/parity
+XOR_CASE_PASS RO=8 zero/onehot/parity
+STREAM_CASE_PASS RO=1 DIV=2 words=35 bits=1120 frames=3 synthetic only
+FAULT_CASES_PASS RO=1 RCT/APT/overflow/restart
+STREAM_CASE_PASS RO=4 DIV=4 words=65 bits=2080 frames=3 synthetic only
+FAULT_CASES_PASS RO=4 RCT/APT/overflow/restart
+STREAM_CASE_PASS RO=8 DIV=1 words=31250 bits=1000000 frames=31 synthetic only
+FAULT_CASES_PASS RO=8 RCT/APT/overflow/restart
+TRNG9_RTL_PASS: synthetic logic only; no physical DMA/capture
+$finish called at time : 10041310 ns : File "D:/XilinxProjects/project_3/deliverables/TRNG-9_2026-11-08/test_trng9.sv" Line 108
+run: Time (s): cpu = 00:00:01 ; elapsed = 00:00:30 . Memory (MB): peak = 924.926 ; gain = 0.008
+exit
+INFO: [Common 17-206] Exiting xsim at Sun Nov  8 19:30:53 2026...

@@ -1,0 +1,52 @@
+{
+  "checked_date": "2026-11-17",
+  "reporting_period": "2026-11-01 through 2026-11-08; capture date not established by supplied metadata",
+  "files": {
+    "TRNG_STM32_REPORT.docx": {
+      "size": 27460,
+      "sha256": "20e111a2823bdc8269611246d82e2e20c6722577b8f4c99fd17bf0aee4a0f75a"
+    },
+    "trng_stm32_metadata.json": {
+      "size": 3552,
+      "sha256": "3f7975379a5e2ff9c228f6372b295e2409baac98ccc12be695e5d0d9eb569363"
+    },
+    "trng_stm32_metadata (1).json": {
+      "size": 3552,
+      "sha256": "3f7975379a5e2ff9c228f6372b295e2409baac98ccc12be695e5d0d9eb569363"
+    },
+    "trng_stm32_raw_1mbit.bin": {
+      "size": 173955,
+      "sha256": "a32132f0ed23e4c719f04f6ab31f212c6e4b6ec5cd813cc535e30ec804ac54d5"
+    }
+  },
+  "metadata_copies_identical": true,
+  "claimed": {
+    "total_packets_sent": 2000,
+    "total_packets_received": 2000,
+    "dropped_packets": 0,
+    "crc16_errors": 0,
+    "producer_samples_mcu": 1024000,
+    "total_physical_bits": 1024000,
+    "total_bytes": 128000,
+    "target_met": true,
+    "target_requirement": ">= 1.000.000 bit vật lý (tương đương >= 125.000 byte)",
+    "ones_count": 190508,
+    "zeros_count": 833492,
+    "ones_ratio": 0.186,
+    "dma_ownership_overruns": 0,
+    "timer_cc1of_overruns": 1,
+    "raw_file_name": "trng_stm32_raw_1mbit.bin",
+    "raw_file_sha256": "89D6279E3ECE89090BA87C2E99E7265ED7B19F2A930BC42B7C5C791397322460"
+  },
+  "actual_raw": {
+    "bytes": 173955,
+    "sha256": "a32132f0ed23e4c719f04f6ab31f212c6e4b6ec5cd813cc535e30ec804ac54d5",
+    "utf8_replacement_byte_sequences": 23010
+  },
+  "checks": {
+    "size_matches_metadata": false,
+    "sha256_matches_metadata": false,
+    "timer_cc1of_zero": false
+  },
+  "conclusion": "NOT_VERIFIED: provided raw differs in size/hash; overcapture reported; possible text conversion needs original binary. Firmware/UART log and capture date not supplied."
+}

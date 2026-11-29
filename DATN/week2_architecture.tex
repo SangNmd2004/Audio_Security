@@ -1,0 +1,107 @@
+% Nội dung 2/3: kiến trúc hiện tại; không dùng số đo RF cũ.
+\section{Kiến trúc và các lựa chọn kỹ thuật}
+\begin{frame}{Luồng loopback số đang kiểm chứng trên ZC702}
+\begin{center}
+\begin{tikzpicture}[node distance=0.45cm]
+\node[box,text width=2.35cm] (sd) {SD / RAM\\PCM16 mono};
+\node[box,text width=2.35cm,right=of sd] (dma) {AXI DMA\\MM2S};
+\node[box,text width=2.35cm,right=of dma] (ad) {ADPCM\\4 bit/mẫu};
+\node[box,text width=2.35cm,right=of ad] (tx) {TX\\AES-CCM};
+\node[box,text width=2.35cm,below=0.7cm of tx] (rx) {RX CCM\\Verify rồi release};
+\node[box,text width=2.35cm,left=of rx] (dec) {ADPCM decoder\\FIR};
+\node[box,text width=2.35cm,left=of dec] (rdma) {AXI DMA\\S2MM};
+\node[box,text width=2.35cm,left=of rdma] (out) {SD WAV\\Mô hình PC};
+\draw[flow] (sd)--(dma);\draw[flow] (dma)--(ad);\draw[flow] (ad)--(tx);\draw[flow] (tx)--(rx);
+\draw[flow] (rx)--(dec);\draw[flow] (dec)--(rdma);\draw[flow] (rdma)--(out);
+\end{tikzpicture}
+\end{center}
+\begin{itemize}
+\item PS quản lý FATFS, DMA, ML-KEM, HKDF và nạp khóa qua AXI-Lite.
+\item Nhánh phát số: BPSK, lọc/nội suy, DDS/mixer; hop CDC dùng handshake 20/200 MHz.
+\item Loopback trên không đi qua DAC, LO hoặc kênh RF.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Khung AES-128-CCM và tách miền PRF/CTR}
+\small
+\begin{block}{Khung cố định: 36 byte}
+Header/AAD: 4 byte \quad Payload ADPCM: 16 byte \quad Tag: 16 byte.\\
+Một payload chứa 32 mẫu ADPCM; RX đệm khung, chỉ nhả khi tag/header hợp lệ.
+\end{block}
+\[
+N=\underbrace{\mathrm{session}_{64}}_{8~\mathrm{byte}}\parallel
+\underbrace{\mathrm{sequence}_{31}\parallel\mathrm{epoch}_{1}}_{4~\mathrm{byte}}
+\]
+\begin{itemize}
+\item $k_{\rm hop}$, $k_{\rm enc}$: hai nhãn HKDF; byte đầu của PRF là \texttt{0x80}, counter CCM là \texttt{0x02}.
+\item Đã có kiểm thử tag sai, replay và cạn bộ đếm; mục tiêu là không tái dùng cặp khóa/nonce.
+\item \wait{Còn mở:} epoch 1-bit; cần epoch $\geq32$-bit và commit rekey theo slot.
+\end{itemize}
+\src{CCM tham chiếu [3], HKDF tham chiếu [4]. Thay đổi giao thức tiếp theo cần sửa đồng bộ TX/RX và firmware.}
+\end{frame}
+
+\begin{frame}{Nguồn ngẫu nhiên: từ RO-TRNG đến khóa phiên}
+\begin{block}{Chuỗi đã tích hợp}
+RO-TRNG trên PL $\rightarrow$ kiểm tra sức khỏe RCT/APT $\rightarrow$
+conditioning SHA-256 $\rightarrow$ HMAC-DRBG $\rightarrow$ ML-KEM và session.
+\end{block}
+\begin{itemize}
+\item Dùng neoTRNG với 8 nguồn RO; không tiếp tục dùng LCG hạt giống cố định.
+\item Provider xử lý hai khối raw độc lập, sinh seed 48 byte và xóa seed khi có lỗi.
+\item Đã kiểm thử lỗi entropy/timeout và lan truyền lỗi tới API sinh ngẫu nhiên.
+\item \wait{ASSESSED=0:} mặc định fail-closed; test lab bật chế độ danh định. Còn thiếu đánh giá môi trường và power-cycle board.
+\end{itemize}
+\src{Tích hợp/provider: \path{build/security/pl_provider_results.json}. Thống kê nguồn: \path{build/security/nist_results/assessment.json}.}
+\end{frame}
+
+\begin{frame}{Rekey: bảo toàn chuỗi mẫu, có điểm dừng điều phối}
+\begin{enumerate}
+\item Đọc khối 32.768 mẫu; thực hiện TX/RX DMA.
+\item Chờ hai chiều hoàn tất và kiểm tra đúng lượng dữ liệu nhận.
+\item Ghi/sync WAV ra SD, sau đó nạp pending key và commit RX rồi TX.
+\item Chạy khối kế tiếp; giữ nguyên trạng thái ADPCM/FIR giữa các lần đổi khóa.
+\end{enumerate}
+\begin{block}{Điều đã chứng minh}
+File đầu ra không mất mẫu do rekey trong bài test đã chạy, khớp mô hình và baseline.
+\end{block}
+\wait{Chưa chứng minh:} phát liên tục theo thời gian thực hoặc KEM chạy nền không gây khoảng nghỉ.
+\src{32.768 mẫu ở 48 kHz tương ứng 0,683 s nội dung audio; đây không phải thời gian xử lý khối đã đo.}
+\end{frame}
+
+\begin{frame}{Chọn kênh: 64 hop trải trên dải IF cấu hình}
+\small
+\[
+h_s=\mathrm{LSB}_6\!\left(\mathrm{AES}_{k_{\rm hop}}(D\parallel\mathrm{session}\parallel\mathrm{epoch}\parallel s)\right)
+\]
+\[
+\mathrm{FTW}(f)=\left\lfloor\frac{f\,2^{28}}{200\,000\,000}\right\rfloor,\quad
+\mathrm{FTW}_s=\mathrm{FTW}_{\rm start}+h_s
+\left\lfloor\frac{\mathrm{FTW}_{\rm stop}-\mathrm{FTW}_{\rm start}}{63}\right\rfloor
+\]
+\begin{tabularx}{\linewidth}{@{}YYY@{}}
+\toprule Mode & Dải IF danh định & Tốc độ danh định\\ \midrule
+1 / 2 & 10--30 / 30--60 MHz & 100 / 1.600 hop/s\\
+4 / 7 & 10--90 MHz & 10.000 / khoảng 76.900 hop/s\\ \bottomrule
+\end{tabularx}
+\src{$D$ biểu diễn phần nhãn/đệm đúng định dạng RTL. Mode 7 thực tế theo timer: 261 chu kỳ ở 20 MHz, suy ra 76.628,35 hop/s.
+Mô phỏng 128 hop PASS; đo ILA trên board còn chờ.}
+\end{frame}
+
+\begin{frame}{Chi phí bản tin khóa: phép tính, chưa phải số đo link}
+\small
+ML-KEM-768: khóa công khai 1.184 byte, ciphertext 1.088 byte [2].
+\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\linewidth}{@{}YYY@{}}
+\toprule Dữ liệu cần vận chuyển & 10 kb/s net & 20 kb/s net\\ \midrule
+Chỉ ciphertext (đã ghim pk) & 0,8704 s & 0,4352 s\\
+pk + ciphertext & 1,8176 s & 0,9088 s\\ \bottomrule
+\end{tabularx}
+\[
+t_{\rm payload}=\frac{8B}{R_{\rm net}}
+\]
+\begin{itemize}
+\item Chưa tính key confirmation, header, FEC, thời gian xử lý, retry hoặc mất gói.
+\item Audio 48 kHz: ADPCM 192 kb/s; thêm khung CCM hiện tại cho tải logic 432 kb/s.
+\item Các giá trị này dùng lập kế hoạch đo T6/T7; chưa xác nhận liên kết vô tuyến đạt các tốc độ trên.
+\end{itemize}
+\end{frame}

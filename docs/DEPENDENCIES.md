@@ -1,0 +1,31 @@
+# Phụ thuộc, phạm vi Git và tái lập
+
+Cập nhật 29/11/2026. Ghi chú đóng gói nguồn, không phải xác nhận clean-room build PASS.
+
+## Công cụ và upstream
+
+- Vivado/Vitis 2020.2, ZC702/xc7z020clg484-1, BSP phù hợp XSA.
+- Python và thư viện theo từng script/test; không suy mọi test chỉ cần Python tiêu chuẩn.
+- PQClean: https://github.com/PQClean/PQClean, checkout local commit `0586a824fc0d49df0b6b6e9179d8d15d06d0974f` lúc kiểm kê.
+- Checkout `PQClean/` giữ local, bỏ khỏi Git dự án để tránh gitlink thiếu `.gitmodules`.
+- `mlkem_src/` là bản target đã chỉnh RNG/error propagation, giữ trong gói nguồn. Không tùy tiện chạy `prepare_mlkem_src.py`: sao chép upstream có thể thay file target ngoài các guard đang có.
+- Giữ core/IP và hệ số tùy chỉnh trong `ip/`, `ip_repo/`, `project_3.srcs/`. IP AMD cần đúng tool/license.
+
+## Artifact không upload lần này
+
+Build/cache/run/simulation generated; WAV/WDB/VCD; bit/DCP/XSA/HDF/ELF; executable/library/object; archive ZIP và credential. Loại khỏi Git không đồng nghĩa xóa khỏi máy. Không dùng `git clean -xfd` vì có thể mất dữ liệu đo và bundle đã PASS.
+
+`reports/` giữ báo cáo, JSON/CSV, model/checker và bằng chứng văn bản. Một số manifest tham chiếu binary ngoài repo hoặc `build/`; chỉ kiểm được hash khi có thêm artifact. `.gitattributes` giữ byte của dữ liệu đã seal; không tự chuyển line ending raw data.
+
+## Tái lập
+
+1. Chọn thí nghiệm và đúng manifest/source hash, đọc phạm vi và test.
+2. Khôi phục dependency/artifact ngoài Git; không tự thay phiên bản thư viện/IP.
+3. Tái tạo generated products. Rà đường dẫn máy cũ trong XPR; chưa xác nhận clone mới có thể build hoàn toàn độc lập.
+4. Kiểm bit/XSA/BSP/ELF và SG metadata trước nạp. User tự build Vivado, jobs=1/maxThreads=1 trên máy 8 GB.
+5. Checker/public fixture trước, phép đo board được cho phép sau. Production dùng KEM/session mới, không tái dùng key/nonce.
+6. Giữ mọi attempt/raw evidence và phục hồi baseline; không ghi đè sealed checkpoint.
+
+## Dọn ngày 29/11
+
+Chọn cache/mô phỏng có thể tái tạo, bỏ qua thư mục chứa file được manifest/hash bảo vệ. Chi tiết ở `reports/cleanup_git_20261129/`. Giữ nguồn, raw board evidence, `archive/validated_runs/`, báo cáo, WAV và bundle deployment. `project_3.gen/` bỏ khỏi index Git nhưng giữ local để tránh mất thay đổi riêng chưa truy nguồn.

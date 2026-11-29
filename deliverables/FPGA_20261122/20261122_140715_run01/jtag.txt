@@ -1,0 +1,5 @@
+  1  APU
+     2  ARM Cortex-A9 MPCore #0 (Running)
+     3  ARM Cortex-A9 MPCore #1 (Running)
+  4  xc7z020
+TRNG_CAPTURE_ELF_STARTED
